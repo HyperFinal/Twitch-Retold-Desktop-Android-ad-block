@@ -95,11 +95,11 @@ Every installer is scanned on VirusTotal before it is announced. Twitch Retold i
 | Platform | Version | File | Report |
 |---|---|---|---|
 | 🪟 Windows | v3.0.1 | `Twitch-Retold-Setup-3.0.1.exe` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/badbf0d9ccc8a9abb13441f554669b91700b0555e3aad87cad4310939bdc05ea) |
-| 📱 Android | v3.0.0 | `Twitch_retold_3.0.0.apk` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/eceddb415931bda2cdf65f04b99c647638bc9c9a9837e502a5a962b5e7e07e3f) |
+| 📱 Android | v3.0.1 | `Twitch_retold_3.0.1.apk` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/5bd61e00ecc0326065f1d372eb2d7c2af2204900cea3928184530b474628e61e) |
 
 **SHA-256**
 - Windows: `badbf0d9ccc8a9abb13441f554669b91700b0555e3aad87cad4310939bdc05ea`
-- Android: `eceddb415931bda2cdf65f04b99c647638bc9c9a9837e502a5a962b5e7e07e3f`
+- Android: `5bd61e00ecc0326065f1d372eb2d7c2af2204900cea3928184530b474628e61e`
 
 ---
 
