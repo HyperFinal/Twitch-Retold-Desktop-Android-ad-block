@@ -300,12 +300,17 @@ All benchmarks shown above are measured on live production Twitch streams—not 
 <a id="install-macos"></a>
 ### 🍎 macOS:
 1. Download the DMG for your Mac's processor (Apple menu → **About This Mac** shows *Chip* or *Processor*):
-   - Apple Silicon (M1 / M2 / M3 / M4): **`Twitch-Retold-<version>-arm64.dmg`**
+   - Apple Silicon (M1 / M2 / M3 / M4 / M5): **`Twitch-Retold-<version>-arm64.dmg`**
    - Intel: **`Twitch-Retold-<version>.dmg`**
 2. Open the DMG and drag **Twitch Retold** into your **Applications** folder.
+3. **If macOS says *"Twitch Retold is damaged and can't be opened"*** (standard Apple Gatekeeper warning for free, non-notarized open-source apps downloaded from GitHub), open **Terminal** and run:
+   ```bash
+   xattr -cr "/Applications/Twitch Retold.app"
+   ```
+   Then launch **Twitch Retold** normally from Applications.
 
 > [!NOTE]
-> Each DMG only runs on its own processor. If the app shows *"Invalid or incompatible cached data (cachedDataRejected)"*, check that the DMG matches your processor: on Apple Silicon, always use the `-arm64.dmg`.
+> Each DMG only runs on its own processor. If the app shows *"Invalid or incompatible cached data (cachedDataRejected)"*, check that the DMG matches your processor: on Apple Silicon (M1–M5), always use the `-arm64.dmg`.
 
 <a id="install-linux"></a>
 ### 🐧 Linux:

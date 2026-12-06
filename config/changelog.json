@@ -1,8 +1,136 @@
 [
   {
+    "version": "3.0.0",
+    "date": "2026-12-06",
+    "badge": "LATEST",
+    "title": {
+      "it": "Twitch Retold v3.0.0 - Nuove Impostazioni, Layout Studio, Sync, Drops e Uscita Audio",
+      "en": "Twitch Retold v3.0.0 - New Settings, Layout Studio, Cross-Device Sync, Drops & Audio Output",
+      "fr": "Twitch Retold v3.0.0 - Nouveaux Paramètres, Layout Studio, Sync, Drops et Sortie Audio",
+      "de": "Twitch Retold v3.0.0 - Neue Einstellungen, Layout Studio, Sync, Drops & Audioausgabe",
+      "es": "Twitch Retold v3.0.0 - Nuevos Ajustes, Layout Studio, Sync, Drops y Salida de Audio",
+      "pt": "Twitch Retold v3.0.0 - Novas Configurações, Layout Studio, Sync, Drops e Saída de Áudio"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "it": "Nuove Impostazioni e Layout Studio interattivo",
+          "en": "Redesigned Settings & interactive Layout Studio",
+          "fr": "Nouveaux Paramètres et Layout Studio interactif",
+          "de": "Neue Einstellungen & interaktives Layout Studio",
+          "es": "Nuevos Ajustes y Layout Studio interactivo",
+          "pt": "Novas Configurações e Layout Studio interativo"
+        },
+        "desc": {
+          "it": "Le impostazioni sono state rifatte con 6 schede più pulite, ricerca rapida e il nuovo Layout Studio: un'anteprima in scala reale dell'app dove clicchi direttamente su barra in alto, colonna laterale e schermate per personalizzarle al volo.",
+          "en": "Settings have been rebuilt into 6 cleaner tabs with live search and the new Layout Studio: a full-scale preview of the app where you click directly on the top bar, sidebar or screens to customize them live.",
+          "fr": "Les paramètres ont été repensés en 6 onglets plus clairs avec recherche rapide et le nouveau Layout Studio : un aperçu à l'échelle réelle où vous cliquez directement sur chaque zone pour la personnaliser.",
+          "de": "Die Einstellungen wurden in 6 übersichtliche Tabs mit Schnellsuche und dem neuen Layout Studio umgebaut: eine 1:1-Vorschau, in der du direkt auf Bereiche klickst, um sie live anzupassen.",
+          "es": "Los ajustes se han rediseñado en 6 pestañas más limpias con búsqueda rápida y el nuevo Layout Studio: una vista previa a escala real donde haces clic en cada zona para personalizarla al instante.",
+          "pt": "As configurações foram refeitas em 6 abas mais limpas com busca rápida e o novo Layout Studio: uma prévia em escala real onde você clica direto em cada área para personalizar na hora."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "it": "Sincronizzazione cronologia tra PC e Android",
+          "en": "Watch history sync across PC and Android",
+          "fr": "Synchronisation de l'historique entre PC et Android",
+          "de": "Wiedergabeverlauf zwischen PC und Android synchronisieren",
+          "es": "Sincronización del historial entre PC y Android",
+          "pt": "Sincronização do histórico entre PC e Android"
+        },
+        "desc": {
+          "it": "Quello che guardi su Desktop e su Android resta sincronizzato automaticamente, così puoi riprendere un VOD dallo stesso minuto su un altro dispositivo. In Ultime arrivano anche le anteprime al punto esatto del VOD e lo stato LIVE controllato in tempo reale.",
+          "en": "What you watch on Desktop and Android stays in sync automatically, so you can resume a VOD from the exact same minute on another device. Recent history also shows exact-timestamp VOD thumbnails and real-time LIVE status.",
+          "fr": "Ce que vous regardez sur PC et Android reste synchronisé automatiquement pour reprendre une VOD au même moment sur un autre appareil. L'historique affiche aussi la miniature au moment exact et le statut LIVE vérifié en direct.",
+          "de": "Was du auf PC und Android schaust, bleibt automatisch synchron, sodass du VODs auf dem anderen Gerät an derselben Stelle fortsetzt. Der Verlauf zeigt jetzt auch genaue Zeitstempel-Vorschaubilder und aktuellen LIVE-Status.",
+          "es": "Lo que ves en PC y Android se sincroniza automáticamente para retomar cualquier VOD en el mismo minuto en otro dispositivo. El historial también muestra miniaturas del punto exacto y estado LIVE en tiempo real.",
+          "pt": "O que você assiste no PC e no Android fica sincronizado automaticamente para continuar um VOD no mesmo minuto em outro dispositivo. O histórico também mostra miniaturas do momento exato e status LIVE em tempo real."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "it": "Drops, Ricompense e Messaggi integrati",
+          "en": "Built-in Drops, Rewards & Messages",
+          "fr": "Drops, Récompenses et Messages intégrés",
+          "de": "Integrierte Drops, Belohnungen & Nachrichten",
+          "es": "Drops, Recompensas y Mensajes integrados",
+          "pt": "Drops, Recompensas e Mensagens integrados"
+        },
+        "desc": {
+          "it": "Nuove sezioni nella colonna laterale per seguire l'avanzamento delle campagne Drops (incluse skin e ricompense di gioco con pulsante Riscatta ora), leggere i messaggi privati e aprire le notifiche Twitch con il nuovo tema scuro.",
+          "en": "New sidebar tabs to track active Drop campaigns (including game skins and rewards with a direct Claim button), read private messages, and browse Twitch notifications in the new dark OLED style.",
+          "fr": "Nouveaux onglets latéraux pour suivre la progression des campagnes Drops (avec bouton Réclamer directement dans l'app), lire vos messages privés et voir les notifications Twitch en thème sombre.",
+          "de": "Neue Seitenleisten-Tabs für aktive Drop-Kampagnen (inklusive Fortschrittsbalken und Direkt-Einlösen), private Nachrichten und Twitch-Benachrichtigungen im neuen dunklen Design.",
+          "es": "Nuevas secciones laterales para ver el progreso de campañas de Drops (con botón Reclamar directo), leer mensajes privados y ver las notificaciones de Twitch con el nuevo diseño oscuro.",
+          "pt": "Novas abas laterais para acompanhar o progresso das campanhas de Drops (com botão Resgatar direto), ler mensagens privadas e ver as notificações da Twitch no novo visual escuro."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "it": "Uscita audio rapida nel player e Miniplayer in navigazione",
+          "en": "Quick audio output button in the player & Miniplayer while browsing",
+          "fr": "Sortie audio rapide dans le lecteur et Mini-lecteur en navigation",
+          "de": "Schnelle Audioausgabe im Player & Miniplayer beim Stöbern",
+          "es": "Salida de audio rápida en el reproductor y Minireproductor",
+          "pt": "Saída de áudio rápida no player e Miniplayer ao navegar"
+        },
+        "desc": {
+          "it": "Nuovo tasto cuffie direttamente accanto al volume nei player Live e Multistream per cambiare uscita audio al volo senza aprire il Mixer (con opzione per ricordare il dispositivo per schermo). Mentre giri tra le pagine dell'app la live continua nel miniplayer in basso a sinistra.",
+          "en": "A new headphones button sits right next to the volume slider in Live and Multistream players so you can switch audio devices in one click (and remember per display). While browsing other tabs, the stream stays visible in a compact bottom-left miniplayer.",
+          "fr": "Un nouveau bouton casque à côté du volume dans les lecteurs Live et Multistream permet de changer de sortie audio en un clic. En naviguant dans l'app, le live reste visible dans un mini-lecteur en bas à gauche.",
+          "de": "Ein neuer Kopfhörer-Button direkt neben der Lautstärke im Live- und Multistream-Player wechselt das Ausgabegerät mit einem Klick. Beim Stöbern bleibt der Stream im kompakten Miniplayer unten links sichtbar.",
+          "es": "Un nuevo botón de auriculares junto al volumen en Live y Multistream permite cambiar de salida de audio en un clic. Mientras navegas por la app, el directo sigue visible en un minireproductor abajo a la izquierda.",
+          "pt": "Um novo botão de fone ao lado do volume nos players Live e Multistream permite trocar a saída de áudio em um clique. Ao navegar pelas abas, a live continua no miniplayer no canto inferior esquerdo."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "it": "Atmosfera invernale opzionale",
+          "en": "Optional winter ambiance",
+          "fr": "Ambiance hivernale en option",
+          "de": "Optionale Winter-Atmosphäre",
+          "es": "Ambiente invernal opcional",
+          "pt": "Clima de inverno opcional"
+        },
+        "desc": {
+          "it": "Effetto neve leggero e brina progressiva sulla barra di navigazione, attivabile o disattivabile quando vuoi da Impostazioni → Aspetto & Layout.",
+          "en": "Subtle falling snow and progressive frost on the navigation bar, which you can toggle on or off anytime under Settings → Appearance & Layout.",
+          "fr": "Neige discrète et givre progressif sur la barre de navigation, activable ou désactivable à tout moment dans Paramètres → Apparence & Disposition.",
+          "de": "Dezenter Schneefall und leichter Frost auf der Navigationsleiste, jederzeit ein- oder ausschaltbar unter Einstellungen → Aussehen & Layout.",
+          "es": "Nieve sutil y escarcha progresiva en la barra de navegación, activable o desactivable cuando quieras desde Ajustes → Apariencia y Diseño.",
+          "pt": "Neve sutil e geada progressiva na barra de navegação, que você pode ativar ou desativar quando quiser em Configurações → Aparência e Layout."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "it": "Transizioni pubblicità più fluide, modalità sito Twitch e stabilità",
+          "en": "Smoother ad transitions, Twitch web mode bar & stability fixes",
+          "fr": "Transitions publicitaires plus fluides, barre web Twitch et stabilité",
+          "de": "Flüssigere Werbeübergänge, Twitch-Web-Leiste & Stabilität",
+          "es": "Transiciones de anuncios más fluidas, barra web de Twitch y estabilidad",
+          "pt": "Transições de anúncios mais fluidas, barra web da Twitch e estabilidade"
+        },
+        "desc": {
+          "it": "Eliminati i piccoli salti indietro video durante il cambio di flusso pubblicitario di RetoldShield, risolto l'audio che poteva restare attivo chiudendo il player, aggiunta la barra di ritorno rapida quando si aprono pagine del sito Twitch e migliorati scrollbars e popup degli avvisi.",
+          "en": "Fixed tiny video jump-backs when RetoldShield switches back from ad streams, stopped background audio from lingering after closing the player, added a clean return bar when opening full Twitch web pages, and polished scrollbars and announcements.",
+          "fr": "Correction des légers retours en arrière lors des transitions RetoldShield, arrêt de l'audio résiduel à la fermeture du lecteur, ajout d'une barre de retour rapide sur les pages web Twitch et amélioration des barres de défilement.",
+          "de": "Behebt kleine Rücksprünge bei RetoldShield-Übergängen, verhindert weiterlaufenden Ton nach dem Schließen des Players, fügt eine Rückkehr-Leiste für Twitch-Webseiten hinzu und verbessert Scrollbars sowie Ankündigungen.",
+          "es": "Corrige pequeños saltos hacia atrás en las transiciones de RetoldShield, evita audio fantasma al cerrar el reproductor, añade una barra de regreso rápido al abrir páginas web de Twitch y mejora los avisos.",
+          "pt": "Corrige pequenos retornos no vídeo durante trocas do RetoldShield, evita áudio fantasma ao fechar o player, adiciona barra de retorno rápido nas páginas web da Twitch e aprimora os avisos."
+        }
+      }
+    ]
+  },
+  {
     "version": "2.8.4",
     "date": "2026-11-21",
-    "badge": "LATEST",
     "title": {
       "it": "Twitch Retold v2.8.4 - Fix menu barra superiore, controlli VOD PC e interfaccia",
       "en": "Twitch Retold v2.8.4 - Topbar popup menus, desktop VOD controls & UI fixes",
