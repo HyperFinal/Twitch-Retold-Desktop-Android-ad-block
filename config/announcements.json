@@ -2,15 +2,260 @@
   "schema": 1,
   "announcements": [
     {
-      "id": "join-telegram-channel",
-      "level": "info",
-      "priority": 60,
-      "repeatEveryLaunches": 15,
+      "id": "mobile-release-3",
+      "source": "latest-mobile-release",
+      "priority": 95,
+      "level": "news",
+      "platforms": [
+        "desktop"
+      ],
+      "art": "phone",
+      "animation": "shimmer",
+      "accent": "#a970ff",
+      "from": "2026-12-06",
+      "repeatEveryLaunches": 30,
+      "badge": {
+        "it": "Android {version}",
+        "en": "Android {version}",
+        "fr": "Android {version}",
+        "de": "Android {version}",
+        "es": "Android {version}",
+        "pt": "Android {version}"
+      },
+      "title": {
+        "it": "È uscita Twitch Retold Mobile 3.0!",
+        "en": "Twitch Retold Mobile 3.0 is out!",
+        "fr": "Twitch Retold Mobile 3.0 est disponible !",
+        "de": "Twitch Retold Mobile 3.0 ist da!",
+        "es": "¡Ya salió Twitch Retold Mobile 3.0!",
+        "pt": "Chegou o Twitch Retold Mobile 3.0!"
+      },
+      "body": {
+        "it": "La versione Android è arrivata alla 3.0.0 e ora lavora in coppia con il tuo PC. Inquadra il QR qui sotto per installarla o aggiornarla subito sul telefono.",
+        "en": "The Android app just hit 3.0.0 and now pairs seamlessly with your PC. Scan the QR code below to install or update it on your phone.",
+        "fr": "L'application Android passe en 3.0.0 et fonctionne désormais en duo avec votre PC. Scannez le QR code ci-dessous pour l'installer ou la mettre à jour.",
+        "de": "Die Android-App erreicht Version 3.0.0 und arbeitet jetzt nahtlos mit deinem PC zusammen. Scanne den QR-Code unten, um sie zu installieren oder zu aktualisieren.",
+        "es": "La app de Android llegó a la 3.0.0 y ahora se sincroniza al instante con tu PC. Escanea el código QR para instalarla o actualizarla en tu teléfono.",
+        "pt": "O app Android chegou à versão 3.0.0 e agora funciona em sintonia com o seu PC. Escaneie o QR code abaixo para instalar ou atualizar no celular."
+      },
+      "bullets": {
+        "it": [
+          "Cronologia sincronizzata tra PC e Android: riprendi i VOD dallo stesso minuto",
+          "Drops, Ricompense e Messaggi privati direttamente nell'app",
+          "Cambio uscita audio in-app (cuffie Bluetooth, speaker) e atmosfera invernale"
+        ],
+        "en": [
+          "Watch history synced between PC and Android: resume VODs at the exact minute",
+          "Drops, Rewards and private Messages built right into the app",
+          "In-app audio output switcher (Bluetooth, speakers) and winter ambiance"
+        ],
+        "fr": [
+          "Historique synchronisé entre PC et Android : reprenez vos VOD à la minute près",
+          "Drops, Récompenses et Messages privés directement dans l'application",
+          "Sélecteur de sortie audio intégré (Bluetooth, haut-parleur) et ambiance hivernale"
+        ],
+        "de": [
+          "Verlauf zwischen PC und Android synchronisiert: VODs auf die Minute genau fortsetzen",
+          "Drops, Belohnungen und private Nachrichten direkt in der App",
+          "Audio-Ausgangswechsel in der App (Bluetooth, Lautsprecher) und Winter-Atmosphäre"
+        ],
+        "es": [
+          "Historial sincronizado entre PC y Android: retoma los VOD en el minuto exacto",
+          "Drops, Recompensas y Mensajes privados directamente en la app",
+          "Selector de salida de audio en la app (Bluetooth, altavoz) y ambiente invernal"
+        ],
+        "pt": [
+          "Histórico sincronizado entre PC e Android: retome VODs no minuto exato",
+          "Drops, Recompensas e Mensagens privadas direto no app",
+          "Troca de saída de áudio no app (Bluetooth, alto-falante) e clima de inverno"
+        ]
+      },
+      "cta": {
+        "label": {
+          "it": "Scarica per Android",
+          "en": "Get it for Android",
+          "fr": "Télécharger pour Android",
+          "de": "Für Android herunterladen",
+          "es": "Descargar para Android",
+          "pt": "Baixar para Android"
+        },
+        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.0.0"
+      },
+      "qr": true
+    },
+    {
+      "id": "winter-holidays-2026",
+      "priority": 85,
+      "level": "news",
       "platforms": [
         "desktop",
-        "mobile"
+        "mobile",
+        "tv"
+      ],
+      "art": "winter-logo",
+      "animation": "snow",
+      "accent": "#38bdf8",
+      "from": "2026-12-06",
+      "until": "2027-01-07",
+      "badge": {
+        "it": "Dicembre · Buone Feste",
+        "en": "December · Happy Holidays",
+        "fr": "Décembre · Bonnes Fêtes",
+        "de": "Dezember · Frohe Feiertage",
+        "es": "Diciembre · Felices Fiestas",
+        "pt": "Dezembro · Boas Festas"
+      },
+      "title": {
+        "it": "Buone feste dal team di Twitch Retold!",
+        "en": "Happy Holidays from Twitch Retold!",
+        "fr": "Bonnes fêtes de la part de Twitch Retold !",
+        "de": "Frohe Feiertage vom Twitch Retold-Team!",
+        "es": "¡Felices fiestas de parte de Twitch Retold!",
+        "pt": "Boas festas da equipe Twitch Retold!"
+      },
+      "body": {
+        "it": "Per festeggiare dicembre abbiamo aggiunto una leggera atmosfera invernale con aurora boreale, neve e brina progressiva. Ti auguriamo buone feste e tantissime live senza interruzioni!",
+        "en": "To celebrate December we added a subtle winter ambiance with northern lights, falling snow and frosted borders. Wishing you happy holidays and plenty of uninterrupted streams!",
+        "fr": "Pour fêter décembre, nous avons ajouté une douce ambiance hivernale avec aurore boréale, neige et givre discret. Joyeuses fêtes et plein de lives sans coupure !",
+        "de": "Zur Feier des Dezembers gibt es eine dezente Winter-Atmosphäre mit Polarlichtern, Schnee und feinem Frost. Frohe Feiertage und viele unterbrechungsfreie Streams!",
+        "es": "Para celebrar diciembre añadimos un suave ambiente invernal con aurora boreal, nieve y escarcha progresiva. ¡Te deseamos felices fiestas y muchos directos sin cortes!",
+        "pt": "Para celebrar dezembro, adicionamos um clima de inverno suave com aurora boreal, neve e geada nas bordas. Desejamos boas festas e muitas lives sem interrupções!"
+      },
+      "bullets": {
+        "it": [
+          "Attiva solo nelle schermate di navigazione, mai sopra le live",
+          "Puoi spegnerla in qualsiasi momento dal pulsante in basso o da Impostazioni"
+        ],
+        "en": [
+          "Only active while browsing, never over live video",
+          "Toggle it off anytime from the bottom button or Settings"
+        ],
+        "fr": [
+          "Active uniquement lors de la navigation, jamais par-dessus les lives",
+          "Désactivable à tout moment depuis le bouton en bas ou les Paramètres"
+        ],
+        "de": [
+          "Nur beim Stöbern aktiv, niemals über laufenden Streams",
+          "Jederzeit über den Button unten oder in den Einstellungen abschaltbar"
+        ],
+        "es": [
+          "Activa solo al navegar, nunca sobre el vídeo en directo",
+          "Puedes desactivarla en cualquier momento desde el botón inferior o Ajustes"
+        ],
+        "pt": [
+          "Ativa apenas ao navegar, nunca sobre o vídeo das lives",
+          "Você pode desativar quando quiser pelo botão inferior ou em Configurações"
+        ]
+      },
+      "cta": {
+        "label": {
+          "it": "Apri Impostazioni",
+          "en": "Open Settings",
+          "fr": "Ouvrir les paramètres",
+          "de": "Einstellungen öffnen",
+          "es": "Abrir ajustes",
+          "pt": "Abrir configurações"
+        },
+        "action": "open-settings"
+      }
+    },
+    {
+      "id": "support-kofi-thanks",
+      "priority": 75,
+      "level": "info",
+      "platforms": [
+        "desktop",
+        "mobile",
+        "tv"
+      ],
+      "art": "kofi",
+      "animation": "kofi-bounce",
+      "accent": "#ff5e5b",
+      "from": "2026-12-06",
+      "repeatEveryLaunches": 25,
+      "badge": {
+        "it": "Grazie a tutti",
+        "en": "Thank you all",
+        "fr": "Merci à tous",
+        "de": "Danke an alle",
+        "es": "Gracias a todos",
+        "pt": "Obrigado a todos"
+      },
+      "title": {
+        "it": "Supporto inaspettato, grazie davvero!",
+        "en": "Unexpected support, thank you so much!",
+        "fr": "Un soutien inattendu, merci infiniment !",
+        "de": "Unerwarteter Support, vielen Dank!",
+        "es": "¡Apoyo inesperado, muchísimas gracias!",
+        "pt": "Apoio inesperado, muito obrigado!"
+      },
+      "body": {
+        "it": "Negli ultimi giorni Twitch Retold è cresciuto a dismisura e non ce lo aspettavamo proprio. Il progetto è 100% gratuito e portato avanti nel tempo libero: se ti trovi bene, il modo migliore per aiutarci è consigliarlo in giro!",
+        "en": "Twitch Retold grew like crazy on GitHub over the last few days and we genuinely didn't expect it. This project is 100% free and built in our spare time — if you enjoy it, spreading the word helps more than anything!",
+        "fr": "Ces derniers jours, Twitch Retold a explosé sur GitHub et on ne s'y attendait vraiment pas. Le projet est 100 % gratuit et développé sur notre temps libre : si vous l'aimez, en parler autour de vous est le plus beau soutien !",
+        "de": "In den letzten Tagen ist Twitch Retold auf GitHub rasant gewachsen – damit hatten wir wirklich nicht gerechnet. Das Projekt ist 100 % kostenlos und entsteht in unserer Freizeit: Wenn es dir gefällt, empfiehl es gerne weiter!",
+        "es": "En los últimos días Twitch Retold creció muchísimo en GitHub y de verdad no nos lo esperábamos. El proyecto es 100 % gratuito y hecho en nuestro tiempo libre: ¡si te gusta, recomendarlo es la mejor forma de ayudarnos!",
+        "pt": "Nos últimos dias o Twitch Retold cresceu demais no GitHub e a gente realmente não esperava. O projeto é 100% gratuito e feito no tempo livre: se você curte, recomendar por aí ajuda mais do que tudo!"
+      },
+      "bullets": {
+        "it": [
+          "Consiglialo su Reddit, Discord o agli amici quando qualcuno cerca Twitch senza pubblicità",
+          "Lascia una stella su GitHub se non l'hai ancora fatto",
+          "Se ti va di offrire un caffè simbolico, il tasto Ko-fi aiuta a coprire costi e sviluppo"
+        ],
+        "en": [
+          "Recommend it on Reddit, Discord or to friends asking for ad-free Twitch",
+          "Drop a star on GitHub if you haven't already",
+          "If you want to buy us a coffee, Ko-fi helps cover hosting and development"
+        ],
+        "fr": [
+          "Recommandez-le sur Reddit, Discord ou à vos amis qui cherchent Twitch sans pub",
+          "Laissez une étoile sur GitHub si ce n'est pas déjà fait",
+          "Si vous voulez offrir un café symbolique, Ko-fi aide à couvrir les frais et le développement"
+        ],
+        "de": [
+          "Empfiehl es auf Reddit, Discord oder Freunden, die werbefreies Twitch suchen",
+          "Hinterlasse einen Stern auf GitHub, falls du es noch nicht getan hast",
+          "Wenn du uns einen Kaffee spendieren möchtest, hilft Ko-fi bei Hosting und Entwicklung"
+        ],
+        "es": [
+          "Recomiéndalo en Reddit, Discord o a amigos que busquen Twitch sin anuncios",
+          "Deja una estrella en GitHub si aún no lo has hecho",
+          "Si te apetece invitarnos a un café, Ko-fi ayuda a cubrir costes y desarrollo"
+        ],
+        "pt": [
+          "Recomende no Reddit, Discord ou para amigos que buscam Twitch sem anúncios",
+          "Deixe uma estrela no GitHub se ainda não deixou",
+          "Se quiser pagar um café simbólico, o Ko-fi ajuda nos custos e no desenvolvimento"
+        ]
+      },
+      "cta": {
+        "label": {
+          "it": "Supporta su Ko-fi",
+          "en": "Support on Ko-fi",
+          "fr": "Soutenir sur Ko-fi",
+          "de": "Auf Ko-fi unterstützen",
+          "es": "Apoyar en Ko-fi",
+          "pt": "Apoiar no Ko-fi"
+        },
+        "url": "https://ko-fi.com/hyperfinal"
+      },
+      "qr": true
+    },
+    {
+      "id": "join-telegram-channel",
+      "priority": 60,
+      "level": "info",
+      "platforms": [
+        "desktop",
+        "mobile",
+        "tv"
       ],
       "art": "telegram",
+      "animation": "shimmer",
+      "accent": "#24a1de",
+      "from": "2026-12-06",
+      "repeatEveryLaunches": 20,
       "badge": {
         "it": "Canale Telegram",
         "en": "Telegram Channel",
@@ -20,51 +265,51 @@
         "pt": "Canal do Telegram"
       },
       "title": {
-        "it": "Iscriviti al canale Telegram di Twitch Retold",
-        "en": "Join the official Twitch Retold Telegram channel",
-        "fr": "Rejoignez le canal Telegram de Twitch Retold",
-        "de": "Tritt dem Twitch Retold Telegram-Kanal bei",
-        "es": "Únete al canal de Telegram de Twitch Retold",
-        "pt": "Entre no canal do Telegram do Twitch Retold"
+        "it": "Resta aggiornato sul canale Telegram",
+        "en": "Stay in the loop on Telegram",
+        "fr": "Restez informé sur Telegram",
+        "de": "Bleib auf Telegram auf dem Laufenden",
+        "es": "Mantente al día en Telegram",
+        "pt": "Fique por dentro no Telegram"
       },
       "body": {
-        "it": "Resta aggiornato in tempo reale su tutte le novità di Twitch Retold! Sul canale Telegram ufficiale pubblichiamo gli avvisi delle nuove versioni, le anteprime delle funzioni in arrivo e le comunicazioni importanti sul progetto.",
-        "en": "Stay up to date in real time on everything happening with Twitch Retold! On the official Telegram channel we post release announcements, previews of upcoming features, and important project updates.",
-        "fr": "Restez informé en temps réel de toutes les nouveautés de Twitch Retold ! Sur le canal Telegram officiel, nous publions les nouvelles versions, les aperçus des prochaines fonctionnalités et les annonces importantes.",
-        "de": "Bleib in Echtzeit über alle Neuigkeiten rund um Twitch Retold auf dem Laufenden! Im offiziellen Telegram-Kanal posten wir neue Releases, Vorschauen kommender Funktionen und wichtige Hinweise zum Projekt.",
-        "es": "¡Mantente al día en tiempo real con todas las novedades de Twitch Retold! En el canal oficial de Telegram publicamos avisos de nuevas versiones, adelantos de próximas funciones y comunicados importantes.",
-        "pt": "Fique por dentro em tempo real de todas as novidades do Twitch Retold! No canal oficial do Telegram publicamos avisos de novas versões, prévias dos próximos recursos e comunicados importantes do projeto."
+        "it": "Sul canale Telegram ufficiale pubblichiamo subito ogni nuova release per PC, Android e TV, fix urgenti dell'adblock e anteprime delle funzioni in arrivo.",
+        "en": "We post every PC, Android and TV release, urgent adblock fixes and previews of upcoming features right on our official Telegram channel.",
+        "fr": "Sur le canal Telegram officiel, nous publions immédiatement chaque nouvelle version PC, Android et TV, les correctifs urgents de l'adblock et les aperçus des nouveautés.",
+        "de": "Im offiziellen Telegram-Kanal posten wir sofort jedes neue Release für PC, Android und TV, dringende Adblock-Fixes und Vorschauen auf neue Funktionen.",
+        "es": "En el canal oficial de Telegram publicamos al instante cada nueva versión para PC, Android y TV, correcciones urgentes del adblock y adelantos de nuevas funciones.",
+        "pt": "No canal oficial do Telegram publicamos na hora cada nova versão para PC, Android e TV, correções urgentes do adblock e prévias dos próximos recursos."
       },
       "bullets": {
         "it": [
-          "Avvisi immediati per ogni nuova versione PC, Mobile e Android TV",
-          "Anteprime delle novità in sviluppo e aggiornamenti per la community",
-          "Comunicazioni rapide in caso di problemi o fix urgenti"
+          "Avvisi immediati appena esce una nuova versione o un fix",
+          "Anteprime in tempo reale delle novità in sviluppo",
+          "Zero spam: solo aggiornamenti utili sul progetto"
         ],
         "en": [
-          "Instant alerts for every new PC, Mobile, and Android TV release",
-          "Sneak peeks of upcoming features and community updates",
-          "Quick notices whenever urgent fixes or issues come up"
+          "Instant alerts when a new release or hotfix drops",
+          "Sneak peeks of upcoming features while we build them",
+          "Zero spam — only real project updates"
         ],
         "fr": [
-          "Alertes immédiates pour chaque nouvelle version PC, Mobile et Android TV",
-          "Aperçus des nouveautés en développement et actus de la communauté",
-          "Informations rapides en cas de problème ou de correctif urgent"
+          "Alertes immédiates dès la sortie d'une version ou d'un correctif",
+          "Aperçus en temps réel des nouveautés en développement",
+          "Zéro spam : uniquement des nouvelles utiles du projet"
         ],
         "de": [
-          "Sofortige Hinweise zu jedem neuen Release für PC, Mobile und Android TV",
-          "Vorschauen auf neue Funktionen und Neuigkeiten aus der Community",
-          "Schnelle Meldungen bei Problemen oder dringenden Fixes"
+          "Sofortige Hinweise bei jedem neuen Release oder Hotfix",
+          "Echtzeit-Vorschauen auf Funktionen in Entwicklung",
+          "Kein Spam – nur echte Projekt-Updates"
         ],
         "es": [
-          "Avisos al instante de cada nueva versión para PC, móvil y Android TV",
-          "Adelantos de funciones en desarrollo y novedades de la comunidad",
-          "Avisos rápidos ante cualquier problema o corrección urgente"
+          "Avisos al instante cuando sale una nueva versión o corrección",
+          "Adelantos en tiempo real de las novedades en desarrollo",
+          "Cero spam: solo actualizaciones útiles del proyecto"
         ],
         "pt": [
-          "Avisos imediatos de cada nova versão para PC, celular e Android TV",
-          "Prévias dos recursos em desenvolvimento e novidades da comunidade",
-          "Comunicados rápidos em caso de problemas ou correções urgentes"
+          "Avisos imediatos assim que sai uma nova versão ou correção",
+          "Prévias em tempo real das novidades em desenvolvimento",
+          "Zero spam: apenas atualizações úteis do projeto"
         ]
       },
       "cta": {
@@ -79,167 +324,6 @@
         "url": "https://t.me/twitch_retold"
       },
       "qr": true
-    },
-    {
-      "id": "mobile-release-r3",
-      "source": "latest-mobile-release",
-      "priority": 90,
-      "level": "news",
-      "platforms": [
-        "desktop"
-      ],
-      "art": "phone",
-      "badge": {
-        "it": "Android {version}",
-        "en": "Android {version}",
-        "fr": "Android {version}",
-        "de": "Android {version}",
-        "es": "Android {version}",
-        "pt": "Android {version}"
-      },
-      "title": {
-        "it": "Twitch Retold Mobile {version} è disponibile",
-        "en": "Twitch Retold Mobile {version} is out",
-        "fr": "Twitch Retold Mobile {version} est disponible",
-        "de": "Twitch Retold Mobile {version} ist da",
-        "es": "Twitch Retold Mobile {version} ya está disponible",
-        "pt": "Twitch Retold Mobile {version} está disponível"
-      },
-      "body": {
-        "it": "La nuova versione Android porta il recupero dell'audio nei VOD mutati per copyright, i tratti evidenziati sulla barra del tempo, consumi di batteria ridotti su live e VOD e il 1440p sui VOD. Inquadra il codice per scaricarla.",
-        "en": "The new Android update brings muted VOD audio recovery, timeline markers for muted sections, lower battery use on lives and VODs, and 1440p VODs. Scan the code to download.",
-        "fr": "La nouvelle version Android apporte la récupération de l'audio sur les VOD coupées, les repères sur la barre de lecture, une batterie mieux préservée en live et VOD et les VOD en 1440p. Scannez le code pour la télécharger.",
-        "de": "Das neue Android-Update holt den Ton in stummgeschalteten VODs zurück, markiert stumme Stellen auf der Zeitleiste, spart Akku bei Lives und VODs und bringt 1440p-VODs. Scanne den Code zum Herunterladen.",
-        "es": "La nueva versión de Android recupera el audio en VODs silenciados por copyright, marca esos tramos en la barra de tiempo, reduce el gasto de batería en directos y VODs y añade VODs en 1440p. Escanea el código para descargarla.",
-        "pt": "A nova versão Android traz recuperação de áudio em VODs mutados por copyright, marcações na barra de tempo, menos gasto de bateria em lives e VODs e VODs em 1440p. Escaneie o código para baixar."
-      },
-      "bullets": {
-        "it": [
-          "Recupero dell'audio nei VOD mutati per copyright, anche in background",
-          "Parti recuperate e mutate visibili in verde e rosso sulla barra del tempo",
-          "Meno consumo di batteria su live e VOD (60 Hz a schermo intero, Wi-Fi e GPU più leggeri)",
-          "Audio in background ovunque e VOD fino a 1440p (2K)"
-        ],
-        "en": [
-          "Muted VOD audio recovery when still reachable on Twitch servers, including background audio",
-          "Green and red markers on the VOD seek bar for recovered and muted stretches",
-          "Lower battery drain on lives and VODs (60 Hz fullscreen, smarter Wi-Fi locks and lighter GPU)",
-          "Background audio everywhere and 1440p (2K) VOD playback"
-        ],
-        "fr": [
-          "Récupération de l'audio sur les VOD coupées pour droits d'auteur, même en arrière-plan",
-          "Repères verts et rouges sur la barre de lecture des VOD",
-          "Moins de batterie en live et VOD (60 Hz plein écran, Wi-Fi et GPU allégés)",
-          "Audio en arrière-plan partout et VOD jusqu'en 1440p (2K)"
-        ],
-        "de": [
-          "Ton in stummgeschalteten VODs zurückholen – auch im Hintergrundaudio",
-          "Grüne und rote Markierungen auf der VOD-Zeitleiste",
-          "Weniger Akkuverbrauch bei Lives und VODs (60 Hz im Vollbild, sparsameres WLAN & GPU)",
-          "Hintergrundaudio überall und VODs bis 1440p (2K)"
-        ],
-        "es": [
-          "Recuperación de audio en VODs silenciados por copyright, también en segundo plano",
-          "Marcas verdes y rojas en la barra de tiempo de los VODs",
-          "Menos consumo de batería en directos y VODs (60 Hz pantalla completa, Wi-Fi y GPU más ligeros)",
-          "Audio en segundo plano en todas partes y VODs hasta 1440p (2K)"
-        ],
-        "pt": [
-          "Recuperação de áudio em VODs mutados por copyright, inclusive em segundo plano",
-          "Marcações verdes e vermelhas na barra de tempo dos VODs",
-          "Menos gasto de bateria em lives e VODs (60 Hz tela cheia, Wi-Fi e GPU mais leves)",
-          "Áudio em segundo plano em tudo e VODs até 1440p (2K)"
-        ]
-      },
-      "cta": {
-        "label": {
-          "it": "Scarica per Android",
-          "en": "Get it for Android",
-          "fr": "Télécharger pour Android",
-          "de": "Für Android herunterladen",
-          "es": "Descargar para Android",
-          "pt": "Baixar para Android"
-        }
-      },
-      "qr": true,
-      "repeatEveryLaunches": 30
-    },
-    {
-      "id": "support-kofi-pixel",
-      "level": "info",
-      "priority": 60,
-      "repeatEveryLaunches": 30,
-      "platforms": [
-        "mobile"
-      ],
-      "art": "pixel-kofi",
-      "badge": {
-        "it": "Supporto Ko-fi",
-        "en": "Support on Ko-fi",
-        "fr": "Soutien Ko-fi",
-        "de": "Ko-fi Unterstützung",
-        "es": "Apoyo en Ko-fi",
-        "pt": "Apoio no Ko-fi"
-      },
-      "title": {
-        "it": "Ti piace Twitch Retold? Supporta il progetto",
-        "en": "Enjoying Twitch Retold? Support the project",
-        "fr": "Vous aimez Twitch Retold ? Soutenez le projet",
-        "de": "Gefällt dir Twitch Retold? Unterstütze das Projekt",
-        "es": "¿Te gusta Twitch Retold? Apoya el proyecto",
-        "pt": "Gosta do Twitch Retold? Apoie o projeto"
-      },
-      "body": {
-        "it": "Twitch Retold è gratuito e indipendente. Se l'app ti è utile ogni giorno, puoi offrire un caffè su Ko-fi per sostenere lo sviluppo continuo e la manutenzione: anche solo 1€ non è mai poco e fa un'enorme differenza!",
-        "en": "Twitch Retold is free and independent. If you enjoy using it every day, consider buying a coffee on Ko-fi to support continuous updates: even just 1€ is never too little and makes a huge difference!",
-        "fr": "Twitch Retold est gratuit et indépendant. Si vous appréciez l'application au quotidien, vous pouvez offrir un café sur Ko-fi : même 1 € n'est jamais trop peu et fait une énorme différence !",
-        "de": "Twitch Retold ist kostenlos und unabhängig. Wenn dir die App gefällt, kannst du einen Kaffee auf Ko-fi spendieren: selbst 1 € ist niemals zu wenig und macht einen riesigen Unterschied!",
-        "es": "Twitch Retold es gratuito e independiente. Si disfrutas de la app a diario, puedes invitarme a un café en Ko-fi: ¡incluso solo 1 € nunca es poco y marca una enorme diferencia!",
-        "pt": "O Twitch Retold é gratuito e independente. Se você usa o app diariamente, considere apoiar no Ko-fi: até mesmo 1€ nunca é pouco e faz uma diferença enorme!"
-      },
-      "bullets": {
-        "it": [
-          "100% gratuito e senza costi o abbonamenti",
-          "Sviluppo indipendente con aggiornamenti costanti",
-          "Anche solo 1€ aiuta a coprire i costi e il tempo dedicato"
-        ],
-        "en": [
-          "100% free with no paid subscriptions",
-          "Independent development and continuous updates",
-          "Even just 1€ helps cover maintenance and dedicated time"
-        ],
-        "fr": [
-          "100 % gratuit et sans abonnement payant",
-          "Développement indépendant et mises à jour continues",
-          "Même 1 € aide à couvrir les coûts et le temps consacré"
-        ],
-        "de": [
-          "100 % kostenlos und ohne Bezahl-Abos",
-          "Unabhängige Entwicklung und kontinuierliche Updates",
-          "Selbst 1 € hilft, Wartung und Entwicklungszeit zu decken"
-        ],
-        "es": [
-          "100 % gratuito y sin suscripciones de pago",
-          "Desarrollo independiente y actualizaciones continuas",
-          "Incluso 1 € ayuda a cubrir costes y tiempo dedicado"
-        ],
-        "pt": [
-          "100% gratuito e sem assinaturas pagas",
-          "Desenvolvimento independente e atualizações contínuas",
-          "Mesmo 1€ ajuda a cobrir custos e tempo dedicado"
-        ]
-      },
-      "cta": {
-        "label": {
-          "it": "Offri un caffè su Ko-fi",
-          "en": "Buy a coffee on Ko-fi",
-          "fr": "Offrir un café sur Ko-fi",
-          "de": "Kaffee auf Ko-fi spendieren",
-          "es": "Invitar a un café en Ko-fi",
-          "pt": "Pagar um café no Ko-fi"
-        },
-        "url": "https://ko-fi.com/hyperfinal"
-      }
     }
   ]
 }
