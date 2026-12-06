@@ -1,8 +1,60 @@
 [
   {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "date": "2026-12-06",
     "badge": "LATEST",
+    "title": {
+      "it": "Twitch Retold v3.0.1 - Traduzioni complete e pulizia Impostazioni",
+      "en": "Twitch Retold v3.0.1 - Complete 6-language translations & Settings polish",
+      "fr": "Twitch Retold v3.0.1 - Traductions complètes et nettoyage des Paramètres",
+      "de": "Twitch Retold v3.0.1 - Vollständige Übersetzungen & Einstellungen-Feinschliff",
+      "es": "Twitch Retold v3.0.1 - Traducciones completas y mejoras en Ajustes",
+      "pt": "Twitch Retold v3.0.1 - Traduções completas e ajustes nas Configurações"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "it": "Traduzioni complete in tutte e 6 le lingue",
+          "en": "Complete translations across all 6 languages",
+          "fr": "Traductions complètes dans les 6 langues",
+          "de": "Vollständige Übersetzungen in allen 6 Sprachen",
+          "es": "Traducciones completas en los 6 idiomas",
+          "pt": "Traduções completas nos 6 idiomas"
+        },
+        "desc": {
+          "it": "Tradotte tutte le nuove voci delle Impostazioni (Player & Audio, Punti Canale, Uscita audio, Sync & Cronologia, effetto neve) che restavano in italiano cambiando lingua.",
+          "en": "Translated all new Settings labels (Player & Audio, Channel Points, Audio Output, Sync & History, snow pill) that remained in Italian when switching language.",
+          "fr": "Toutes les nouvelles options des Paramètres (Lecteur & Audio, Points de chaîne, Sortie audio, Sync & Historique, neige) sont désormais traduites dans les 6 langues.",
+          "de": "Alle neuen Einstellungs-Einträge (Player & Audio, Kanalpunkte, Audioausgabe, Sync & Verlauf, Schnee-Hinweis) sind nun vollständig übersetzt.",
+          "es": "Traducidas todas las nuevas opciones de Ajustes (Reproductor y Audio, Puntos del Canal, Salida de audio, Sync e Historial, aviso de nieve) a los 6 idiomas.",
+          "pt": "Traduzidas todas as novas opções de Configurações (Player & Áudio, Pontos do Canal, Saída de áudio, Sync & Histórico, aviso de neve) nos 6 idiomas."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "it": "Rimosso il pill versione ridondante nelle Impostazioni",
+          "en": "Removed redundant version pill in Settings",
+          "fr": "Suppression du badge de version redondant dans les Paramètres",
+          "de": "Redundante Versions-Anzeige in den Einstellungen entfernt",
+          "es": "Eliminado el badge de versión redundante en Ajustes",
+          "pt": "Removido o selo de versão redundante nas Configurações"
+        },
+        "desc": {
+          "it": "Rimosso il riquadro inferiore nella barra laterale delle Impostazioni che mostrava una versione statica obsoleta e allineato il badge versione nella scheda Sistema.",
+          "en": "Removed the bottom sidebar pill in Settings that showed a stale static version and synced the version badge in the System tab.",
+          "fr": "Suppression du bloc inférieur des Paramètres qui affichait une ancienne version statique et synchronisation du badge de version dans Système.",
+          "de": "Die untere Versions-Pill in den Einstellungen mit veralteter Versionsnummer wurde entfernt und das Badge im Tab System aktualisiert.",
+          "es": "Eliminado el recuadro inferior de Ajustes que mostraba una versión estática desactualizada y sincronizada la versión en la pestaña Sistema.",
+          "pt": "Removido o selo inferior das Configurações que exibia uma versão estática antiga e alinhada a versão na aba Sistema."
+        }
+      }
+    ]
+  },
+  {
+    "version": "3.0.0",
+    "date": "2026-12-06",
     "title": {
       "it": "Twitch Retold v3.0.0 - Nuove Impostazioni, Layout Studio, Sync, Drops e Uscita Audio",
       "en": "Twitch Retold v3.0.0 - New Settings, Layout Studio, Cross-Device Sync, Drops & Audio Output",
