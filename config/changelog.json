@@ -1,8 +1,79 @@
 [
   {
+    "version": "3.0.2",
+    "date": "2026-12-07",
+    "badge": "LATEST",
+    "title": {
+      "it": "Twitch Retold v3.0.2 - Fullscreen vero, Categorie seguite, fix Multistream e stabilità video",
+      "en": "Twitch Retold v3.0.2 - True Fullscreen, Followed Categories, Multistream & Video Stability Fixes",
+      "fr": "Twitch Retold v3.0.2 - Vrai plein écran, Catégories suivies, correctifs Multistream et vidéo",
+      "de": "Twitch Retold v3.0.2 - Echter Vollbildmodus, Gefolgte Kategorien, Multistream- & Video-Fixes",
+      "es": "Twitch Retold v3.0.2 - Pantalla completa real, Categorías seguidas, arreglos de Multistream y vídeo",
+      "pt": "Twitch Retold v3.0.2 - Tela cheia real, Categorias seguidas, correções no Multistream e vídeo"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "it": "Schermo intero vero e barre nascoste in F11",
+          "en": "True Fullscreen & hidden navigation bars in F11",
+          "fr": "Vrai plein écran et barres masquées avec F11",
+          "de": "Echter Vollbildmodus & ausgeblendete Leisten bei F11",
+          "es": "Pantalla completa real y barras ocultas en F11",
+          "pt": "Tela cheia real e barras ocultas no F11"
+        },
+        "desc": {
+          "it": "In fullscreen (anche con F11) la barra superiore e la colonna laterale ora spariscono e il player si espande sull'intero monitor. Puoi disattivarlo da Impostazioni → Player & Audio.",
+          "en": "In fullscreen (including F11), the top bar and sidebar now hide cleanly and the player expands across the entire monitor. Toggleable under Settings → Player & Audio.",
+          "fr": "En plein écran (y compris F11), la barre supérieure et la barre latérale disparaissent et le lecteur occupe tout l'écran. Configurable dans Paramètres → Lecteur & Audio.",
+          "de": "Im Vollbild (auch mit F11) werden obere und linke Leiste ausgeblendet und der Player nutzt den gesamten Monitor. Umschaltbar unter Einstellungen → Player & Audio.",
+          "es": "En pantalla completa (incluido F11), la barra superior y lateral se ocultan y el reproductor ocupa todo el monitor. Configurable en Ajustes → Reproductor y Audio.",
+          "pt": "Em tela cheia (inclusive F11), a barra superior e lateral somem e o player ocupa o monitor inteiro. Configurável em Configurações → Player & Áudio."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "it": "Categorie seguite e Canali consigliati in Seguiti",
+          "en": "Followed Categories & Recommended Channels in Following",
+          "fr": "Catégories suivies et Chaînes recommandées dans Suivis",
+          "de": "Gefolgte Kategorien & Empfohlene Kanäle unter Gefolgt",
+          "es": "Categorías seguidas y Canales recomendados en Siguiendo",
+          "pt": "Categorias seguidas e Canais recomendados em Seguindo"
+        },
+        "desc": {
+          "it": "La scheda Seguiti ora include le sotto-schede Live, Categorie e Consigliati per sfogliare subito i giochi che segui e scoprire nuovi canali.",
+          "en": "The Following tab now includes Live, Categories, and Recommended sub-tabs so you can browse your followed games and discover recommended streams directly.",
+          "fr": "L'onglet Suivis propose désormais les sous-onglets En direct, Catégories et Recommandés pour parcourir vos jeux suivis et découvrir de nouvelles chaînes.",
+          "de": "Der Tab Gefolgt bietet jetzt Untertabs für Live, Kategorien und Empfohlen, um gefolgte Spiele und empfohlene Streams direkt zu durchstöbern.",
+          "es": "La pestaña Siguiendo ahora incluye subpestañas de En directo, Categorías y Recomendados para ver tus juegos seguidos y descubrir nuevos canales.",
+          "pt": "A aba Seguindo agora traz sub-abas Ao vivo, Categorias e Recomendados para acessar seus jogos seguidos e descobrir novos canais."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "it": "Fix schermo nero al cambio stream, popup Multistream e notifica Rewind",
+          "en": "Fixed black screen on stream switch, Multistream redeems & Rewind toast",
+          "fr": "Correction écran noir au changement de stream, points Multistream et notif Rewind",
+          "de": "Fix für schwarzen Bildschirm beim Stream-Wechsel, Multistream-Punkte & Rewind-Hinweis",
+          "es": "Arreglada pantalla negra al cambiar de directo, puntos Multistream y aviso Rewind",
+          "pt": "Corrigida tela preta ao trocar de live, pontos no Multistream e aviso Rewind"
+        },
+        "desc": {
+          "it": "Rimossi i flag GPU instabili che potevano lasciare lo schermo nero con audio al cambio stream, sistemato il popup Punti Canale in Multistream (ora richiudibile con X/Esc/clic esterno) e rese chiudibili/nascoste le notifiche native Stream Rewind.",
+          "en": "Removed unstable GPU zero-copy flags that could cause black video with audio when switching streams, fixed the Multistream Channel Points popup overlap and close button, and dismissed/bypassed native Stream Rewind notifications.",
+          "fr": "Suppression des drapeaux GPU instables causant un écran noir au changement de stream, correction du popup Points de chaîne en Multistream (fermable via X/Échap) et masquage des notifications Stream Rewind.",
+          "de": "Instabile GPU-Flags entfernt, die beim Stream-Wechsel zu schwarzem Bild mit Ton führen konnten, Multistream-Kanalpunkte-Popup samt Schließen-Button korrigiert und Stream-Rewind-Hinweise behoben.",
+          "es": "Eliminados flags GPU inestables que dejaban pantalla negra con audio al cambiar de directo, corregido el popup de Puntos del Canal en Multistream y ocultados/cerrables los avisos nativos de Stream Rewind.",
+          "pt": "Removidas flags de GPU instáveis que causavam tela preta com áudio ao trocar de live, corrigido o popup de Pontos do Canal no Multistream e ajustados os avisos nativos de Stream Rewind."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.0.1",
     "date": "2026-12-06",
-    "badge": "LATEST",
     "title": {
       "it": "Twitch Retold v3.0.1 - Traduzioni complete e pulizia Impostazioni",
       "en": "Twitch Retold v3.0.1 - Complete 6-language translations & Settings polish",
