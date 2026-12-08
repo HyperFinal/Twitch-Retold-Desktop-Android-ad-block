@@ -1,8 +1,98 @@
 [
   {
+    "version": "3.1.0",
+    "date": "2026-12-08",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.1.0 - Twitch Extensions Support, Post-Ad Buffer Mode, Miniplayer & Stability Fixes",
+      "it": "Twitch Retold v3.1.0 - Estensioni Twitch cliccabili, modalità buffer post-spot, fix Miniplayer e stabilità",
+      "fr": "Twitch Retold v3.1.0 - Extensions Twitch interactives, tampon post-pub, correctifs Mini-lecteur et stabilité",
+      "de": "Twitch Retold v3.1.0 - Interaktive Twitch-Erweiterungen, Puffer-Modus nach Werbung, Miniplayer- & Stabilitätsfixes",
+      "es": "Twitch Retold v3.1.0 - Extensiones de Twitch interactivas, búfer tras anuncios, arreglos de Miniplayer y estabilidad",
+      "pt": "Twitch Retold v3.1.0 - Extensões da Twitch clicáveis, buffer pós-anúncio, correções no Miniplayer e estabilidade"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "en": "Post-ad stream buffering option",
+          "it": "Scelta del buffer dopo gli spot",
+          "fr": "Choix du tampon après les publicités",
+          "de": "Stream-Puffer-Option nach Werbung",
+          "es": "Opción de búfer tras los anuncios",
+          "pt": "Opção de buffer após anúncios"
+        },
+        "desc": {
+          "en": "Pick how RetoldShield resumes after an ad break in Settings: keep continuity from where the stream left off so you do not miss any conversation, or jump straight to the live edge to stay in sync with chat.",
+          "it": "Scegli nelle Impostazioni come riprendere dopo uno spot con RetoldShield: mantenere la continuità esattamente dal punto in cui eri per non perdere nulla, oppure saltare subito al tempo live per restare in pari con la chat.",
+          "fr": "Choisissez dans les Paramètres comment RetoldShield reprend après une pub : garder la continuité là où le stream s'était arrêté pour ne rien manquer, ou rattraper directement le direct pour rester synchro avec le chat.",
+          "de": "Wähle in den Einstellungen, wie RetoldShield nach Werbung fortfährt: nahtlos an der letzten Stelle weitermachen, um nichts zu verpassen, oder direkt zum aktuellen Live-Stand springen.",
+          "es": "Elige en Ajustes cómo retoma RetoldShield tras un anuncio: mantener la continuidad desde donde se quedó el directo para no perder nada, o saltar al tiempo real para seguir sincronizado con el chat.",
+          "pt": "Escolha nas Configurações como o RetoldShield retoma após um anúncio: manter a continuidade de onde a live parou para não perder nada, ou pular direto para o ao vivo para acompanhar o chat."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Interactive Twitch Extensions on the live player",
+          "it": "Interazione con tutte le estensioni Twitch sul player",
+          "fr": "Interaction avec toutes les extensions Twitch sur le lecteur",
+          "de": "Interaktion mit allen Twitch-Erweiterungen im Player",
+          "es": "Interacción con todas las extensiones de Twitch en el reproductor",
+          "pt": "Interação com todas as extensões da Twitch no player"
+        },
+        "desc": {
+          "en": "The player click overlay no longer intercepts clicks meant for Twitch extensions (overlays, docks, iframes, close buttons). You can now interact with and dismiss any extension without pausing the stream.",
+          "it": "L'overlay di clic del player non intercetta più i clic destinati alle estensioni Twitch (overlay, dock, iframe, pulsanti di chiusura). Ora puoi usare e chiudere qualsiasi estensione senza mettere in pausa lo stream.",
+          "fr": "La couche de clic du lecteur n'intercepte plus les clics destinés aux extensions Twitch (overlays, docks, iframes, boutons de fermeture). Vous pouvez utiliser et fermer n'importe quelle extension sans mettre le stream en pause.",
+          "de": "Das Klick-Overlay des Players fängt keine Klicks für Twitch-Erweiterungen (Overlays, Docks, Iframes, Schließen-Buttons) mehr ab. Erweiterungen lassen sich jetzt normal bedienen und schließen, ohne den Stream zu pausieren.",
+          "es": "La capa de clic del reproductor ya no intercepta los clics dirigidos a las extensiones de Twitch (overlays, docks, iframes, botones de cierre). Ahora puedes interactuar con cualquier extensión y cerrarla sin pausar el directo.",
+          "pt": "A camada de clique do player não intercepta mais cliques feitos em extensões da Twitch (overlays, docks, iframes, botões de fechar). Agora você pode usar e fechar qualquer extensão sem pausar a live."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Miniplayer navigation, visibility, and audio restore",
+          "it": "Fix navigazione, visibilità e audio del Miniplayer",
+          "fr": "Corrections de navigation, visibilité et audio du Mini-lecteur",
+          "de": "Miniplayer-Navigation, Sichtbarkeit und Audio-Wiederherstellung",
+          "es": "Arreglos de navegación, visibilidad y audio del Miniplayer",
+          "pt": "Correções de navegação, visibilidade e áudio do Miniplayer"
+        },
+        "desc": {
+          "en": "Fixed the \"Back to stream\" button, kept the miniplayer properly positioned across all tabs and categories, and stopped re-entering a stream from leaving it muted and paused.",
+          "it": "Sistemato il pulsante \"Torna allo stream\", mantenuta la posizione corretta del miniplayer su tutte le schede e categorie, ed evitato che rientrare in uno stream lo lasciasse mutato e in pausa.",
+          "fr": "Correction du bouton « Retour au stream », affichage stable du mini-lecteur dans tous les onglets et catégories, et retour sur un stream sans qu'il reste coupé ni en pause.",
+          "de": "Der Button „Zurück zum Stream“ funktioniert wieder, der Miniplayer bleibt in allen Tabs und Kategorien sichtbar und das erneute Öffnen eines Streams startet ihn nicht mehr stumm und pausiert.",
+          "es": "Arreglado el botón «Volver al directo», mantenida la visibilidad del miniplayer en todas las pestañas y categorías, y evitado que volver al directo lo dejara silenciado y en pausa.",
+          "pt": "Corrigido o botão \"Voltar à live\", mantida a exibição do miniplayer em todas as abas e categorias, e evitado que retornar à live a deixasse mutada e pausada."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Stopped \"Preparing stream\" flicker loop and finished Drops/Messages translations",
+          "it": "Stop al flicker \"Preparazione stream\" e traduzioni complete su Drops e Messaggi",
+          "fr": "Fin du clignotement « Préparation du stream » et traductions Drops/Messages",
+          "de": "Kein Flackern bei „Stream wird vorbereitet“ mehr & vollständige Drops-/Nachrichten-Übersetzungen",
+          "es": "Sin parpadeo de «Preparando directo» y traducciones completas de Drops y Mensajes",
+          "pt": "Fim da tela piscando em \"Preparando a live\" e traduções de Drops/Mensagens"
+        },
+        "desc": {
+          "en": "Added debounce and cooldown handling when shadow fetches fail (for example with external filters like AdGuard) so the player no longer flickers black. Also localized all remaining Drops & Rewards and Messages screens across all 6 languages and refreshed the winter app icon.",
+          "it": "Aggiunti debounce e cooldown quando le richieste ombra falliscono ripetutamente (es. con filtri esterni come AdGuard) per evitare il lampeggio nero sul player. Tradotte tutte le stringhe di Drops & Ricompense e Messaggi in 6 lingue e aggiornato il logo invernale.",
+          "fr": "Ajout d'un délai et d'un cooldown lorsque la session ombre échoue à répétition (par ex. avec AdGuard) pour éviter le clignotement noir. Traduction complète des pages Drops et Messages dans les 6 langues et mise à jour du logo hivernal.",
+          "de": "Debounce und Cooldown hinzugefügt, wenn Shadow-Anfragen wiederholt fehlschlagen (z. B. durch AdGuard), sodass der Player nicht mehr schwarz flackert. Außerdem alle Drops- und Nachrichten-Seiten in 6 Sprachen übersetzt und das Winter-Logo aktualisiert.",
+          "es": "Añadidos debounce y enfriamiento cuando las peticiones sombra fallan repetidamente (por ejemplo con AdGuard) para eliminar el parpadeo negro. También traducidas las pantallas de Drops y Mensajes en los 6 idiomas y renovado el icono invernal.",
+          "pt": "Adicionados debounce e cooldown quando as requisições sombra falham repetidamente (como com o AdGuard) para evitar a tela piscando. Também traduzidas as telas de Drops e Mensagens nos 6 idiomas e atualizado o ícone de inverno."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.0.2",
     "date": "2026-12-07",
-    "badge": "LATEST",
     "title": {
       "it": "Twitch Retold v3.0.2 - Fullscreen vero, Categorie seguite, fix Multistream e stabilità video",
       "en": "Twitch Retold v3.0.2 - True Fullscreen, Followed Categories, Multistream & Video Stability Fixes",
