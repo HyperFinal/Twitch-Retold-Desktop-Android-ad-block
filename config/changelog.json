@@ -1,8 +1,41 @@
 [
   {
-    "version": "3.1.1",
+    "version": "3.1.2",
     "date": "2026-12-08",
     "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.1.2 - Cross-Device Survey Sync",
+      "it": "Twitch Retold v3.1.2 - Sincronizzazione sondaggi tra dispositivi",
+      "fr": "Twitch Retold v3.1.2 - Synchronisation des sondages entre appareils",
+      "de": "Twitch Retold v3.1.2 - Geräteübergreifende Umfrage-Synchronisierung",
+      "es": "Twitch Retold v3.1.2 - Sincronización de encuestas entre dispositivos",
+      "pt": "Twitch Retold v3.1.2 - Sincronização de pesquisas entre dispositivos"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "en": "Cross-device survey dismissal sync",
+          "it": "Sincronizzazione stato sondaggi tra dispositivi",
+          "fr": "Synchronisation de l’état des sondages entre appareils",
+          "de": "Geräteübergreifende Synchronisierung erledigter Umfragen",
+          "es": "Sincronización del estado de encuestas entre dispositivos",
+          "pt": "Sincronização do estado das pesquisas entre dispositivos"
+        },
+        "desc": {
+          "en": "When Watch Sync is enabled, completing or dismissing a community survey on Desktop automatically hides it on Android Mobile and Android TV too, while keeping all survey answers 100% anonymous.",
+          "it": "Quando la sincronizzazione cronologia è attiva, completare o chiudere un sondaggio su Desktop lo nasconde automaticamente anche su Android Mobile e Android TV, mantenendo le risposte 100% anonime.",
+          "fr": "Lorsque la synchronisation est activée, répondre à un sondage ou le fermer sur Bureau le masque automatiquement sur Android Mobile et Android TV, tout en gardant les réponses 100 % anonymes.",
+          "de": "Ist die Synchronisierung aktiv, blendet das Ausfüllen oder Schließen einer Umfrage auf dem Desktop sie automatisch auch auf Android Mobil und Android TV aus – bei 100 % anonymen Antworten.",
+          "es": "Con la sincronización activa, completar o cerrar una encuesta en Escritorio la oculta automáticamente también en Android Móvil y Android TV, manteniendo todas las respuestas 100 % anónimas.",
+          "pt": "Com a sincronização ativa, responder ou fechar uma pesquisa no Desktop a oculta automaticamente também no Android Mobile e na Android TV, mantendo todas as respostas 100% anônimas."
+        }
+      }
+    ]
+  },
+  {
+    "version": "3.1.1",
+    "date": "2026-12-08",
     "title": {
       "en": "Twitch Retold v3.1.1 - Latency & Uptime Bar Above Chat & Anonymous In-App Surveys",
       "it": "Twitch Retold v3.1.1 - Barra latenza e uptime sopra la chat e sondaggi anonimi in-app",
