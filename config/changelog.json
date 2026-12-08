@@ -1,8 +1,79 @@
 [
   {
-    "version": "3.1.2",
+    "version": "3.1.3",
     "date": "2026-12-08",
     "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.1.3 - Hide Login Prompts, Survey Typing Fix & RetoldShield Diagnostics",
+      "it": "Twitch Retold v3.1.3 - Nascondi inviti login, fix scrittura sondaggi e diagnostica RetoldShield",
+      "fr": "Twitch Retold v3.1.3 - Masquer les rappels de connexion, correctif saisie et diagnostics RetoldShield",
+      "de": "Twitch Retold v3.1.3 - Login-Leisten ausblenden, Eingabe-Fix & RetoldShield-Diagnose",
+      "es": "Twitch Retold v3.1.3 - Ocultar avisos de acceso, arreglo de escritura y diagnóstico RetoldShield",
+      "pt": "Twitch Retold v3.1.3 - Ocultar barras de login, correção de digitação e diagnóstico RetoldShield"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "en": "Hide login & sign-up bars",
+          "it": "Nascondi barre di accesso e iscrizione",
+          "fr": "Masquer les barres de connexion et d'inscription",
+          "de": "Anmelde- & Registrierungsleisten ausblenden",
+          "es": "Ocultar barras de acceso y registro",
+          "pt": "Ocultar barras de login e cadastro"
+        },
+        "desc": {
+          "en": "Added a toggle in Settings → Appearance & Layout to hide Twitch login buttons, guest sign-up banners, and sidebar login prompts if you prefer browsing without an account.",
+          "it": "Nuova opzione in Impostazioni → Aspetto & Layout per nascondere i pulsanti Accedi, i banner di iscrizione ospite e i promemoria nella barra laterale quando usi l'app senza account.",
+          "fr": "Nouvelle option dans Paramètres → Apparence & Disposition pour masquer les boutons de connexion, les bannières d'inscription et les rappels dans la barre latérale si vous naviguez sans compte.",
+          "de": "Neue Option unter Einstellungen → Aussehen & Layout, um Login-Buttons, Gast-Banner und Hinweise in der Seitenleiste auszublenden, wenn du ohne Konto schaust.",
+          "es": "Nueva opción en Ajustes → Apariencia y Diseño para ocultar los botones de acceso, los banners de registro y los avisos de la barra lateral si usas la app sin cuenta.",
+          "pt": "Nova opção em Configurações → Aparência e Layout para ocultar botões de login, banners de cadastro e avisos na barra lateral se você navega sem conta."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Typing the letter P inside surveys",
+          "it": "Scrittura della lettera P nei sondaggi",
+          "fr": "Saisie de la lettre P dans les sondages",
+          "de": "Eingabe des Buchstabens P in Umfragen",
+          "es": "Escritura de la letra P en las encuestas",
+          "pt": "Digitação da letra P nas pesquisas"
+        },
+        "desc": {
+          "en": "Fixed the Picture-in-Picture shortcut (P) intercepting keystrokes when typing inside the in-app survey text box and other overlay fields.",
+          "it": "Risolto il problema per cui la scorciatoia Picture-in-Picture (P) bloccava la scrittura della lettera P nei campi di testo dei sondaggi e degli altri overlay.",
+          "fr": "Correction du raccourci Picture-in-Picture (P) qui interceptait la frappe dans le champ texte des sondages et autres fenêtres superposées.",
+          "de": "Das Picture-in-Picture-Kürzel (P) fängt jetzt keine Tastatureingaben mehr in Umfrage-Textfeldern und anderen Overlays ab.",
+          "es": "Corregido el atajo de Picture-in-Picture (P) que bloqueaba escribir la letra P en el cuadro de texto de las encuestas y otros paneles.",
+          "pt": "Corrigido o atalho de Picture-in-Picture (P) que impedia digitar a letra P no campo de texto das pesquisas e em outros painéis."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Updated RetoldShield anonymous reports",
+          "it": "Report anonimi RetoldShield aggiornati",
+          "fr": "Rapports anonymes RetoldShield mis à jour",
+          "de": "Anonyme RetoldShield-Berichte aktualisiert",
+          "es": "Informes anónimos de RetoldShield actualizados",
+          "pt": "Relatórios anônimos do RetoldShield atualizados"
+        },
+        "desc": {
+          "en": "Expanded the anonymous data collected by RetoldShield (always optional in Settings, with no account or channel info) so we can make more targeted playback and stability improvements.",
+          "it": "Aggiornati i dati anonimi raccolti da RetoldShield (sempre disattivabili nelle Impostazioni, senza alcun dato di account o canale) per permetterci di fare miglioramenti più mirati.",
+          "fr": "Mise à jour des données anonymes collectées par RetoldShield (toujours désactivables dans les Paramètres, sans aucune donnée de compte ni de chaîne) pour des améliorations plus ciblées.",
+          "de": "Die anonymen Daten von RetoldShield wurden erweitert (weiterhin in den Einstellungen abschaltbar, ohne Konto- oder Kanaldaten), damit wir gezielter nachbessern können.",
+          "es": "Actualizados los datos anónimos que recoge RetoldShield (siempre opcionales en Ajustes, sin datos de cuenta ni canales) para poder hacer mejoras más precisas.",
+          "pt": "Atualizamos os dados anônimos coletados pelo RetoldShield (sempre opcionais nas Configurações, sem dados de conta ou canais) para fazer melhorias mais direcionadas."
+        }
+      }
+    ]
+  },
+  {
+    "version": "3.1.2",
+    "date": "2026-12-08",
     "title": {
       "en": "Twitch Retold v3.1.2 - Cross-Device Survey Sync",
       "it": "Twitch Retold v3.1.2 - Sincronizzazione sondaggi tra dispositivi",
