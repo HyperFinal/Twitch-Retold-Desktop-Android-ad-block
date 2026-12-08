@@ -1,8 +1,60 @@
 [
   {
-    "version": "3.1.0",
+    "version": "3.1.1",
     "date": "2026-12-08",
     "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.1.1 - Latency & Uptime Bar Above Chat & Anonymous In-App Surveys",
+      "it": "Twitch Retold v3.1.1 - Barra latenza e uptime sopra la chat e sondaggi anonimi in-app",
+      "fr": "Twitch Retold v3.1.1 - Barre latence/uptime au-dessus du chat et sondages anonymes",
+      "de": "Twitch Retold v3.1.1 - Latenz- & Uptime-Leiste über dem Chat & anonyme Umfragen",
+      "es": "Twitch Retold v3.1.1 - Barra de latencia y uptime sobre el chat y encuestas anónimas",
+      "pt": "Twitch Retold v3.1.1 - Barra de latência e uptime acima do chat e pesquisas anônimas"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "en": "Optional latency & uptime bar above chat",
+          "it": "Barra opzionale di latenza e uptime sopra la chat",
+          "fr": "Barre optionnelle de latence et d’uptime au-dessus du chat",
+          "de": "Optionale Latenz- & Uptime-Leiste über dem Chat",
+          "es": "Barra opcional de latencia y tiempo en directo sobre el chat",
+          "pt": "Barra opcional de latência e tempo ao vivo acima do chat"
+        },
+        "desc": {
+          "en": "Enable a compact live header above the chat panel (Settings → Player & Audio) to monitor stream uptime and current playback latency with a color-coded indicator.",
+          "it": "Attiva una barra compatta sopra la chat (Impostazioni → Player & Audio) per tenere d’occhio la durata della diretta e la latenza attuale con indicatore a colori.",
+          "fr": "Activez une barre compacte au-dessus du chat (Paramètres → Lecteur & Audio) pour suivre la durée du stream et la latence de lecture avec indicateur coloré.",
+          "de": "Aktiviere eine kompakte Leiste über dem Chat (Einstellungen → Player & Audio), um Stream-Laufzeit und Live-Latenz mit Farbindikator im Blick zu behalten.",
+          "es": "Activa una barra compacta encima del chat (Ajustes → Reproductor y Audio) para ver el tiempo en directo y la latencia actual con indicador de color.",
+          "pt": "Ative uma barra compacta acima do chat (Configurações → Player e Áudio) para acompanhar o tempo de live e a latência atual com indicador de cor."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Anonymous in-app community surveys",
+          "it": "Sondaggi anonimi della community dentro l’app",
+          "fr": "Sondages anonymes de la communauté dans l’app",
+          "de": "Anonyme Community-Umfragen direkt in der App",
+          "es": "Encuestas anónimas de la comunidad dentro de la app",
+          "pt": "Pesquisas anônimas da comunidade dentro do app"
+        },
+        "desc": {
+          "en": "A lightweight, non-blocking card occasionally invites you to share quick anonymous feedback so we can prioritize upcoming features together. No account data or identifiers are ever sent.",
+          "it": "Una card discreta e non bloccante in basso a destra ti permette di partecipare a brevi sondaggi anonimi per decidere insieme le prossime novità. Non viene inviato alcun dato personale o account.",
+          "fr": "Une carte discrète et non bloquante en bas à droite vous permet de répondre à de courts sondages anonymes pour guider les prochaines fonctionnalités. Aucune donnée de compte n’est envoyée.",
+          "de": "Eine dezente, nicht blockierende Karte unten rechts lädt gelegentlich zu kurzen anonymen Umfragen ein, um kommende Features mitzubestimmen. Es werden keinerlei Kontodaten übertragen.",
+          "es": "Una tarjeta discreta y no bloqueante en la esquina inferior derecha te invita a responder breves encuestas anónimas para priorizar futuras funciones. Nunca se envían datos de cuenta.",
+          "pt": "Um card discreto e não bloqueante no canto inferior direito permite responder a pesquisas rápidas e anônimas para ajudar a priorizar os próximos recursos. Nenhum dado de conta é enviado."
+        }
+      }
+    ]
+  },
+  {
+    "version": "3.1.0",
+    "date": "2026-12-08",
     "title": {
       "en": "Twitch Retold v3.1.0 - Twitch Extensions Support, Post-Ad Buffer Mode, Miniplayer & Stability Fixes",
       "it": "Twitch Retold v3.1.0 - Estensioni Twitch cliccabili, modalità buffer post-spot, fix Miniplayer e stabilità",
