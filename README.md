@@ -9,7 +9,7 @@
 
 [![Desktop](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=v*&color=9146FF&label=desktop&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
 [![Android](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=mobile-v*&color=3DDC84&label=android&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.1.0)
-[![Android TV](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android-ad-block?filter=tv-v*&include_prereleases&color=FF6A00&label=android%20tv&logo=googletv&logoColor=white&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta9)
+[![Android TV](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android-ad-block?filter=tv-v*&include_prereleases&color=FF6A00&label=android%20tv&logo=googletv&logoColor=white&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta10)
 [![Windows](https://img.shields.io/badge/Windows-x64%20installer-0078D7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
 [![Android](https://img.shields.io/badge/Android-APK%20Direct-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/download/mobile-v3.1.0/Twitch_retold_3.1.0.apk)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-000000.svg?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
@@ -94,11 +94,11 @@ Every installer is scanned on VirusTotal before it is announced. Twitch Retold i
 
 | Platform | Version | File | Report |
 |---|---|---|---|
-| 🪟 Windows | v3.0.2 | `Twitch-Retold-Setup-3.0.2.exe` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/b090a93c1a105e1421ab5b6305d418c0e3bbc2e2e4082c702a9c3337d0f4d9f9) |
+| 🪟 Windows | v3.1.0 | `Twitch-Retold-Setup-3.1.0.exe` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/d9e52c72ca2c761dde9dd9cbada5890c375f36be4009730c3de845c398c687f5) |
 | 📱 Android | v3.1.0 | `Twitch_retold_3.1.0.apk` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/52aaf4e2bc80551544f04b398189bd9e0ff0f36cf81d7ef84624fb21bc92ac98) |
 
 **SHA-256**
-- Windows: `b090a93c1a105e1421ab5b6305d418c0e3bbc2e2e4082c702a9c3337d0f4d9f9`
+- Windows: `d9e52c72ca2c761dde9dd9cbada5890c375f36be4009730c3de845c398c687f5`
 - Android: `52aaf4e2bc80551544f04b398189bd9e0ff0f36cf81d7ef84624fb21bc92ac98`
 
 ---
