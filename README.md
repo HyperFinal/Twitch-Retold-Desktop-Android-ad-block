@@ -358,9 +358,9 @@ Twitch Retold is independent and **100% free**. If you appreciate our work and w
 
 <br>
 
-[![Support on Ko-fi](https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/hyperfinal)
+[![Support on Ko-fi](https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/twitchretold)
 
-**👉 [https://ko-fi.com/hyperfinal](https://ko-fi.com/hyperfinal)**
+**👉 [https://ko-fi.com/hyperfinal](https://ko-fi.com/twitchretold)**
 
 <br>
 
