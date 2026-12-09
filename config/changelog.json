@@ -1,8 +1,98 @@
 [
   {
+    "version": "3.1.4",
+    "date": "2026-12-09",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.1.4 - Quality Menu Fix, Multistream Split View & Pop-Out Windows",
+      "it": "Twitch Retold v3.1.4 - Fix selezione qualità, Multistream affiancato e finestre staccabili",
+      "fr": "Twitch Retold v3.1.4 - Correctif qualité, Multistream scindé et fenêtres détachables",
+      "de": "Twitch Retold v3.1.4 - Qualitätsauswahl-Fix, Multistream Split-View & eigene Fenster",
+      "es": "Twitch Retold v3.1.4 - Arreglo de calidad, Multistream dividido y ventanas separadas",
+      "pt": "Twitch Retold v3.1.4 - Correção de qualidade, Multistream dividido e janelas destacáveis"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "en": "Stream quality menu on live streams",
+          "it": "Selezione qualità sulle live",
+          "fr": "Menu de qualité sur les directs",
+          "de": "Qualitätsauswahl bei Livestreams",
+          "es": "Menú de calidad en los directos",
+          "pt": "Menu de qualidade nas lives"
+        },
+        "desc": {
+          "en": "Fixed a bug where clicking a resolution inside the live player quality menu (or settings sheet) closed the panel without applying the change, leaving streams stuck on Auto.",
+          "it": "Risolto un bug per cui cliccare una risoluzione nel menu qualità del player live (o nel pannello impostazioni) chiudeva il menu senza cambiare nulla, lasciando le live bloccate su Auto.",
+          "fr": "Correction d'un bug où cliquer sur une résolution dans le menu de qualité du lecteur fermait le panneau sans rien appliquer, bloquant le stream sur Auto.",
+          "de": "Fehler behoben, bei dem ein Klick auf eine Auflösung im Qualitätsmenü das Panel schloss, ohne die Qualität zu ändern, sodass Streams auf Auto blieben.",
+          "es": "Corregido un error por el que hacer clic en una resolución dentro del menú de calidad cerraba el panel sin aplicar el cambio, dejando los directos en Auto.",
+          "pt": "Corrigido um bug em que clicar em uma resolução no menu de qualidade fechava o painel sem aplicar a mudança, deixando as lives presas no Auto."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Multistream Split View & detachable windows",
+          "it": "Multistream affiancato (Split View) e finestre staccabili",
+          "fr": "Multistream scindé et fenêtres détachables",
+          "de": "Multistream Split-View & abdockbare Fenster",
+          "es": "Multistream dividido y ventanas separadas",
+          "pt": "Multistream dividido e janelas destacáveis"
+        },
+        "desc": {
+          "en": "Added a side-by-side Split View mode with a draggable divider, plus a Pop-Out button on every stream to detach any live into its own ad-free window (with borderless fullscreen) across multiple monitors. Also fixed hover controls on the focused stream.",
+          "it": "Aggiunta la vista affiancata (Split View) con divisore trascinabile e il tasto per staccare qualsiasi live in una finestra separata (con RetoldShield attivo e fullscreen borderless) da spostare su altri monitor. Sistemati anche i controlli al passaggio del mouse sul riquadro in focus.",
+          "fr": "Ajout d'une vue scindée côte à côte avec séparateur redimensionnable et d'un bouton pour détacher chaque live dans sa propre fenêtre sans pub (avec plein écran sans bordure) sur plusieurs écrans. Les commandes au survol du flux principal sont aussi corrigées.",
+          "de": "Neue Split-View-Ansicht mit verschiebbarem Trenner sowie ein Pop-out-Button, um jeden Stream in ein eigenes werbefreies Fenster (mit rahmenlosem Vollbild) auf andere Monitore zu ziehen. Hover-Steuerung im Fokus-Stream ebenfalls behoben.",
+          "es": "Añadido el modo dividido lado a lado con separador arrastrable y un botón para separar cada directo en su propia ventana sin anuncios (con pantalla completa sin bordes) para varios monitores. También arreglados los controles al pasar el ratón en el stream principal.",
+          "pt": "Adicionado modo dividido lado a lado com divisor ajustável e botão para destacar qualquer live em uma janela separada sem anúncios (com tela cheia sem bordas) para vários monitores. Controles ao passar o mouse no stream principal também corrigidos."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Windowed, Maximized & Fullscreen options",
+          "it": "Opzioni Finestra, Massimizzata e Schermo intero",
+          "fr": "Options Fenêtré, Agrandi et Plein écran",
+          "de": "Optionen für Fenster, Maximiert & Vollbild",
+          "es": "Opciones de Ventana, Maximizada y Pantalla completa",
+          "pt": "Opções de Janela, Maximizado e Tela cheia"
+        },
+        "desc": {
+          "en": "You can now switch between Windowed, Maximized, and Fullscreen directly from Settings, and the app remembers your choice on startup.",
+          "it": "Ora puoi scegliere tra Finestra, Massimizzata e Schermo intero direttamente dalle Impostazioni, e l'app ricorda la preferenza al riavvio.",
+          "fr": "Vous pouvez désormais choisir entre Fenêtré, Agrandi et Plein écran directement dans les Paramètres, et votre choix est mémorisé au démarrage.",
+          "de": "Du kannst jetzt direkt in den Einstellungen zwischen Fenster, Maximiert und Vollbild wechseln; die Auswahl wird beim Start gemerkt.",
+          "es": "Ahora puedes cambiar entre Ventana, Maximizada y Pantalla completa desde Ajustes, y la app recuerda tu preferencia al iniciar.",
+          "pt": "Agora você pode alternar entre Janela, Maximizado e Tela cheia nas Configurações, e o app lembra sua escolha ao abrir."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Lower CPU usage on macOS & faster navigation feedback",
+          "it": "Meno CPU su macOS e navigazione più reattiva",
+          "fr": "Moins de CPU sur macOS et navigation plus réactive",
+          "de": "Weniger CPU-Last auf macOS & schnellere Navigation",
+          "es": "Menor uso de CPU en macOS y navegación más ágil",
+          "pt": "Menor uso de CPU no macOS e navegação mais responsiva"
+        },
+        "desc": {
+          "en": "Allowed macOS App Nap when the window is in the background and capped the winter canvas animation to cut heat on fanless MacBook Air models. Added an instant top progress bar and skeleton screens when switching pages or opening live streams.",
+          "it": "Riattivato il risparmio energetico di macOS quando la finestra è in background e limitato il framerate degli effetti invernali per ridurre il calore sui MacBook Air. Aggiunti barra di caricamento istantanea e skeleton screen nei cambi schermata e all'apertura delle live.",
+          "fr": "Réactivation d'App Nap sur macOS en arrière-plan et limitation des animations hivernales pour réduire la chauffe sur MacBook Air. Ajout d'une barre de progression instantanée et d'écrans squelettes lors des changements de page.",
+          "de": "macOS App Nap im Hintergrund wieder zugelassen und die Winter-Animation gedrosselt, damit lüfterlose MacBook Air kühler bleiben. Sofortige Ladeleiste und Skeleton-Screens beim Seitenwechsel hinzugefügt.",
+          "es": "Permitido App Nap en macOS en segundo plano y limitada la animación invernal para reducir el calor en MacBook Air. Añadidas barra de progreso instantánea y pantallas esqueleto al cambiar de sección o abrir directos.",
+          "pt": "Reativado o App Nap do macOS em segundo plano e limitada a animação de inverno para reduzir o aquecimento em MacBook Air. Adicionados barra de progresso instantânea e skeleton screens ao trocar de tela ou abrir lives."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.1.3",
     "date": "2026-12-08",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.1.3 - Hide Login Prompts, Survey Typing Fix & RetoldShield Diagnostics",
       "it": "Twitch Retold v3.1.3 - Nascondi inviti login, fix scrittura sondaggi e diagnostica RetoldShield",
