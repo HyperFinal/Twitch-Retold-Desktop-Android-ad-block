@@ -1,8 +1,41 @@
 [
   {
+    "version": "3.2.1",
+    "date": "2026-12-13",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.2.1 - Fullscreen Button Fix",
+      "it": "Twitch Retold v3.2.1 - Correzione del tasto schermo intero",
+      "fr": "Twitch Retold v3.2.1 - Correction du bouton plein écran",
+      "de": "Twitch Retold v3.2.1 - Vollbild-Taste repariert",
+      "es": "Twitch Retold v3.2.1 - Arreglo del botón de pantalla completa",
+      "pt": "Twitch Retold v3.2.1 - Correção do botão de tela cheia"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "en": "Fullscreen button on lives and VODs",
+          "it": "Tasto schermo intero su live e VOD",
+          "fr": "Bouton plein écran sur les lives et les VOD",
+          "de": "Vollbild-Taste bei Streams und VODs",
+          "es": "Botón de pantalla completa en directos y VOD",
+          "pt": "Botão de tela cheia em lives e VODs"
+        },
+        "desc": {
+          "en": "The fullscreen button now takes you out of fullscreen again. Before, the player got stuck and only Esc closed it.",
+          "it": "Il tasto schermo intero ora fa anche uscire dallo schermo intero. Prima il player restava bloccato e si usciva solo con Esc.",
+          "fr": "Le bouton plein écran permet de nouveau d'en sortir. Avant, le lecteur restait bloqué et seule la touche Échap le fermait.",
+          "de": "Mit der Vollbild-Taste verlässt du den Vollbildmodus jetzt wieder. Vorher blieb der Player hängen und nur Esc half.",
+          "es": "El botón de pantalla completa vuelve a sacarte de la pantalla completa. Antes el reproductor se quedaba atascado y solo se salía con Esc.",
+          "pt": "O botão de tela cheia volta a tirar você da tela cheia. Antes o player ficava travado e só dava para sair com Esc."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.2.0",
     "date": "2026-12-12",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.2.0 - Fewer Ads When Streams Start, Drops & Sign In With a Code",
       "it": "Twitch Retold v3.2.0 - Meno pubblicità all'inizio delle live, Drops e accesso con codice",
