@@ -2,6 +2,51 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "support-kofi-supporters-tv-2026-12",
+      "level": "info",
+      "priority": 76,
+      "repeatEveryLaunches": 0,
+      "platforms": [
+        "tv"
+      ],
+      "art": "pixel-kofi",
+      "badge": {
+        "it": "Supporters",
+        "en": "Supporters",
+        "fr": "Supporters",
+        "de": "Supporters",
+        "es": "Supporters",
+        "pt": "Supporters"
+      },
+      "title": {
+        "it": "Grazie a chi ci sostiene",
+        "en": "Thank you to everyone who supports us",
+        "fr": "Merci à ceux qui nous soutiennent",
+        "de": "Danke an alle, die uns unterstützen",
+        "es": "Gracias a quienes nos apoyan",
+        "pt": "Obrigado a quem nos apoia"
+      },
+      "body": {
+        "it": "Siamo il team di Twitch Retold. È merito vostro se l'app resta gratuita e senza pubblicità: le donazioni pagano i server e le ore di test. Chi ci sostiene ha ora una pagina tutta sua, nel menu a sinistra.",
+        "en": "We're the Twitch Retold team. Thanks to you the app stays free and ad-free: donations pay for the servers and the hours of testing. The people who support us now have a page of their own, in the left menu.",
+        "fr": "Nous sommes l'équipe de Twitch Retold. Grâce à vous, l'application reste gratuite et sans publicité : les dons paient les serveurs et les heures de test. Ceux qui nous soutiennent ont leur page, dans le menu de gauche.",
+        "de": "Wir sind das Team von Twitch Retold. Dank euch bleibt die App kostenlos und werbefrei: Spenden bezahlen die Server und die Teststunden. Wer uns unterstützt, hat jetzt eine eigene Seite im linken Menü.",
+        "es": "Somos el equipo de Twitch Retold. Gracias a vosotros la app sigue gratis y sin anuncios: las donaciones pagan los servidores y las horas de pruebas. Quienes nos apoyan tienen ya su propia página, en el menú de la izquierda.",
+        "pt": "Somos a equipe do Twitch Retold. É graças a vocês que o app segue gratuito e sem anúncios: as doações pagam os servidores e as horas de testes. Quem nos apoia agora tem uma página própria, no menu à esquerda."
+      },
+      "cta": {
+        "label": {
+          "it": "Inquadra il QR col telefono",
+          "en": "Scan the QR with your phone",
+          "fr": "Scannez le QR avec le téléphone",
+          "de": "QR-Code mit dem Handy scannen",
+          "es": "Escanea el QR con el móvil",
+          "pt": "Leia o QR com o celular"
+        },
+        "url": "https://ko-fi.com/twitchretold"
+      }
+    },
+    {
       "id": "join-telegram-channel-tv",
       "level": "info",
       "priority": 60,
