@@ -5,7 +5,7 @@
 
 # Twitch Retold
 
-**The Ultimate, Ultra-Clean & Ad-Free Desktop & Mobile Experience for Twitch**
+**Twitch without the ads, on your PC, your phone and your TV.**
 
 [![Desktop](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=v*&color=9146FF&label=desktop&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
 [![Android](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=mobile-v*&color=3DDC84&label=android&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.1.3)
@@ -20,77 +20,262 @@
 ---
 
 <p align="center">
-  <b>Twitch Retold</b> is a modern, standalone client engineered to provide the cleanest, fastest, and most immersive Twitch viewing experience on Desktop and Android — completely free and ad-free.
+  Twitch Retold is a free app for watching Twitch with far fewer interruptions. Lives and VODs play at full quality, chat stays in sync, and the app looks and feels like Twitch, only cleaner. It runs on Windows, macOS, Linux, Android and Android TV.
 </p>
 
-[📥 **Download Latest Releases (Windows / Android / macOS / Linux)**](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases) • [📢 **Telegram Channel**](https://t.me/twitch_retold) • [☕ **Support on Ko-fi**](https://ko-fi.com/twitchretold)
+[**Download the latest version**](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases) · [**Telegram channel**](https://t.me/twitch_retold) · [**Support us on Ko-fi**](https://ko-fi.com/twitchretold)
 
 <p align="center">
-  <a href="#app-preview"><b>📸 Previews</b></a> •
-  <a href="#mobile-features"><b>📱 Mobile</b></a> •
-  <a href="#retoldshield"><b>🛡️ RetoldShield</b></a> •
-  <a href="#benchmark-dataset"><b>📊 Benchmarks</b></a> •
-  <a href="#key-features"><b>✨ Features</b></a> •
-  <a href="#installation"><b>🚀 Install</b></a> •
-  <a href="#shortcuts"><b>⌨️ Shortcuts</b></a> •
-  <a href="#virustotal-scans"><b>🧪 VirusTotal</b></a>
+  <a href="#app-preview"><b>Screenshots</b></a> ·
+  <a href="#retoldshield"><b>RetoldShield</b></a> ·
+  <a href="#benchmark-dataset"><b>Benchmarks</b></a> ·
+  <a href="#key-features"><b>Features</b></a> ·
+  <a href="#installation"><b>Install</b></a> ·
+  <a href="#virustotal-scans"><b>VirusTotal</b></a>
 </p>
 
 ---
 
 <details>
-  <summary><b>📑 Table of Contents (click to expand)</b></summary>
+  <summary><b>Table of contents</b></summary>
   <br/>
 
-  - [🧪 VirusTotal Scans](#virustotal-scans)
-  - [📸 App Preview & Interface](#app-preview)
-    - [📱 Android Previews](#android-preview)
-    - [🖥️ Desktop Previews](#desktop-preview)
-  - [📱 Mobile Features (Android)](#mobile-features)
-  - [🛡️ RetoldShield Engine](#retoldshield)
-    - [📊 Real-World Benchmark](#benchmark-comparison)
-    - [🔬 Benchmark Dataset & Verification](#benchmark-dataset)
-    - [⚖️ Performance Comparison Matrix](#performance-matrix)
-  - [✨ Key Features & Enhancements](#key-features)
-    - [1. RetoldShield Zero-Ad Engine](#feature-retoldshield)
-    - [2. Deep Black OLED Theme](#feature-oled)
-    - [3. Sub-Only VOD Unlocker](#feature-vod)
-    - [4. Muted VOD Audio Recovery](#feature-vod-unmute)
-    - [5. 7TV, BetterTTV & FrankerFaceZ Emotes](#feature-emotes)
-    - [6. Playlist & Series Binge Player](#feature-binge)
-    - [7. Watch History & Smart Timestamp Resume](#feature-history)
-    - [8. Full Localization & Customization](#feature-settings)
-    - [9. Native Auto-Updater](#feature-updater)
-    - [10. Multistream](#feature-multistream)
-    - [11. Channel Pages](#feature-channel)
-  - [🚀 Installation & Getting Started](#installation)
+  - [App preview](#app-preview)
+  - [RetoldShield](#retoldshield)
+    - [Benchmark](#benchmark-comparison)
+    - [How the benchmark was made](#benchmark-dataset)
+    - [Comparison table](#performance-matrix)
+  - [Features](#key-features)
+    - [On every platform](#features-all)
+    - [Desktop](#features-desktop)
+    - [Android](#features-android)
+    - [Android TV](#features-tv)
+  - [Installation](#installation)
     - [Windows](#install-windows)
     - [Android](#install-android)
+    - [Android TV](#install-tv)
     - [macOS](#install-macos)
     - [Linux](#install-linux)
-  - [⌨️ Shortcuts & Hotkeys (Desktop)](#shortcuts)
-  - [📢 Official Telegram Channel](#telegram-channel)
-  - [⭐ Show Your Support](#support)
+  - [Keyboard shortcuts](#shortcuts)
+  - [VirusTotal scans](#virustotal-scans)
+  - [Telegram channel](#telegram-channel)
+  - [Contact us](#contact)
+  - [Support the project](#support)
 </details>
 
 ---
 
 </div>
 
-## News from the developer
+<a id="app-preview"></a>
+## App preview
 
-**The Coterie beta is now available to download for Windows.** Coterie is another project from the creator of Twitch Retold. Coterie is a Windows workspace for AI coding CLIs: one model plans, others build in parallel, and a different model reviews the changes.
+> Click any screenshot to open it full size.
 
-The Twitch Retold team thanks everyone who downloads Coterie!
+### Android
 
-[Download the Coterie beta for Windows](https://offlinestudio.eu/coterie#download) · [Coterie documentation and feedback on GitHub](https://github.com/CoterieApp/Coterie)
+<table>
+  <tr>
+    <td align="center"><a href="img/mobile/M1.jpg"><img src="img/mobile/M1.jpg" alt="Twitch Retold on Android: Home" width="260" /></a></td>
+    <td align="center"><a href="img/mobile/M2.jpg"><img src="img/mobile/M2.jpg" alt="Twitch Retold on Android: Browse" width="260" /></a></td>
+    <td align="center"><a href="img/mobile/M3.jpg"><img src="img/mobile/M3.jpg" alt="Twitch Retold on Android: a live with chat" width="260" /></a></td>
+    <td align="center"><a href="img/mobile/M4.jpg"><img src="img/mobile/M4.jpg" alt="Twitch Retold on Android: channel page" width="260" /></a></td>
+    <td align="center"><a href="img/mobile/M5.jpg"><img src="img/mobile/M5.jpg" alt="Twitch Retold on Android: Settings" width="260" /></a></td>
+  </tr>
+</table>
+
+### Desktop
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="img/desktop/HomePage.png"><img src="img/desktop/HomePage.png" alt="Home" width="420" /></a><br /><sub><b>Home</b></sub></td>
+    <td align="center" width="50%"><a href="img/desktop/Categories.png"><img src="img/desktop/Categories.png" alt="Browse and categories" width="420" /></a><br /><sub><b>Browse</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="img/desktop/LastWatched.png"><img src="img/desktop/LastWatched.png" alt="Recent lives and VODs" width="420" /></a><br /><sub><b>Recent lives and VODs</b></sub></td>
+    <td align="center" width="50%"><a href="img/desktop/Settings.png"><img src="img/desktop/Settings.png" alt="Settings" width="420" /></a><br /><sub><b>Settings</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="img/desktop/Supporters.png"><img src="img/desktop/Supporters.png" alt="Supporters" width="420" /></a><br /><sub><b>Supporters</b></sub></td>
+    <td align="center" width="50%"><a href="img/desktop/Contact.png"><img src="img/desktop/Contact.png" alt="Contact us" width="420" /></a><br /><sub><b>Contact us</b></sub></td>
+  </tr>
+</table>
+
+---
+
+<a id="retoldshield"></a>
+## RetoldShield
+
+RetoldShield is the ad protection built into Twitch Retold, on by default on every platform.
+
+Many ad blockers for Twitch send the stream through a proxy server, which often lowers the quality during ads and adds delay. RetoldShield runs on your device instead: the picture stays at the quality you picked, including 2K when the channel offers it, and chat stays in sync with the video.
+
+**New in RetoldShield 2.0:**
+- **Far fewer ads when a stream starts.** It gets the channels you watch most ready in advance, so the ad at the start of a live is skipped much more often. In our lab, on channels it had ready, about 4 openings in 100 still showed the opening ad, against about 76 in 100 before. Channels it hasn't prepared, for example one you open from a link, behave as before. Your viewing habits stay anonymous and sync with your other devices only when you're signed in.
+- **Back where you left off.** After an ad break the stream picks up exactly where it stopped.
+- **Less data.** It uses about 40% less network while you watch: about 3 MB per hour for each channel, on top of the video.
+- **2K without ads.** Lives in 2K (1440p) stay ad-free when you're signed in to Twitch.
+
+No ad blocker catches everything, and Twitch changes how ads work from time to time. When something gets through, we measure it and publish the numbers, including the misses.
+
+---
+
+<a id="benchmark-comparison"></a>
+### RetoldShield 2.0 in our lab
+
+We ran RetoldShield 2.0 for five hours on 80 live channels at a time, opening and watching channels the way a person would, and compared it with the previous version on the same channels at the same moments.
+
+<p align="center">
+  <img src="img/benchmark/rs2-stream-start.png" alt="Ads at the start of a live: about 4% got through on prepared channels, about 76% on channels not prepared" width="100%" />
+</p>
+
+<p align="center">
+  <img src="img/benchmark/rs2-data-use.png" alt="Extra data per channel watched: 3.1 MB per hour with RetoldShield 2.0, 5.6 MB per hour before" width="100%" />
+</p>
+
+Ads in the middle of a live: none got through in this run, as with the previous version.
+
+### Benchmark: RetoldShield and the older blocker
+
+We recorded real Twitch lives (**9,072 playlists**, **131,200 video segments** and **951 ad breaks** on 10 popular channels) and replayed the same recording through each blocker, so anyone can repeat the comparison from the published files.
+
+<p align="center">
+  <img src="img/benchmark/benchmark-replay.png" alt="Interruptions while removing ads: RetoldShield 0, older built-in blocker 340" width="100%" />
+</p>
+
+---
+
+<a id="benchmark-dataset"></a>
+### How the benchmark was made
+
+- **Real lives, not tests in a lab.** The data comes from live Twitch broadcasts (esports, big streamers, IRL channels). A second, wider recording covers **1,013 channel openings across 413 channels** and measures what happens in the first seconds after you open a channel.
+- **The same app you download.** We tested the same version that ships in our releases, on normal Twitch servers and a normal connection.
+- **No AI.** RetoldShield does not use machine learning or guesses.
+- **Open data.** All measurements and logs are in [`benchmark-dataset/`](./benchmark-dataset/). They contain no account data, no IP addresses and no tokens. You can also open [`benchmark-dataset/benchmarks/viewer.html`](./benchmark-dataset/benchmarks/viewer.html) in your browser to explore the results.
+- **What these numbers don't cover.** They describe ads placed inside the video. Twitch also shows some ads outside the video, and those are not in this recording. The RetoldShield 2.0 lab numbers above are a summary of our own runs: their raw files are not in `benchmark-dataset/`.
+
+<a id="performance-matrix"></a>
+### Comparison table
+
+| | **RetoldShield** | **Older built-in blocker** | **PurpleTV / TTV LOL** *(proxy, not measured by us)* | **Twitch without protection** |
+| :--- | :---: | :---: | :---: | :---: |
+| **Ads removed** *(ad breaks during the live, this recording)* | **951 of 951** | 951 of 951 | about 90 to 95% | none, 951 ads shown |
+| **Ads when you open a live** *(RetoldShield 2.0, our lab)* | **About 4% got through on channels it had prepared, about 76% on the others** | not measured | some slip through | shown every time Twitch has one |
+| **Quality during ads** | **Your chosen quality, 2K included** | Your chosen quality | Often lowered to 480p or 360p | Your chosen quality, with ads |
+| **Interruptions** | **None in this recording** | 340 *(173 offline screens, 167 freezes)* | 185 *(dropped connections and timeouts)* | None |
+| **Extra data per channel watched** *(RetoldShield 2.0, our lab)* | **3.1 MB per hour** (5.6 MB before 2.0) | not measured | not measured | none |
+| **Added delay** | **under 1 ms** | under 1 ms | 350 to 600 ms | none |
+| **Chat in sync with the video** | **Yes** | Yes | Often behind | Yes |
+| **Depends on an outside server** | **No, it runs on your device** | No | Yes, stops if the proxy goes down | No |
+| **Three streams at once** | **101 of 101 ads removed, no freezes** | Can fall out of sync | Can slow down at busy hours | Ads on every stream |
+
+> The RetoldShield, older blocker and unprotected columns come from the published recording: you can recompute those numbers from [`benchmark-dataset/`](./benchmark-dataset/). The two rows marked *RetoldShield 2.0, our lab* come from our own runs of 10 December 2026, whose raw files are not in that folder. We did not measure the proxy column ourselves. It summarizes what those projects document and what users report, and it is here only for context.
+
+---
+
+<a id="key-features"></a>
+## Features
+
+<a id="features-all"></a>
+### On every platform
+
+- **RetoldShield 2.0**, described [above](#retoldshield), on by default.
+- **Star Gate.** RetoldShield and subscriber-only VODs unlock after a one-time GitHub check: a star on this repository. It takes one tap and helps more people find the project.
+- **Lives in 2K without ads** when you are signed in to Twitch and the channel streams in 2K (1440p).
+- **Drops in one click.** Each Drops campaign has a button that opens a live where Drops are active, and Twitch Retold can claim finished Drops for you (off by default).
+- **Subscriber-only VODs.** Watch past broadcasts that are locked to subscribers, with chat replay.
+- **Muted VODs.** When Twitch mutes a part of a VOD for copyright, the app recovers the original audio when Twitch still has it, and shows the muted parts on the seek bar.
+- **7TV, BetterTTV and FrankerFaceZ emotes** in chat, animated, plus an emote menu with search.
+- **History and resume.** Pick up any VOD from where you stopped. Finished lives become VODs in your history.
+- **Channel pages** with Home, Videos, Clips, Series, Schedule and About, plus follow, subscribe and reminders for upcoming lives.
+- **Six languages:** English, Italian, French, German, Spanish and Portuguese.
+- **Updates inside the app**, with a short list of what's new.
+- **Supporters.** A page that thanks everyone who supports Twitch Retold on Ko-fi, reachable from a button on Home and Browse on phones and from the left column, under Messages, on desktop.
+- **One set of icons** across desktop, phone and TV, so the app looks the same everywhere.
+
+<a id="features-desktop"></a>
+### Desktop (Windows, macOS, Linux)
+
+- **Ready as soon as your PC starts** (Windows, recommended). Twitch Retold can start quietly in the notification area, so the first ad is skipped even when you open a channel right after turning on the PC. It uses under 1 MB per hour and you can turn it off in Settings.
+- **Multistream.** Up to three lives at once, one in focus with full controls, the others alongside. One shared chat with sending per channel.
+- **Miniplayer** that keeps the live in a corner while you browse.
+- **Chat your way:** larger text sizes, highlighted words, and stream delay shown in seconds.
+- **Sign in with a code** at twitch.tv/activate, which also works if you sign in to Twitch with Google.
+- **More VOD speeds:** 1.75x, 2.5x, 3x or your own.
+- **Black OLED theme**, switched on in Settings (<kbd>F2</kbd>).
+
+<a id="features-android"></a>
+### Android
+
+- **Picture-in-picture**, and audio in the background with the screen off, with controls in the notification.
+- **Battery friendly.** Fullscreen is capped at 60 Hz on 90 and 120 Hz screens, and the app respects Battery Saver.
+- **Sign in with a code**, also with Google or Apple accounts.
+- **Fullscreen on tablets**, in landscape too.
+- **Settings made easy to search.** Options are grouped by category, with a search box on top.
+- **Black OLED theme.**
+
+<a id="features-tv"></a>
+### Android TV *(beta)*
+
+- Made for the remote: browse, follow and watch with the arrow keys.
+- RetoldShield 2.0, 2K without ads and Drops, like on the other platforms.
+- Chat next to the video, without cutting the picture.
+
+---
+
+<a id="installation"></a>
+## Installation
+
+<a id="install-windows"></a>
+### Windows
+1. Download **`Twitch-Retold-Setup-<version>.exe`** from the [latest release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases).
+2. Run the installer. If Windows SmartScreen appears, click **More info** and then **Run anyway**. This happens because the app is not code-signed: see the [VirusTotal scans](#virustotal-scans) below.
+
+<a id="install-android"></a>
+### Android
+1. Download **`Twitch_retold_<version>.apk`** from the [latest Android release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.1.3).
+2. Open the APK on your phone and confirm. If asked, allow *Install unknown apps* for your browser or file manager.
+
+<a id="install-tv"></a>
+### Android TV
+1. Download the TV APK from the [latest TV release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta12).
+2. Install it on your TV with an app such as Downloader, or from a USB stick.
+
+<a id="install-macos"></a>
+### macOS
+1. Download the DMG for your Mac (Apple menu → **About This Mac** shows *Chip* or *Processor*):
+   - Apple Silicon (M1 to M5): **`Twitch-Retold-<version>-arm64.dmg`**
+   - Intel: **`Twitch-Retold-<version>.dmg`**
+2. Open the DMG and drag **Twitch Retold** into **Applications**.
+3. If macOS says *"Twitch Retold is damaged and can't be opened"*, that is Apple's standard warning for apps that are not notarized. Open **Terminal** and run:
+   ```bash
+   xattr -cr "/Applications/Twitch Retold.app"
+   ```
+   Then open Twitch Retold from Applications as usual.
+
+> [!NOTE]
+> Each DMG only runs on its own processor. If the app shows *"Invalid or incompatible cached data (cachedDataRejected)"*, you have the wrong one: on Apple Silicon (M1 to M5), use the `-arm64.dmg`.
+
+<a id="install-linux"></a>
+### Linux
+1. **AppImage** (any distribution): download `Twitch-Retold-<version>.AppImage`, make it executable (`chmod +x Twitch-Retold-*.AppImage`) and open it.
+2. **Debian, Ubuntu, Mint**: download `twitch-retold_*_amd64.deb` and run `sudo dpkg -i twitch-retold_*_amd64.deb`.
+
+<a id="shortcuts"></a>
+## Keyboard shortcuts (desktop)
+
+| Shortcut | Action |
+| :--- | :--- |
+| <kbd>F2</kbd> | Open Twitch Retold settings |
+| <kbd>F5</kbd> | Reload the page or stream |
+| <kbd>F11</kbd> | Fullscreen |
 
 ---
 
 <a id="virustotal-scans"></a>
-## 🧪 VirusTotal Scans
+## VirusTotal scans
 
-Every installer is scanned on VirusTotal before it is announced. Twitch Retold is not code-signed, so a few engines may flag it generically: the full reports are public, and the SHA-256 lets you check that your download is the same file.
+We scan every installer on VirusTotal before announcing it. Twitch Retold is not code-signed, so a few engines may flag it with a generic warning. The full reports are public, and the SHA-256 lets you check that your download is the same file.
 
 | Platform | Version | File | Report |
 |---|---|---|---|
@@ -103,270 +288,44 @@ Every installer is scanned on VirusTotal before it is announced. Twitch Retold i
 
 ---
 
-<a id="app-preview"></a>
-## 📸 App Preview & Interface
-
-> 👉 **Click any screenshot to open it full size.**
-
-<a id="android-preview"></a>
-### 📱 Android
-
-<table>
-  <tr>
-    <td align="center"><a href="img/mobile/M1.jpg"><img src="img/mobile/M1.jpg" alt="Twitch Retold Mobile 1" width="260" /></a></td>
-    <td align="center"><a href="img/mobile/M2.jpg"><img src="img/mobile/M2.jpg" alt="Twitch Retold Mobile 2" width="260" /></a></td>
-    <td align="center"><a href="img/mobile/M3.jpg"><img src="img/mobile/M3.jpg" alt="Twitch Retold Mobile 3" width="260" /></a></td>
-    <td align="center"><a href="img/mobile/M4.jpg"><img src="img/mobile/M4.jpg" alt="Twitch Retold Mobile 4" width="260" /></a></td>
-    <td align="center"><a href="img/mobile/M5.jpg"><img src="img/mobile/M5.jpg" alt="Twitch Retold Mobile 5" width="260" /></a></td>
-  </tr>
-</table>
-
-<a id="desktop-preview"></a>
-### 🖥️ Desktop
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="img/desktop/HomePage.png"><img src="img/desktop/HomePage.png" alt="Home" width="420" /></a><br /><sub><b>Home</b></sub></td>
-    <td align="center" width="50%"><a href="img/desktop/Categories.png"><img src="img/desktop/Categories.png" alt="Browse &amp; Categories" width="420" /></a><br /><sub><b>Browse &amp; Categories</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="img/desktop/LastWatched.png"><img src="img/desktop/LastWatched.png" alt="Recent: Lives &amp; VODs" width="420" /></a><br /><sub><b>Recent: Lives &amp; VODs</b></sub></td>
-    <td align="center" width="50%"><a href="img/desktop/Settings.png"><img src="img/desktop/Settings.png" alt="Settings" width="420" /></a><br /><sub><b>Settings</b></sub></td>
-  </tr>
-</table>
-
----
-
-<a id="mobile-features"></a>
-## 📱 Mobile Features (Android)
-
-<div align="center">
-
-[![Android](https://img.shields.io/badge/Android-APK%20Direct%20Download-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/download/mobile-v3.1.3/Twitch_retold_3.1.3.apk)
-
-</div>
-
-The native Android app brings the ultra-clean, ad-free Twitch Retold experience straight to your mobile device:
-
-- 🛡️ **Advanced Stream Ad Protection**: Real-time stream ad interception for live streams and VODs powered by RetoldShield.
-- 🔓 **Sub-Only VOD Unlocker**: Watch subscriber-locked past broadcasts freely without restrictions.
-- 🔊 **Muted VOD Audio Recovery**: Restores original audio on copyright-muted VOD stretches when still reachable on Twitch's servers or CDN cache, with green/red markers right on the timeline.
-- 🎭 **Complete Emote Ecosystem**: Native rendering of 7TV, BetterTTV, and FrankerFaceZ animated emotes in live chat.
-- 📺 **Native Picture-in-Picture (PiP)**: Keep watching in a floating player while navigating other apps.
-- 🎧 **Background Audio & Lockscreen Playback**: Keep listening to live streams and VODs with your screen off, complete with notification media controls and audio-only background mode.
-- 🔋 **Battery-Friendly Playback**: 60 Hz cap in fullscreen on 90/120 Hz displays, smart Wi-Fi/wake lock handling, Android Battery Saver awareness, and lightweight GPU/chat rendering across lives and VODs.
-- 🌙 **Deep OLED Dark Theme**: Deep black aesthetic tailored for AMOLED and OLED displays.
-- 🔄 **Integrated In-App Auto-Updater**: Directly checks, downloads, and prompts installation for new APK releases.
-- ⭐ **StarGate 1-Tap Community Unlock**: Effortless GitHub verification via pre-filled Custom Tabs to unlock RetoldShield & Sub-Only VODs.
-
----
-
-<a id="retoldshield"></a>
-## 🛡️ RetoldShield — The New Standard in Ad-Free Streaming
-
-**Twitch Retold** features **RetoldShield as its default primary built-in engine** on both Desktop and Android.
-
-Unlike traditional adblock proxies that downscale video to **480p/360p** with heavy lag (+500ms), or legacy scripts that suffer from **stream blackouts and buffering loops**, **RetoldShield** delivers **advanced ad interception at native 1080p60 Source resolution without playback interruptions, proxy lag, or forced downscaling, powered by direct Twitch CDN delivery**.
-
----
-
-<a id="benchmark-comparison"></a>
-### 📊 Real-World Benchmark: RetoldShield vs. Legacy AdBlock vs. PurpleTV
-
-Evaluated across a high-stress dataset recorded directly from live Twitch broadcasts (**9,072 live playlist manifests**, **131,200 video segments**, and **951 server-side ad breaks** across 10 top live channels). Every engine is replayed against the exact same captured manifests, so the comparison is reproducible from the published files:
-
-<p align="center">
-  <img src="img/benchmark/benchmark-disruptions.png" alt="Stream Stability & Playback Disruptions" width="100%" style="border-radius: 10px; margin-bottom: 20px;" />
-</p>
-
-<p align="center">
-  <img src="img/benchmark/benchmark-quality-latency.png" alt="Stream Resolution and Latency Overhead" width="100%" style="border-radius: 10px; margin-bottom: 20px;" />
-</p>
-
-<p align="center">
-  <img src="img/benchmark/benchmark-quadrant.png" alt="Ad-Blocking Efficacy vs Stream Continuity" width="100%" style="border-radius: 10px; margin-bottom: 20px;" />
-</p>
-
-<p align="center">
-  <img src="img/benchmark/benchmark-rs-vs-purpletv-matrix.png" alt="RetoldShield vs PurpleTV Head-to-Head Comparison" width="100%" style="border-radius: 10px; margin-bottom: 20px;" />
-</p>
-
-<p align="center">
-  <img src="img/benchmark/benchmark-rs-vs-purpletv-endurance.png" alt="3-Hour Live Stream & Network Switch Behavioral Model" width="100%" style="border-radius: 10px; margin-bottom: 20px;" />
-</p>
-
----
-
-<a id="benchmark-dataset"></a>
-### Benchmark Dataset & Verification
-
-All benchmarks shown above are measured on live production Twitch streams—not in local mocks, synthetic playlists, or dev environments.
-
-- **Real live streams**: Data was captured directly from active Twitch broadcasts (esports tournaments, high-traffic streamers, IRL channels) and then replayed, byte for byte, through each engine. The comparison dataset covers **9,072 live playlist manifests (`.m3u8`)**, **131,200 video segments**, and **951 real Amazon SSAI ad breaks** (`Amazon|<id>`) from 10 channels. A second, wider dataset covers **1,013 channel entries across 413 channels** and is used to measure what happens in the first seconds after you open a channel.
-- **Production builds**: The tested engine is the exact same build shipped in our desktop and mobile releases, connecting to standard Twitch edge CDNs under normal network conditions.
-- **No AI / machine learning**: RetoldShield does not use machine learning, neural networks, or heuristic guesses. It operates via deterministic HLS parsing (RFC 8216), segment continuity tracking, and stream alignment.
-- **Open dataset**: The complete measurement data, comparison JSONs, and session logs are available in [`benchmark-dataset/`](./benchmark-dataset/). You can inspect the raw `.jsonl` files (ad classes and `#EXT-X-DATERANGE` attributes, timings, per-read verdicts; no account data, no IP addresses, no signed tokens — every capture is anonymous) or open [`benchmark-dataset/benchmarks/viewer.html`](./benchmark-dataset/benchmarks/viewer.html) in your browser to view the benchmark results.
-- **What is not covered yet**: these numbers describe ads inserted into the video stream (SSAI). Twitch also delivers ads **client-side**, outside the manifest, and those are not part of this dataset. A wider 27-hour field campaign — engine on/off control blocks, hundreds of channels, client-side ad tracking — has just been completed and its results, including the cases where an ad did get through, will be published here.
-
-<a id="performance-matrix"></a>
-### ⚖️ Performance Comparison Matrix
-
-| Metric / Feature | 🛡️ **RetoldShield** *(New Default)* | ⚙️ **Legacy AdBlock** *(In-Page)* | 🌐 **PurpleTV / TTV LOL** *(Proxy — estimated)* | 🔴 **Unprotected Twitch** |
-| :--- | :---: | :---: | :---: | :---: |
-| **Video Ad Elimination** *(SSAI, this dataset)* | **951/951 ad breaks resolved** | **951/951 ad breaks resolved** | ⚠️ 90–95% *(Ad leaks on handshake)* | 0% *(951 Ads Shown)* |
-| **Resolution During Ads** | **Native 1080p60 Source** | **Native 1080p60 Source** | ❌ **Forced 480p/360p Downscale** | 1080p60 *(With Ads)* |
-| **Stream Breakages & Stalls** | **0 Disruptions (Flawless)** | ❌ **340 Disruptions** *(173 offline, 167 freezes)* | ❌ **185 Disruptions** *(502 drops & timeout)* | 0 Disruptions |
-| **Added Network Latency** | **~0.12 ms (Direct Local Engine)** | ~0.08 ms (Direct Local) | ❌ **+350ms to +600ms (Severe Delay)** | 0 ms |
-| **Chat Synchronization** | **100% Real-Time** | 100% Real-Time | ❌ Out-of-sync *(Delayed reactions)* | 100% Real-Time |
-| **Server Dependence** | **None (100% Local Engine)** | None (100% Local Engine) | ❌ Vulnerable to proxy outages & bans | Official Twitch CDN |
-| **Multi-Window Stress Test** | **101/101 Ads Resolved (0 Stalls)** | High desync risk on multi-window | Bandwidth bottlenecks during peak hours | Constant commercial breaks |
-
-> **How to read this table.** The RetoldShield, Legacy and Unprotected columns come from the published dataset: same captured manifests, same replay, numbers you can recompute from [`benchmark-dataset/`](./benchmark-dataset/). The proxy column is **not measured by us**: it summarises what those projects document and what users report, and it is kept here only as context. Ad elimination refers to server-side ads inserted into the stream; client-side ads are a separate problem, see the note above.
-
-
----
-
-<a id="key-features"></a>
-## ✨ Key Features & Enhancements
-
-<a id="feature-retoldshield"></a>
-### 🛡️ 1. RetoldShield Zero-Ad Engine
-* Built-in by default — silently removes preroll and midroll video ads from the stream.
-* Direct CDN connection ensures zero stream buffering, no resolution drops, and real-time chat sync.
-* Real-time ad counter with accurate debouncing and 1-click counter reset.
-
-<a id="feature-oled"></a>
-### 🌙 2. Deep Black OLED Theme
-* Crafted for OLED and high-contrast IPS displays with pure `#000000` backgrounds and vibrant neon purple accents (`#a970ff`).
-* Instant real-time toggle in Settings (<kbd>F2</kbd> on Desktop / Settings dialog on Mobile).
-
-<a id="feature-vod"></a>
-### 🔓 3. Sub-Only VOD Unlocker
-* Watch subscriber-locked past broadcasts, highlights, and VODs seamlessly.
-* Synchronized chat replay and timestamp navigation preserved.
-
-<a id="feature-vod-unmute"></a>
-### 🔊 4. Muted VOD Audio Recovery (Desktop, Android & Android TV)
-* Automatically restores original audio on VOD sections muted by Twitch for copyright when the unmuted segments are still reachable on Twitch's servers or CDN cache (with automatic per-segment fallback if a stretch is no longer available).
-* Highlights copyright-flagged stretches directly on the VOD seek bar (**green** when audio was recovered, **red** when still muted) and in the scrub preview, with a toggle in player settings.
-
-<a id="feature-emotes"></a>
-### 🎭 5. 7TV, BetterTTV & FrankerFaceZ Emotes
-* Built-in support for 7TV animated emotes, personal badges, and zero-width emote stacking.
-* BetterTTV and FFZ channel emotes render directly inside native Twitch chat.
-
-<a id="feature-binge"></a>
-### 🎬 6. Playlist & Series Binge Player
-* Sequential VOD playback with automatic next-episode queuing for series, podcasts, and playthroughs.
-
-<a id="feature-history"></a>
-### ⏱️ 7. Watch History & Smart Timestamp Resume
-* Quick-access "Last Live / VODs" navigation to resume channels from your exact saved position.
-* Automatically converts finished live broadcasts into historical VODs.
-
-<a id="feature-settings"></a>
-### ⚙️ 8. Full Localization & Customization
-* 100% translated across **6 languages**: English, Italian, French, German, Spanish, and Portuguese.
-* Modular toggles: customize titlebar, hide stories, clean sidebar, and adjust layout clutter.
-
-<a id="feature-updater"></a>
-### 🔄 9. Native Auto-Updater
-* Periodic background checking with alert toasts when new releases drop.
-* Automatic in-app download and installation on both Desktop and Android.
-
-<a id="feature-multistream"></a>
-### 🖥️ 10. Multistream (Desktop)
-* Up to three lives at once: one in focus with the full player controls, the others alongside, swapped instantly.
-* One unified chat for every channel, with per-channel sending.
-
-<a id="feature-channel"></a>
-### 📺 11. Channel Pages
-* Our own channel pages, on Android and Desktop: Home, Videos, Clips, Series, Schedule and About.
-* Follow, subscribe and reminders for upcoming lives; Twitch screens such as Subscribe or Gift a sub open in the app's side panel, payments in your browser.
-
-<a id="installation"></a>
-## 🚀 Installation & Getting Started
-
-<a id="install-windows"></a>
-### 🪟 Windows:
-1. Download **`Twitch-Retold-Setup-<version>.exe`** from [Latest Releases](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases).
-2. Run the installer. If Windows Defender SmartScreen appears, click **"More info"** and then **"Run anyway"**.
-
-<a id="install-android"></a>
-### 📱 Android:
-1. Download **`Twitch_retold_<version>.apk`** from the [latest Android release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.1.3).
-2. Open the downloaded APK on your Android device and confirm installation. (If prompted, enable *"Install unknown apps"* for your browser or file manager).
-
-<a id="install-macos"></a>
-### 🍎 macOS:
-1. Download the DMG for your Mac's processor (Apple menu → **About This Mac** shows *Chip* or *Processor*):
-   - Apple Silicon (M1 / M2 / M3 / M4 / M5): **`Twitch-Retold-<version>-arm64.dmg`**
-   - Intel: **`Twitch-Retold-<version>.dmg`**
-2. Open the DMG and drag **Twitch Retold** into your **Applications** folder.
-3. **If macOS says *"Twitch Retold is damaged and can't be opened"*** (standard Apple Gatekeeper warning for free, non-notarized open-source apps downloaded from GitHub), open **Terminal** and run:
-   ```bash
-   xattr -cr "/Applications/Twitch Retold.app"
-   ```
-   Then launch **Twitch Retold** normally from Applications.
-
-> [!NOTE]
-> Each DMG only runs on its own processor. If the app shows *"Invalid or incompatible cached data (cachedDataRejected)"*, check that the DMG matches your processor: on Apple Silicon (M1–M5), always use the `-arm64.dmg`.
-
-<a id="install-linux"></a>
-### 🐧 Linux:
-1. **AppImage** (Universal): Download `Twitch-Retold-<version>.AppImage`, make it executable (`chmod +x Twitch-Retold-*.AppImage`), and launch.
-2. **Debian / Ubuntu / Mint**: Download `twitch-retold_*_amd64.deb` and run `sudo dpkg -i twitch-retold_*_amd64.deb`.
-
-<a id="shortcuts"></a>
-## ⌨️ Shortcuts & Hotkeys (Desktop)
-
-| Shortcut | Action |
-| :--- | :--- |
-| <kbd>F2</kbd> | Open **Twitch Retold Settings** modal |
-| <kbd>F5</kbd> | Reload Current Page / Stream |
-| <kbd>F11</kbd> | Toggle Fullscreen Mode |
-
----
-
 <a id="telegram-channel"></a>
-## 📢 Official Telegram Channel
+## Telegram channel
 
-Stay instantly informed about new releases, critical hotfixes, and direct installer downloads:
+New releases, fixes and direct downloads, as soon as they're out:
 
 <div align="center">
 
-[![Join Telegram Channel](https://img.shields.io/badge/📢%20Join%20Telegram%20Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/twitch_retold)
+[![Join the Telegram channel](https://img.shields.io/badge/Join%20the%20Telegram%20channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/twitch_retold)
 
-**👉 [https://t.me/twitch_retold](https://t.me/twitch_retold)**
+**[t.me/twitch_retold](https://t.me/twitch_retold)**
 
 </div>
+
+---
+
+<a id="contact"></a>
+## Contact us
+
+Questions, ideas or something that isn't working? Write to us from the app: open **Settings** and pick **Contact us** (on desktop it's under **System & Support**, on phone and TV it's in the Settings list). It works like writing an email: a subject, your message and, if you want a reply, an email, Telegram or Discord handle. Name and contact are optional. Along with your message we only send the app version and language, and we read every message.
+
+For bugs you can also [open an issue](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/issues) here on GitHub.
 
 ---
 
 <a id="support"></a>
-## ⭐ Show Your Support
+## Support the project
 
-If you find **Twitch Retold** useful, please consider giving this repository a **Star** ⭐ on GitHub and sharing it with friends! It helps more people find the project and motivates ongoing development.
-
----
-
-## ☕ Support the Project
-
-Twitch Retold is independent and **100% free**. If you appreciate our work and want to support ongoing development:
+Twitch Retold is free and has no ads, and we work on it in our free time. Donations pay for the servers behind sync and for the hours spent testing RetoldShield on real lives. If the app is useful to you, you can buy us a coffee on Ko-fi and join the people already listed on the Supporters page inside the app.
 
 <div align="center">
 
-<br>
+[![Support us on Ko-fi](https://img.shields.io/badge/Support%20us%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/twitchretold)
 
-[![Support on Ko-fi](https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/twitchretold)
-
-**👉 [https://ko-fi.com/hyperfinal](https://ko-fi.com/twitchretold)**
-
-<br>
-
-*Every coffee helps keep Twitch Retold actively updated and ad-free. Thank you! ❤️*
+**[ko-fi.com/twitchretold](https://ko-fi.com/twitchretold)**
 
 </div>
+
+Not donating? A star on this repository and a word to a friend help too.
 
 ---
 

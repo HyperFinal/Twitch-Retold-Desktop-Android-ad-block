@@ -1,8 +1,326 @@
 [
   {
+    "version": "3.2.0",
+    "date": "2026-12-12",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.2.0 - Fewer Ads When Streams Start, Drops & Sign In With a Code",
+      "it": "Twitch Retold v3.2.0 - Meno pubblicità all'inizio delle live, Drops e accesso con codice",
+      "fr": "Twitch Retold v3.2.0 - Moins de pubs au début des lives, Drops et connexion avec un code",
+      "de": "Twitch Retold v3.2.0 - Weniger Werbung am Streamstart, Drops und Anmeldung mit Code",
+      "es": "Twitch Retold v3.2.0 - Menos anuncios al empezar los directos, Drops e inicio con código",
+      "pt": "Twitch Retold v3.2.0 - Menos anúncios no início das lives, Drops e login com código"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "en": "Far fewer ads when a stream starts",
+          "it": "Molta meno pubblicità all'inizio delle live",
+          "fr": "Beaucoup moins de pubs au début des lives",
+          "de": "Viel weniger Werbung am Anfang eines Streams",
+          "es": "Muchos menos anuncios al empezar un directo",
+          "pt": "Bem menos anúncios no início das lives"
+        },
+        "desc": {
+          "en": "RetoldShield 2.0 gets the channels you watch most ready in advance, so the ad at the start of a stream is skipped much more often. Your follows and history are only used for this.",
+          "it": "RetoldShield 2.0 prepara in anticipo i canali che guardi di più, così la pubblicità all'inizio di una live viene saltata molto più spesso. Seguiti e cronologia servono solo a questo.",
+          "fr": "RetoldShield 2.0 prépare à l'avance les chaînes que vous regardez le plus, donc la pub du début d'un live est sautée bien plus souvent. Vos abonnements et votre historique ne servent qu'à cela.",
+          "de": "RetoldShield 2.0 bereitet die Kanäle, die du am meisten schaust, im Voraus vor. So wird die Werbung am Anfang eines Streams viel öfter übersprungen. Gefolgte Kanäle und Verlauf werden nur dafür genutzt.",
+          "es": "RetoldShield 2.0 prepara con antelación los canales que más ves, así el anuncio del inicio de un directo se salta mucho más a menudo. Tus seguidos y tu historial solo se usan para esto.",
+          "pt": "O RetoldShield 2.0 prepara com antecedência os canais que você mais assiste, então o anúncio do início de uma live é pulado com muito mais frequência. Seus seguidos e seu histórico só servem para isso."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Back to the stream right where you left it",
+          "it": "La live riprende da dove si era fermata",
+          "fr": "Le live reprend là où il s'était arrêté",
+          "de": "Der Stream geht genau dort weiter, wo er war",
+          "es": "El directo sigue justo donde se quedó",
+          "pt": "A live continua de onde parou"
+        },
+        "desc": {
+          "en": "After an ad break the stream picks up exactly where it stopped, with no jump or freeze. RetoldShield also uses about 40% less data while you watch.",
+          "it": "Dopo una pausa pubblicitaria la live riparte esattamente dal punto in cui si era fermata, senza salti né blocchi. In più RetoldShield consuma circa il 40% di rete in meno.",
+          "fr": "Après une coupure pub, le live reprend exactement là où il s'était arrêté, sans saut ni gel. Et RetoldShield consomme environ 40 % de données en moins.",
+          "de": "Nach einer Werbepause läuft der Stream genau an der Stelle weiter, an der er stand, ohne Sprung oder Hänger. Außerdem braucht RetoldShield etwa 40 % weniger Daten.",
+          "es": "Tras una pausa publicitaria, el directo sigue exactamente donde se había quedado, sin saltos ni parones. Además, RetoldShield gasta alrededor de un 40 % menos de datos.",
+          "pt": "Depois de uma pausa de anúncios, a live volta exatamente de onde parou, sem saltos nem travadas. E o RetoldShield gasta cerca de 40% menos dados."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "2K streams without ads",
+          "it": "Live in 2K senza pubblicità",
+          "fr": "Lives en 2K sans pub",
+          "de": "2K-Streams ohne Werbung",
+          "es": "Directos en 2K sin anuncios",
+          "pt": "Lives em 2K sem anúncios"
+        },
+        "desc": {
+          "en": "Streams in 2K (1440p) stay ad-free when you're signed in to Twitch.",
+          "it": "Le live in 2K (1440p) restano senza pubblicità quando hai fatto l'accesso a Twitch.",
+          "fr": "Les lives en 2K (1440p) restent sans pub quand vous êtes connecté à Twitch.",
+          "de": "Streams in 2K (1440p) bleiben werbefrei, wenn du bei Twitch angemeldet bist.",
+          "es": "Los directos en 2K (1440p) siguen sin anuncios cuando has iniciado sesión en Twitch.",
+          "pt": "As lives em 2K (1440p) continuam sem anúncios quando você está conectado à Twitch."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Ready as soon as your PC starts (recommended)",
+          "it": "Pronto appena accendi il PC (consigliato)",
+          "fr": "Prêt dès le démarrage du PC (recommandé)",
+          "de": "Bereit, sobald dein PC startet (empfohlen)",
+          "es": "Listo nada más encender el PC (recomendado)",
+          "pt": "Pronto assim que você liga o PC (recomendado)"
+        },
+        "desc": {
+          "en": "Twitch Retold can start quietly in the notification area when you turn on your PC, so your channels are ready the moment you open them. It's on by default and uses under 1 MB per hour.",
+          "it": "Twitch Retold può partire in silenzio nell'area di notifica quando accendi il PC, così i tuoi canali sono pronti appena li apri. È attivo di serie e usa meno di 1 MB l'ora.",
+          "fr": "Twitch Retold peut se lancer discrètement dans la zone de notification au démarrage du PC, pour que vos chaînes soient prêtes dès que vous les ouvrez. C'est activé par défaut et consomme moins de 1 Mo par heure.",
+          "de": "Twitch Retold kann beim Einschalten des PCs leise im Infobereich starten, damit deine Kanäle bereit sind, sobald du sie öffnest. Standardmäßig an, unter 1 MB pro Stunde.",
+          "es": "Twitch Retold puede arrancar en silencio en el área de notificaciones al encender el PC, así tus canales están listos en cuanto los abres. Viene activado y usa menos de 1 MB por hora.",
+          "pt": "O Twitch Retold pode iniciar discretamente na área de notificação quando você liga o PC, para que seus canais estejam prontos assim que você os abrir. Vem ativado e usa menos de 1 MB por hora."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Drops in one click (#37)",
+          "it": "Drops con un clic (#37)",
+          "fr": "Les Drops en un clic (#37)",
+          "de": "Drops mit einem Klick (#37)",
+          "es": "Drops con un clic (#37)",
+          "pt": "Drops com um clique (#37)"
+        },
+        "desc": {
+          "en": "Every Drops campaign has a button that opens a stream where Drops are active. You can also let Twitch Retold claim finished Drops for you, with a notification (off by default).",
+          "it": "Ogni campagna Drops ha un pulsante che apre una live con i Drops attivi. Puoi anche lasciare che Twitch Retold riscatti per te i Drops completati, con una notifica (spento di serie).",
+          "fr": "Chaque campagne Drops a un bouton qui ouvre un live où les Drops sont actifs. Twitch Retold peut aussi récupérer pour vous les Drops terminés, avec une notification (désactivé par défaut).",
+          "de": "Jede Drops-Kampagne hat eine Schaltfläche, die einen Stream mit aktiven Drops öffnet. Twitch Retold kann fertige Drops auch für dich einlösen und dich benachrichtigen (standardmäßig aus).",
+          "es": "Cada campaña de Drops tiene un botón que abre un directo con los Drops activos. También puedes dejar que Twitch Retold reclame por ti los Drops terminados, con una notificación (desactivado por defecto).",
+          "pt": "Cada campanha de Drops tem um botão que abre uma live com os Drops ativos. Você também pode deixar o Twitch Retold resgatar os Drops concluídos por você, com uma notificação (desativado por padrão)."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Sign in with a code (#35)",
+          "it": "Accesso con un codice (#35)",
+          "fr": "Connexion avec un code (#35)",
+          "de": "Anmeldung mit einem Code (#35)",
+          "es": "Inicio de sesión con un código (#35)",
+          "pt": "Login com um código (#35)"
+        },
+        "desc": {
+          "en": "Sign in by entering a code at twitch.tv/activate from any browser. It also works if you use Google to sign in to Twitch.",
+          "it": "Accedi inserendo un codice su twitch.tv/activate da qualsiasi browser. Funziona anche se entri in Twitch con Google.",
+          "fr": "Connectez-vous en saisissant un code sur twitch.tv/activate depuis n'importe quel navigateur. Ça marche aussi si vous vous connectez à Twitch avec Google.",
+          "de": "Melde dich mit einem Code auf twitch.tv/activate in einem beliebigen Browser an. Das klappt auch, wenn du dich bei Twitch mit Google anmeldest.",
+          "es": "Inicia sesión introduciendo un código en twitch.tv/activate desde cualquier navegador. También funciona si entras en Twitch con Google.",
+          "pt": "Entre digitando um código em twitch.tv/activate em qualquer navegador. Também funciona se você entra na Twitch com o Google."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "New emote menu and a Chat tab (#36)",
+          "it": "Nuovo menu delle emote e scheda Chat (#36)",
+          "fr": "Nouveau menu des emotes et onglet Chat (#36)",
+          "de": "Neues Emote-Menü und Chat-Tab (#36)",
+          "es": "Nuevo menú de emotes y pestaña Chat (#36)",
+          "pt": "Novo menu de emotes e aba Chat (#36)"
+        },
+        "desc": {
+          "en": "Emotes are sorted into tabs for Twitch, 7TV, BTTV and FFZ, with search and the channel's subscriber emotes. The new button sits where the old emote button was. The channel page also has a Chat tab that works when the channel is offline.",
+          "it": "Le emote sono divise in schede per Twitch, 7TV, BTTV e FFZ, con la ricerca e le emote per abbonati del canale. Il nuovo tasto sta dove c'era quello delle emote. La pagina del canale ha anche una scheda Chat, che funziona a canale offline.",
+          "fr": "Les emotes sont rangées dans des onglets Twitch, 7TV, BTTV et FFZ, avec la recherche et les emotes d'abonnés de la chaîne. Le nouveau bouton est à la place de l'ancien. La page de la chaîne a aussi un onglet Chat, qui fonctionne quand la chaîne est hors ligne.",
+          "de": "Die Emotes sind nach Twitch, 7TV, BTTV und FFZ sortiert, mit Suche und den Abonnenten-Emotes des Kanals. Der neue Knopf sitzt dort, wo der alte Emote-Knopf war. Die Kanalseite hat außerdem einen Chat-Tab, der auch offline funktioniert.",
+          "es": "Los emotes están ordenados en pestañas de Twitch, 7TV, BTTV y FFZ, con búsqueda y los emotes para suscriptores del canal. El nuevo botón está donde estaba el anterior. La página del canal tiene además una pestaña Chat, que funciona con el canal desconectado.",
+          "pt": "Os emotes ficam em abas da Twitch, 7TV, BTTV e FFZ, com busca e os emotes para assinantes do canal. O novo botão fica onde estava o antigo. A página do canal também tem uma aba Chat, que funciona com o canal offline."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Bigger chat text and highlighted words (#29)",
+          "it": "Testo della chat più grande e parole evidenziate (#29)",
+          "fr": "Texte du chat plus grand et mots en évidence (#29)",
+          "de": "Größerer Chat-Text und hervorgehobene Wörter (#29)",
+          "es": "Texto del chat más grande y palabras resaltadas (#29)",
+          "pt": "Texto do chat maior e palavras destacadas (#29)"
+        },
+        "desc": {
+          "en": "Two new chat text sizes, Extra large and Huge. You can also pick words to highlight in chat and see the stream latency in seconds.",
+          "it": "Due nuove dimensioni del testo della chat, Molto grande ed Enorme. Puoi anche scegliere parole da evidenziare in chat e vedere la latenza della live in secondi.",
+          "fr": "Deux nouvelles tailles de texte du chat, Très grand et Énorme. Vous pouvez aussi choisir des mots à mettre en évidence et voir la latence du live en secondes.",
+          "de": "Zwei neue Textgrößen für den Chat, Extra groß und Riesig. Du kannst außerdem Wörter zum Hervorheben wählen und die Latenz des Streams in Sekunden sehen.",
+          "es": "Dos nuevos tamaños de texto del chat, Extra grande y Enorme. También puedes elegir palabras para resaltar en el chat y ver la latencia del directo en segundos.",
+          "pt": "Dois novos tamanhos de texto do chat, Extra grande e Enorme. Você também pode escolher palavras para destacar no chat e ver a latência da live em segundos."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "More VOD speeds",
+          "it": "Più velocità per i VOD",
+          "fr": "Plus de vitesses pour les VOD",
+          "de": "Mehr Geschwindigkeiten für VODs",
+          "es": "Más velocidades para los VOD",
+          "pt": "Mais velocidades para os VODs"
+        },
+        "desc": {
+          "en": "1.75x, 2.5x, 3x and a speed of your own, as many of you asked in the survey.",
+          "it": "1.75x, 2.5x, 3x e una velocità a tua scelta, come in tanti avete chiesto nel sondaggio.",
+          "fr": "1.75x, 2.5x, 3x et une vitesse au choix, comme beaucoup d'entre vous l'ont demandé dans le sondage.",
+          "de": "1.75x, 2.5x, 3x und eine eigene Geschwindigkeit, wie viele von euch es in der Umfrage gewünscht haben.",
+          "es": "1.75x, 2.5x, 3x y una velocidad a tu gusto, como muchos pedisteis en la encuesta.",
+          "pt": "1.75x, 2.5x, 3x e uma velocidade à sua escolha, como muitos de vocês pediram na pesquisa."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Supporters",
+          "it": "Supporters",
+          "fr": "Supporters",
+          "de": "Supporters",
+          "es": "Supporters",
+          "pt": "Supporters"
+        },
+        "desc": {
+          "en": "A new page thanks everyone who supports Twitch Retold on Ko-fi. You'll find it in the side column, on Home and Following, and behind the Ko-fi button in the title bar.",
+          "it": "Una nuova pagina ringrazia chi sostiene Twitch Retold su Ko-fi. La trovi nella colonna laterale, in Home e Seguiti, e dietro il pulsante Ko-fi nella barra del titolo.",
+          "fr": "Une nouvelle page remercie tous ceux qui soutiennent Twitch Retold sur Ko-fi. Elle se trouve dans la colonne latérale, sur Accueil et Suivis, et derrière le bouton Ko-fi de la barre de titre.",
+          "de": "Eine neue Seite dankt allen, die Twitch Retold auf Ko-fi unterstützen. Du findest sie in der Seitenleiste, auf Startseite und Gefolgt und hinter der Ko-fi-Taste in der Titelleiste.",
+          "es": "Una nueva página da las gracias a todos los que apoyan Twitch Retold en Ko-fi. La encontrarás en la columna lateral, en Inicio y Seguidos, y tras el botón de Ko-fi de la barra de título.",
+          "pt": "Uma nova página agradece a todos que apoiam o Twitch Retold no Ko-fi. Ela está na coluna lateral, em Início e Seguindo, e atrás do botão do Ko-fi na barra de título."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Contact us",
+          "it": "Contattaci",
+          "fr": "Nous contacter",
+          "de": "Kontakt",
+          "es": "Contáctanos",
+          "pt": "Fale com a gente"
+        },
+        "desc": {
+          "en": "You can write to our team from Settings, under System & Support.",
+          "it": "Puoi scrivere al nostro team dalle Impostazioni, in Sistema e supporto.",
+          "fr": "Vous pouvez écrire à notre équipe depuis les Réglages, dans Système et assistance.",
+          "de": "Du kannst unserem Team aus den Einstellungen schreiben, unter System und Support.",
+          "es": "Puedes escribir a nuestro equipo desde Ajustes, en Sistema y soporte.",
+          "pt": "Você pode escrever para a nossa equipe nas Configurações, em Sistema e suporte."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "A fresh look",
+          "it": "Un aspetto più curato",
+          "fr": "Un nouveau style",
+          "de": "Frischer Look",
+          "es": "Un aspecto renovado",
+          "pt": "Visual renovado"
+        },
+        "desc": {
+          "en": "New icons across the app and a redesigned Star Gate window.",
+          "it": "Nuove icone in tutta l'app e una finestra Star Gate ridisegnata.",
+          "fr": "De nouvelles icônes dans toute l'application et une fenêtre Star Gate redessinée.",
+          "de": "Neue Symbole in der ganzen App und ein neu gestaltetes Star-Gate-Fenster.",
+          "es": "Nuevos iconos en toda la app y una ventana Star Gate rediseñada.",
+          "pt": "Novos ícones em todo o app e uma janela Star Gate redesenhada."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Simpler 7TV menu",
+          "it": "Menu 7TV più semplice",
+          "fr": "Menu 7TV plus simple",
+          "de": "Einfacheres 7TV-Menü",
+          "es": "Menú de 7TV más sencillo",
+          "pt": "Menu do 7TV mais simples"
+        },
+        "desc": {
+          "en": "We removed the 7TV options that changed the player and Twitch's look, and set them back to default.",
+          "it": "Abbiamo tolto le opzioni di 7TV che modificavano il player e l'aspetto di Twitch, riportandole ai valori di serie.",
+          "fr": "Nous avons retiré les options 7TV qui modifiaient le lecteur et l'apparence de Twitch, et rétabli leurs valeurs par défaut.",
+          "de": "Wir haben die 7TV-Optionen entfernt, die den Player und das Aussehen von Twitch veränderten, und auf Standard zurückgesetzt.",
+          "es": "Quitamos las opciones de 7TV que cambiaban el reproductor y el aspecto de Twitch, y las dejamos como vienen.",
+          "pt": "Removemos as opções do 7TV que mudavam o player e a aparência da Twitch, voltando ao padrão."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "The miniplayer shows the stream again (#31)",
+          "it": "Il miniplayer mostra di nuovo la live (#31)",
+          "fr": "Le mini-lecteur affiche de nouveau le live (#31)",
+          "de": "Der Miniplayer zeigt den Stream wieder (#31)",
+          "es": "El minirreproductor vuelve a mostrar el directo (#31)",
+          "pt": "O miniplayer mostra a live de novo (#31)"
+        },
+        "desc": {
+          "en": "The picture is back in the miniplayer, and clicking it takes you back to the stream.",
+          "it": "L'immagine è tornata nel miniplayer, e cliccandolo torni alla live.",
+          "fr": "L'image est revenue dans le mini-lecteur, et un clic vous ramène au live.",
+          "de": "Das Bild ist im Miniplayer zurück, und ein Klick bringt dich zum Stream.",
+          "es": "La imagen ha vuelto al minirreproductor, y al pulsarlo vuelves al directo.",
+          "pt": "A imagem voltou ao miniplayer, e clicar nele leva você de volta à live."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Smooth typing in chat (#32)",
+          "it": "Scrivere in chat è di nuovo fluido (#32)",
+          "fr": "Écrire dans le chat est de nouveau fluide (#32)",
+          "de": "Flüssiges Tippen im Chat (#32)",
+          "es": "Escribir en el chat vuelve a ser fluido (#32)",
+          "pt": "Digitar no chat voltou a ser fluido (#32)"
+        },
+        "desc": {
+          "en": "Deleting text in chat no longer makes the app stutter.",
+          "it": "Cancellare il testo in chat non fa più scattare l'app.",
+          "fr": "Effacer du texte dans le chat ne fait plus saccader l'application.",
+          "de": "Text im Chat zu löschen lässt die App nicht mehr ruckeln.",
+          "es": "Borrar texto en el chat ya no hace que la app dé tirones.",
+          "pt": "Apagar texto no chat não faz mais o app travar."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Smaller fixes",
+          "it": "Piccole correzioni",
+          "fr": "Petites corrections",
+          "de": "Kleinere Korrekturen",
+          "es": "Pequeñas correcciones",
+          "pt": "Pequenas correções"
+        },
+        "desc": {
+          "en": "7TV emotes load again, ad breaks are recognized more reliably, and the blocked-ads counter now counts each ad break once.",
+          "it": "Le emote 7TV si caricano di nuovo, le pause pubblicitarie vengono riconosciute meglio e il contatore delle pubblicità conta ogni pausa una volta sola.",
+          "fr": "Les emotes 7TV se chargent de nouveau, les coupures pub sont mieux reconnues et le compteur de pubs compte chaque coupure une seule fois.",
+          "de": "7TV-Emotes werden wieder geladen, Werbepausen werden zuverlässiger erkannt, und der Werbezähler zählt jede Pause nur einmal.",
+          "es": "Los emotes de 7TV vuelven a cargarse, las pausas publicitarias se reconocen mejor y el contador de anuncios cuenta cada pausa una sola vez.",
+          "pt": "Os emotes do 7TV carregam de novo, as pausas de anúncios são reconhecidas melhor e o contador de anúncios conta cada pausa uma vez só."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.1.4",
     "date": "2026-12-09",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.1.4 - Quality Menu Fix, Multistream Split View & Pop-Out Windows"
     },
