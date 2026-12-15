@@ -1,8 +1,60 @@
 [
   {
+    "version": "3.2.2",
+    "date": "2026-12-15",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.2.2 - Scroll to Adjust Volume & Emote Stability",
+      "it": "Twitch Retold v3.2.2 - Volume con la rotella ed emote più stabili",
+      "fr": "Twitch Retold v3.2.2 - Volume à la molette et emotes plus stables",
+      "de": "Twitch Retold v3.2.2 - Lautstärke per Mausrad und stabilere Emotes",
+      "es": "Twitch Retold v3.2.2 - Volumen con la rueda y emotes más estables",
+      "pt": "Twitch Retold v3.2.2 - Volume na rolagem e emotes mais estáveis"
+    },
+    "items": [
+      {
+        "type": "new",
+        "title": {
+          "en": "Scroll on the video to change volume (#40)",
+          "it": "Rotella sul video per cambiare il volume (#40)",
+          "fr": "Molette sur la vidéo pour régler le volume (#40)",
+          "de": "Mausrad auf dem Video für die Lautstärke (#40)",
+          "es": "Rueda sobre el vídeo para cambiar el volumen (#40)",
+          "pt": "Rolagem no vídeo para mudar o volume (#40)"
+        },
+        "desc": {
+          "en": "You can now use the mouse wheel directly over any live stream, VOD or clip to raise or lower the volume, with a small indicator on screen.",
+          "it": "Ora puoi usare la rotella del mouse direttamente sul video di live, VOD e clip per alzare o abbassare il volume, con un piccolo indicatore sullo schermo.",
+          "fr": "Vous pouvez maintenant utiliser la molette directement sur un live, une VOD ou un clip pour monter ou baisser le volume, avec un petit indicateur à l'écran.",
+          "de": "Du kannst jetzt direkt über jedem Stream, VOD oder Clip mit dem Mausrad die Lautstärke ändern, inklusive kleinem Hinweis im Bild.",
+          "es": "Ahora puedes usar la rueda del ratón directamente sobre cualquier directo, VOD o clip para subir o bajar el volumen, con un pequeño indicador en pantalla.",
+          "pt": "Agora você pode usar a roda do mouse direto em qualquer live, VOD ou clipe para aumentar ou diminuir o volume, com um pequeno indicador na tela."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "7TV and BetterTTV emotes stop dropping out",
+          "it": "Le emote 7TV e BetterTTV non spariscono più",
+          "fr": "Les emotes 7TV et BetterTTV ne se coupent plus",
+          "de": "7TV- und BetterTTV-Emotes fallen nicht mehr aus",
+          "es": "Los emotes de 7TV y BetterTTV dejan de fallar",
+          "pt": "Os emotes de 7TV e BetterTTV não param mais de funcionar"
+        },
+        "desc": {
+          "en": "7TV and BetterTTV now wait for a real Twitch page before starting and retry on their own if loading hiccups, so emotes stay working through the whole session.",
+          "it": "7TV e BetterTTV ora aspettano una pagina Twitch vera prima di partire e riprovano da soli se qualcosa va storto nel caricamento, così le emote restano attive per tutta la sessione.",
+          "fr": "7TV et BetterTTV attendent désormais une vraie page Twitch avant de se lancer et réessaient tout seuls en cas de souci réseau, pour que les emotes restent actives toute la session.",
+          "de": "7TV und BetterTTV warten jetzt auf eine echte Twitch-Seite und versuchen es bei Ladeproblemen automatisch erneut, damit Emotes zuverlässig bleiben.",
+          "es": "7TV y BetterTTV ahora esperan a una página real de Twitch antes de arrancar y reintentan solos si falla la carga, para que los emotes sigan funcionando toda la sesión.",
+          "pt": "7TV e BetterTTV agora esperam uma página real da Twitch antes de iniciar e tentam de novo sozinhos se houver falha, mantendo os emotes funcionando na sessão toda."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.2.1",
     "date": "2026-12-13",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.2.1 - Fullscreen Button Fix",
       "it": "Twitch Retold v3.2.1 - Correzione del tasto schermo intero",
