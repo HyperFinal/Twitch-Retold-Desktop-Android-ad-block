@@ -113,43 +113,43 @@
         "pt": "Chegou o Twitch Retold Mobile {version}!"
       },
       "body": {
-        "it": "La versione Android è arrivata alla {version}: messaggi precedenti in chat, badge della chat, luminosità automatica e fix del login.",
-        "en": "The Android app is now at {version}: recent chat history, chat badges, automatic brightness and Android login fix.",
-        "fr": "L'app Android passe en {version} : historique récent du chat, badges, luminosité automatique et correctif de connexion.",
-        "de": "Die Android-App ist bei {version}: Chat-Verlauf, Chat-Abzeichen, automatische Helligkeit und Login-Fix.",
-        "es": "La app de Android ya está en la {version}: historial reciente del chat, insignias, brillo automático y arreglo del login.",
-        "pt": "O app Android chegou à {version}: histórico recente do chat, distintivos, brilho automático e correção no login."
+        "it": "La versione Android è arrivata alla {version}: chat originale di Twitch nel player live, ricerca sistemata, riscatto bonus punti e RetoldShield 2.0 più reattivo.",
+        "en": "The Android app is now at {version}: real Twitch chat inside the live player, search fixed, channel points auto-claim and snappier RetoldShield 2.0.",
+        "fr": "L'app Android passe en {version} : vrai chat Twitch dans le lecteur live, recherche réparée, bonus points auto et RetoldShield 2.0 plus réactif.",
+        "de": "Die Android-App ist bei {version}: echter Twitch-Chat im Live-Player, Suche repariert, Kanalpunkte-Bonus und schnelleres RetoldShield 2.0.",
+        "es": "La app de Android ya está en la {version}: chat real de Twitch en el reproductor, búsqueda arreglada, bonus de puntos y RetoldShield 2.0 más ágil.",
+        "pt": "O app Android chegou à {version}: chat real da Twitch no player, busca corrigida, bônus de pontos e RetoldShield 2.0 mais ágil."
       },
       "bullets": {
         "it": [
-          "Messaggi recenti in chat entrando in live e dopo il ricaricamento",
-          "Scelta e gestione del badge globale della chat",
-          "Login Android più affidabile e accesso rapido con codice"
+          "Chat originale di Twitch nel player live con menu emote/GIF a tutta altezza",
+          "Ricerca e Multistream di nuovo funzionanti dopo i cambi di Twitch",
+          "Riscatto bonus Punti Canale (+50) e RetoldShield 2.0 più scattante"
         ],
         "en": [
-          "Recent chat messages on stream join and reload",
-          "View and pick your global chat badge",
-          "More reliable Android login plus quick code sign-in"
+          "Real Twitch chat inside the live player with a full-height emote/GIF picker",
+          "Search and Multistream search working again after Twitch's changes",
+          "Auto-claim Channel Points bonus (+50) and snappier RetoldShield 2.0"
         ],
         "fr": [
-          "Messages récents du chat à l'arrivée et au rechargement",
-          "Affichage et choix du badge global du chat",
-          "Connexion Android fiabilisée et accès rapide par code"
+          "Vrai chat Twitch dans le lecteur avec menu emotes/GIF en pleine hauteur",
+          "Recherche et Multistream de nouveau fonctionnels après les changements Twitch",
+          "Bonus Points de chaîne (+50) auto et RetoldShield 2.0 plus réactif"
         ],
         "de": [
-          "Aktuelle Chat-Nachrichten beim Öffnen und Neuladen",
-          "Globales Chat-Abzeichen ansehen und ändern",
-          "Zuverlässigerer Android-Login plus Schnell-Anmeldung per Code"
+          "Echter Twitch-Chat im Player mit Emote-/GIF-Menü in voller Höhe",
+          "Suche und Multistream-Suche nach Twitch-Änderungen wieder funktionsfähig",
+          "Kanalpunkte-Bonus (+50) automatisch und schnelleres RetoldShield 2.0"
         ],
         "es": [
-          "Mensajes recientes del chat al entrar y al recargar",
-          "Ver y elegir tu insignia global del chat",
-          "Inicio de sesión Android más fiable y acceso rápido con código"
+          "Chat real de Twitch en el reproductor con menú de emotes y GIF sin cortes",
+          "Búsqueda y Multistream funcionando otra vez tras los cambios de Twitch",
+          "Reclamo automático de Puntos del Canal (+50) y RetoldShield 2.0 más ágil"
         ],
         "pt": [
-          "Mensagens recentes do chat ao entrar e recarregar",
-          "Ver e escolher seu distintivo global do chat",
-          "Login Android mais confiável e acesso rápido com código"
+          "Chat real da Twitch no player com menu de emotes e GIF em altura total",
+          "Busca e busca do Multistream funcionando de novo após mudanças da Twitch",
+          "Bônus de Pontos do Canal (+50) automático e RetoldShield 2.0 mais ágil"
         ]
       },
       "cta": {
@@ -161,7 +161,7 @@
           "es": "Descargar para Android",
           "pt": "Baixar para Android"
         },
-        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.2.1"
+        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.2.2"
       },
       "qr": true
     },
