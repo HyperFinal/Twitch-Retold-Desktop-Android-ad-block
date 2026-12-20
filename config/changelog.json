@@ -1,8 +1,98 @@
 [
   {
+    "version": "3.2.3",
+    "date": "2026-12-20",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.2.3 - Volume Wheel, Auto-Recovery & Search Fix",
+      "it": "Twitch Retold v3.2.3 - Rotella del volume, recupero live e ricerca",
+      "fr": "Twitch Retold v3.2.3 - Molette du volume, reprise auto et recherche",
+      "de": "Twitch Retold v3.2.3 - Mausrad-Lautstärke, Auto-Neustart & Suche",
+      "es": "Twitch Retold v3.2.3 - Rueda de volumen, recuperación y búsqueda",
+      "pt": "Twitch Retold v3.2.3 - Volume na rolagem, recuperação e busca"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "en": "Mouse wheel over video works again (#41)",
+          "it": "La rotella sul video torna a funzionare (#41)",
+          "fr": "La molette sur la vidéo remarche (#41)",
+          "de": "Mausrad über dem Video geht wieder (#41)",
+          "es": "La rueda sobre el vídeo vuelve a funcionar (#41)",
+          "pt": "A rolagem no vídeo voltou a funcionar (#41)"
+        },
+        "desc": {
+          "en": "Fixed a bug where scrolling over a stream did nothing, both windowed and fullscreen. Scrolling inside menus or popups still scrolls normally.",
+          "it": "Risolto il problema per cui scorrere la rotella su una live non faceva nulla, sia in finestra che a schermo intero. Nei menu e nei riquadri interni continua a scorrere normalmente.",
+          "fr": "Corrigé le souci où la molette ne changeait rien sur un live, en fenêtre comme en plein écran. Dans les menus et panneaux internes, le défilement reste normal.",
+          "de": "Behoben, dass das Mausrad über dem Stream nichts getan hat – im Fenster wie im Vollbild. In Menüs und offenen Fenstern scrollt es weiter normal.",
+          "es": "Arreglado el fallo por el que mover la rueda sobre un directo no hacía nada, ni en ventana ni en pantalla completa. Dentro de menús y paneles sigue desplazando normal.",
+          "pt": "Corrigido o problema em que rolar o mouse sobre a live não fazia nada, nem em janela nem em tela cheia. Dentro de menus e painéis continua rolando normal."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Automatic recovery when a stream freezes (#44)",
+          "it": "Recupero automatico se una live si blocca (#44)",
+          "fr": "Reprise automatique quand un live se fige (#44)",
+          "de": "Automatische Rettung bei eingefrorenem Stream (#44)",
+          "es": "Recuperación automática si un directo se congela (#44)",
+          "pt": "Recuperação automática quando a live trava (#44)"
+        },
+        "desc": {
+          "en": "If playback gets stuck while unpaused, the app tries a quick jump (or catches up to live when that option is on), then restarts the player and only reloads if it stays frozen.",
+          "it": "Se il video resta fermo senza essere in pausa, l'app prova prima un piccolo salto (o torna in pari col live se hai quell'opzione attiva), poi riavvia il player e ricarica la pagina solo se resta davvero bloccato.",
+          "fr": "Si la vidéo reste figée sans être en pause, l'app tente un petit saut (ou revient au direct si l'option est active), relance le lecteur, et ne recharge la page qu'en dernier recours.",
+          "de": "Bleibt das Bild ohne Pause hängen, versucht die App erst einen kurzen Sprung (oder holt zum Live auf, wenn du das an hast), startet den Player neu und lädt die Seite nur neu, wenn gar nichts mehr geht.",
+          "es": "Si el vídeo se queda parado sin estar en pausa, la app prueba un salto corto (o vuelve al directo si tienes esa opción), reinicia el reproductor y solo recarga si sigue bloqueado.",
+          "pt": "Se o vídeo travar sem estar pausado, o app tenta um salto curto (ou volta para o ao vivo se essa opção estiver ligada), reinicia o player e só recarrega se continuar parado."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Search works again (#45)",
+          "it": "La ricerca torna a funzionare (#45)",
+          "fr": "La recherche fonctionne à nouveau (#45)",
+          "de": "Die Suche geht wieder (#45)",
+          "es": "La búsqueda vuelve a funcionar (#45)",
+          "pt": "A busca voltou a funcionar (#45)"
+        },
+        "desc": {
+          "en": "Twitch started rejecting the old search query we used, causing errors on Desktop, Mobile and TV. Switched search and Multistream search to the working endpoints.",
+          "it": "Twitch ha iniziato a bloccare la vecchia richiesta di ricerca, dando errore su Desktop, Mobile e TV. Passata anche la ricerca del Multistream al nuovo endpoint funzionante.",
+          "fr": "Twitch s'est mis à bloquer l'ancienne requête de recherche, ce qui provoquait des erreurs partout. La recherche principale et celle du Multistream utilisent maintenant la bonne requête.",
+          "de": "Twitch blockiert die alte Suchanfrage, deshalb gab es Fehler auf Desktop, Handy und TV. Die normale Suche und die Multistream-Suche nutzen jetzt die funktionierende Anfrage.",
+          "es": "Twitch empezó a bloquear la antigua consulta de búsqueda y salía error en PC, móvil y TV. Tanto el buscador principal como el de Multistream usan ahora la nueva consulta.",
+          "pt": "A Twitch passou a bloquear a busca antiga, gerando erro no PC, celular e TV. Tanto a busca principal quanto a do Multistream agora usam o novo caminho que funciona."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "RetoldShield responds faster during ad breaks",
+          "it": "RetoldShield più rapido durante le pause",
+          "fr": "RetoldShield plus réactif pendant les coupures",
+          "de": "RetoldShield reagiert bei Pausen schneller",
+          "es": "RetoldShield más rápido en las pausas",
+          "pt": "RetoldShield mais rápido nas pausas"
+        },
+        "desc": {
+          "en": "Fixed a wake-up bug where a sleeping backup stream wasn't waited on properly, shortened the first retry delay to 2.5 s, and gave mid-rolls a bit more breathing room to switch cleanly.",
+          "it": "Sistemato un bug al risveglio della sessione di riserva, accorciato il primo nuovo tentativo a 2,5 secondi e dato un po' più di margine ai mid-roll per lo scambio pulito.",
+          "fr": "Corrigé un bug au réveil du flux de secours, ramené le premier nouvel essai à 2,5 secondes et laissé un peu plus de marge aux mid-rolls pour basculer proprement.",
+          "de": "Einen Fehler beim Aufwecken des Ersatz-Streams behoben, den ersten neuen Versuch auf 2,5 Sekunden verkürzt und Mid-Rolls etwas mehr Zeit für einen sauberen Wechsel gegeben.",
+          "es": "Arreglado un fallo al despertar el flujo de respaldo, bajado el primer reintento a 2,5 segundos y dado un poco más de margen a los mid-roll para cambiar sin cortes.",
+          "pt": "Corrigido um bug ao acordar o fluxo reserva, reduzido o primeiro retry para 2,5 segundos e dado um pouco mais de folga nos mid-rolls para trocar sem travar."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.2.2",
     "date": "2026-12-15",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.2.2 - Scroll to Adjust Volume & Emote Stability",
       "it": "Twitch Retold v3.2.2 - Volume con la rotella ed emote più stabili",
