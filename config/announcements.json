@@ -113,43 +113,43 @@
         "pt": "Chegou o Twitch Retold Mobile {version}!"
       },
       "body": {
-        "it": "La versione Android è arrivata alla {version}: ricerca riparata, scelta tra chat Retold e chat Twitch originale con punti canale e riscatto bonus automatico, più RetoldShield 2.0 ancora più reattivo.",
-        "en": "The Android app is now at {version}: fixed search, choice between Retold and original Twitch chat with channel points and auto-claim bonus, plus a snappier RetoldShield 2.0.",
-        "fr": "L'app Android passe en {version} : recherche réparée, choix entre le chat Retold et le chat Twitch d'origine avec points de chaîne et bonus auto, plus RetoldShield 2.0 plus réactif.",
-        "de": "Die Android-App ist bei {version}: Suche repariert, Wahl zwischen Retold- und Original-Twitch-Chat mit Kanalpunkten und Auto-Bonus sowie ein flotteres RetoldShield 2.0.",
-        "es": "La app de Android ya está en la {version}: búsqueda arreglada, opción entre chat Retold y chat original de Twitch con puntos y bonus automático, y RetoldShield 2.0 más ágil.",
-        "pt": "O app Android chegou à {version}: busca corrigida, opção entre chat Retold e chat original da Twitch com pontos e bônus automático, além do RetoldShield 2.0 mais ágil."
+        "it": "La versione Android è arrivata alla {version}: messaggi precedenti in chat, badge della chat, luminosità automatica e fix del login.",
+        "en": "The Android app is now at {version}: recent chat history, chat badges, automatic brightness and Android login fix.",
+        "fr": "L'app Android passe en {version} : historique récent du chat, badges, luminosité automatique et correctif de connexion.",
+        "de": "Die Android-App ist bei {version}: Chat-Verlauf, Chat-Abzeichen, automatische Helligkeit und Login-Fix.",
+        "es": "La app de Android ya está en la {version}: historial reciente del chat, insignias, brillo automático y arreglo del login.",
+        "pt": "O app Android chegou à {version}: histórico recente do chat, distintivos, brilho automático e correção no login."
       },
       "bullets": {
         "it": [
-          "Scelta tra stile Retold e chat Twitch originale (punti, serie, riscatti)",
-          "Riscatto automatico del bonus Punti Canale (+50) mentre guardi una live",
-          "Ricerca riparata e RetoldShield 2.0 aggiornato"
+          "Messaggi recenti in chat entrando in live e dopo il ricaricamento",
+          "Scelta e gestione del badge globale della chat",
+          "Login Android più affidabile e accesso rapido con codice"
         ],
         "en": [
-          "Pick between Retold style and original Twitch chat (points, streaks, redemptions)",
-          "Auto-claims the +50 Channel Points bonus while you watch",
-          "Search fixed and RetoldShield 2.0 updated"
+          "Recent chat messages on stream join and reload",
+          "View and pick your global chat badge",
+          "More reliable Android login plus quick code sign-in"
         ],
         "fr": [
-          "Choix entre style Retold et chat Twitch original (points, séries, récompenses)",
-          "Récupère tout seul le bonus Points de chaîne (+50) pendant les lives",
-          "Recherche réparée et RetoldShield 2.0 mis à jour"
+          "Messages récents du chat à l'arrivée et au rechargement",
+          "Affichage et choix du badge global du chat",
+          "Connexion Android fiabilisée et accès rapide par code"
         ],
         "de": [
-          "Wahl zwischen Retold-Stil und Original-Twitch-Chat (Punkte, Serien, Belohnungen)",
-          "Holt den +50-Kanalpunkte-Bonus beim Schauen automatisch ab",
-          "Suche repariert und RetoldShield 2.0 aktualisiert"
+          "Aktuelle Chat-Nachrichten beim Öffnen und Neuladen",
+          "Globales Chat-Abzeichen ansehen und ändern",
+          "Zuverlässigerer Android-Login plus Schnell-Anmeldung per Code"
         ],
         "es": [
-          "Elige entre estilo Retold y chat original de Twitch (puntos, rachas, canjes)",
-          "Reclama solo el bonus de +50 Puntos del Canal mientras ves un directo",
-          "Búsqueda arreglada y RetoldShield 2.0 actualizado"
+          "Mensajes recientes del chat al entrar y al recargar",
+          "Ver y elegir tu insignia global del chat",
+          "Inicio de sesión Android más fiable y acceso rápido con código"
         ],
         "pt": [
-          "Escolha entre estilo Retold e chat original da Twitch (pontos, sequências, resgates)",
-          "Resgata sozinho o bônus de +50 Pontos do Canal enquanto você assiste",
-          "Busca corrigida e RetoldShield 2.0 atualizado"
+          "Mensagens recentes do chat ao entrar e recarregar",
+          "Ver e escolher seu distintivo global do chat",
+          "Login Android mais confiável e acesso rápido com código"
         ]
       },
       "cta": {
@@ -161,7 +161,7 @@
           "es": "Descargar para Android",
           "pt": "Baixar para Android"
         },
-        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.2.2"
+        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.2.1"
       },
       "qr": true
     },
