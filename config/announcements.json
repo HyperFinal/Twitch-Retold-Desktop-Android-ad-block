@@ -2,6 +2,89 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "retoldshield-2-speed-2026-12",
+      "priority": 92,
+      "level": "news",
+      "platforms": [
+        "desktop",
+        "mobile",
+        "tv"
+      ],
+      "art": "shield",
+      "animation": "glow",
+      "accent": "#a970ff",
+      "from": "2026-12-20",
+      "until": "2027-01-20",
+      "repeatEveryLaunches": 0,
+      "badge": {
+        "it": "RetoldShield 2.0",
+        "en": "RetoldShield 2.0",
+        "fr": "RetoldShield 2.0",
+        "de": "RetoldShield 2.0",
+        "es": "RetoldShield 2.0",
+        "pt": "RetoldShield 2.0"
+      },
+      "title": {
+        "it": "RetoldShield 2.0: molta più fluidità e velocità",
+        "en": "RetoldShield 2.0: way smoother and faster",
+        "fr": "RetoldShield 2.0 : bien plus fluide et rapide",
+        "de": "RetoldShield 2.0: spürbar flüssiger und schneller",
+        "es": "RetoldShield 2.0: mucho más fluido y rápido",
+        "pt": "RetoldShield 2.0: bem mais fluido e rápido"
+      },
+      "body": {
+        "it": "Dai dati reali delle ultime settimane RetoldShield 2.0 ha fatto un bel salto su fluidità e tempi di risposta: molti meno rallentamenti al rientro, meno errori del motore e 2K già attivo. È un lavoro in continua evoluzione e continuiamo a rifinirlo con ogni aggiornamento.",
+        "en": "From the last few weeks of real measurements, RetoldShield 2.0 made a big jump in smoothness and speed: far fewer slowdowns, fewer engine fallbacks and 2K already running. It's still in active development and we keep tuning it with every release.",
+        "fr": "D'après les mesures réelles des dernières semaines, RetoldShield 2.0 a nettement gagné en fluidité et en vitesse : bien moins de ralentissements, moins d'erreurs moteur et le 2K déjà actif. Le projet évolue sans cesse et on continue de l'affiner à chaque mise à jour.",
+        "de": "Nach den echten Messwerten der letzten Wochen ist RetoldShield 2.0 deutlich flüssiger und schneller geworden: viel weniger Verzögerungen, weniger Motorfehler und 2K läuft bereits. Die Entwicklung läuft ständig weiter und wird mit jedem Update verfeinert.",
+        "es": "Según las mediciones reales de las últimas semanas, RetoldShield 2.0 ha dado un buen salto en fluidez y velocidad: muchos menos frenazos, menos fallos del motor y 2K ya funcionando. Sigue en desarrollo continuo y lo vamos puliendo en cada actualización.",
+        "pt": "Pelos dados reais das últimas semanas, o RetoldShield 2.0 deu um bom salto em fluidez e velocidade: bem menos travadinhas, menos erros do motor e 2K já ativo. Ele continua em desenvolvimento constante e seguimos ajustando a cada atualização."
+      },
+      "bullets": {
+        "it": [
+          "Rallentamenti della finestra di continuità giù del ~70% a parità di giorni",
+          "Errori interni di ripiego scesi del ~59% e oltre il 64% delle richieste sotto i 50 ms",
+          "Continuo sviluppo: grazie a chi ci manda segnalazioni e ci aiuta a migliorarlo"
+        ],
+        "en": [
+          "Continuity slowdowns down ~70% on the same days, with ~31% fewer catch-up jumps",
+          "Engine fallback errors down ~59%, and over 64% of requests handled under 50 ms",
+          "Always in active development — thanks for every report that helps us sharpen it"
+        ],
+        "fr": [
+          "Ralentissements de continuité en baisse d'environ 70 % à jours égaux",
+          "Erreurs internes en baisse de ~59 %, plus de 64 % des requêtes traitées en moins de 50 ms",
+          "En développement continu : merci pour vos retours qui nous aident à tout peaufiner"
+        ],
+        "de": [
+          "Verzögerungen beim Übergang an gleichen Tagen um ~70 % gesunken",
+          "Interne Fallback-Fehler um ~59 % runter, über 64 % der Anfragen unter 50 ms",
+          "Ständig in Arbeit – danke an alle, die Probleme melden und beim Feinschliff helfen"
+        ],
+        "es": [
+          "Frenazos de continuidad un ~70 % más bajos en los mismos días",
+          "Fallos internos un ~59 % menores y más del 64 % de peticiones por debajo de 50 ms",
+          "En desarrollo continuo: gracias a quienes reportan fallos y nos ayudan a afinarlo"
+        ],
+        "pt": [
+          "Engasgos de continuidade ~70% menores nos mesmos dias",
+          "Erros internos ~59% menores e mais de 64% das requisições abaixo de 50 ms",
+          "Em desenvolvimento contínuo: valeu a todos que reportam bugs e ajudam a melhorar"
+        ]
+      },
+      "cta": {
+        "label": {
+          "it": "Controlla aggiornamenti",
+          "en": "Check for updates",
+          "fr": "Vérifier les mises à jour",
+          "de": "Nach Updates suchen",
+          "es": "Buscar actualizaciones",
+          "pt": "Procurar atualizações"
+        },
+        "action": "check-updates"
+      }
+    },
+    {
       "id": "mobile-release",
       "source": "latest-mobile-release",
       "priority": 95,
@@ -30,43 +113,43 @@
         "pt": "Chegou o Twitch Retold Mobile {version}!"
       },
       "body": {
-        "it": "La versione Android è arrivata alla {version}, con RetoldShield 2.0: molta meno pubblicità all'inizio delle live. Inquadra il QR qui sotto per installarla o aggiornarla subito sul telefono.",
-        "en": "The Android app just hit {version} with RetoldShield 2.0: far fewer ads when a stream starts. Scan the QR code below to install or update it on your phone.",
-        "fr": "L'application Android passe en {version} avec RetoldShield 2.0 : beaucoup moins de pubs au début des lives. Scannez le QR code ci-dessous pour l'installer ou la mettre à jour.",
-        "de": "Die Android-App erreicht Version {version} mit RetoldShield 2.0: viel weniger Werbung am Anfang eines Streams. Scanne den QR-Code unten, um sie zu installieren oder zu aktualisieren.",
-        "es": "La app de Android llegó a la {version} con RetoldShield 2.0: muchos menos anuncios al empezar un directo. Escanea el código QR para instalarla o actualizarla en tu teléfono.",
-        "pt": "O app Android chegou à versão {version} com o RetoldShield 2.0: bem menos anúncios no início das lives. Escaneie o QR code abaixo para instalar ou atualizar no celular."
+        "it": "La versione Android è arrivata alla {version}: ricerca riparata, scelta tra chat Retold e chat Twitch originale con punti canale e riscatto bonus automatico, più RetoldShield 2.0 ancora più reattivo.",
+        "en": "The Android app is now at {version}: fixed search, choice between Retold and original Twitch chat with channel points and auto-claim bonus, plus a snappier RetoldShield 2.0.",
+        "fr": "L'app Android passe en {version} : recherche réparée, choix entre le chat Retold et le chat Twitch d'origine avec points de chaîne et bonus auto, plus RetoldShield 2.0 plus réactif.",
+        "de": "Die Android-App ist bei {version}: Suche repariert, Wahl zwischen Retold- und Original-Twitch-Chat mit Kanalpunkten und Auto-Bonus sowie ein flotteres RetoldShield 2.0.",
+        "es": "La app de Android ya está en la {version}: búsqueda arreglada, opción entre chat Retold y chat original de Twitch con puntos y bonus automático, y RetoldShield 2.0 más ágil.",
+        "pt": "O app Android chegou à {version}: busca corrigida, opção entre chat Retold e chat original da Twitch com pontos e bônus automático, além do RetoldShield 2.0 mais ágil."
       },
       "bullets": {
         "it": [
-          "Drops con un tocco e riscatto automatico (spento di serie)",
-          "Accesso con un codice, anche se usi Google o Apple",
-          "Nuovo menu delle emote e chat anche a canale offline"
+          "Scelta tra stile Retold e chat Twitch originale (punti, serie, riscatti)",
+          "Riscatto automatico del bonus Punti Canale (+50) mentre guardi una live",
+          "Ricerca riparata e RetoldShield 2.0 aggiornato"
         ],
         "en": [
-          "Drops in one tap, with auto-claim (off by default)",
-          "Sign in with a code, even if you use Google or Apple",
-          "New emote menu and chat even when the channel is offline"
+          "Pick between Retold style and original Twitch chat (points, streaks, redemptions)",
+          "Auto-claims the +50 Channel Points bonus while you watch",
+          "Search fixed and RetoldShield 2.0 updated"
         ],
         "fr": [
-          "Les Drops en un geste, avec récupération auto (désactivée par défaut)",
-          "Connexion avec un code, même avec Google ou Apple",
-          "Nouveau menu des emotes et chat même hors ligne"
+          "Choix entre style Retold et chat Twitch original (points, séries, récompenses)",
+          "Récupère tout seul le bonus Points de chaîne (+50) pendant les lives",
+          "Recherche réparée et RetoldShield 2.0 mis à jour"
         ],
         "de": [
-          "Drops mit einem Tipp, automatisch einlösen (standardmäßig aus)",
-          "Anmeldung mit einem Code, auch mit Google oder Apple",
-          "Neues Emote-Menü und Chat auch bei Offline-Kanälen"
+          "Wahl zwischen Retold-Stil und Original-Twitch-Chat (Punkte, Serien, Belohnungen)",
+          "Holt den +50-Kanalpunkte-Bonus beim Schauen automatisch ab",
+          "Suche repariert und RetoldShield 2.0 aktualisiert"
         ],
         "es": [
-          "Drops con un toque y reclamo automático (desactivado por defecto)",
-          "Inicio de sesión con un código, aunque uses Google o Apple",
-          "Nuevo menú de emotes y chat aunque el canal esté desconectado"
+          "Elige entre estilo Retold y chat original de Twitch (puntos, rachas, canjes)",
+          "Reclama solo el bonus de +50 Puntos del Canal mientras ves un directo",
+          "Búsqueda arreglada y RetoldShield 2.0 actualizado"
         ],
         "pt": [
-          "Drops com um toque e resgate automático (desativado por padrão)",
-          "Login com um código, mesmo se você usa Google ou Apple",
-          "Novo menu de emotes e chat mesmo com o canal offline"
+          "Escolha entre estilo Retold e chat original da Twitch (pontos, sequências, resgates)",
+          "Resgata sozinho o bônus de +50 Pontos do Canal enquanto você assiste",
+          "Busca corrigida e RetoldShield 2.0 atualizado"
         ]
       },
       "cta": {
@@ -78,7 +161,7 @@
           "es": "Descargar para Android",
           "pt": "Baixar para Android"
         },
-        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.1.3"
+        "url": "https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/mobile-v3.2.2"
       },
       "qr": true
     },
