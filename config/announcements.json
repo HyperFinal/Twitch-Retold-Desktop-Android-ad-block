@@ -166,79 +166,54 @@
       "qr": true
     },
     {
-      "id": "winter-holidays-2026",
-      "priority": 85,
+      "id": "merry-christmas-2026",
+      "priority": 96,
       "level": "news",
       "platforms": [
         "desktop",
         "mobile",
         "tv"
       ],
-      "art": "winter-logo",
+      "art": "pixel-christmas",
       "animation": "snow",
-      "accent": "#38bdf8",
-      "from": "2026-12-06",
-      "until": "2027-01-07",
+      "accent": "#e11d48",
+      "from": "2026-12-24",
+      "until": "2026-12-27",
+      "repeatEveryLaunches": 0,
       "badge": {
-        "it": "Dicembre · Buone Feste",
-        "en": "Dec · Happy Holidays",
-        "fr": "Décembre · Bonnes Fêtes",
-        "de": "Dez. · Frohe Feiertage",
-        "es": "Dic. · Felices Fiestas",
-        "pt": "Dezembro · Boas Festas"
+        "it": "25 Dicembre · Natale",
+        "en": "Dec 25 · Christmas",
+        "fr": "25 Décembre · Noël",
+        "de": "25. Dez. · Weihnachten",
+        "es": "25 Dic. · Navidad",
+        "pt": "25 Dez. · Natal"
       },
       "title": {
-        "it": "Buone feste dal team di Twitch Retold!",
-        "en": "Happy Holidays from Twitch Retold!",
-        "fr": "Bonnes fêtes de la part de Twitch Retold !",
-        "de": "Frohe Feiertage vom Twitch Retold-Team!",
-        "es": "¡Felices fiestas de parte de Twitch Retold!",
-        "pt": "Boas festas da equipe Twitch Retold!"
+        "it": "Buon Natale a chi lo festeggia!",
+        "en": "Merry Christmas to everyone celebrating!",
+        "fr": "Joyeux Noël à celles et ceux qui le fêtent !",
+        "de": "Frohe Weihnachten an alle, die es feiern!",
+        "es": "¡Feliz Navidad a quienes la celebran!",
+        "pt": "Feliz Natal a quem comemora!"
       },
       "body": {
-        "it": "Per festeggiare dicembre abbiamo aggiunto una leggera atmosfera invernale con aurora boreale, neve e brina progressiva. Ti auguriamo buone feste e tantissime live senza interruzioni!",
-        "en": "To celebrate December we added a subtle winter ambiance with northern lights, falling snow and frosted borders. Wishing you happy holidays and plenty of uninterrupted streams!",
-        "fr": "Pour fêter décembre, nous avons ajouté une douce ambiance hivernale avec aurore boréale, neige et givre discret. Joyeuses fêtes et plein de lives sans coupure !",
-        "de": "Zur Feier des Dezembers gibt es eine dezente Winter-Atmosphäre mit Polarlichtern, Schnee und feinem Frost. Frohe Feiertage und viele unterbrechungsfreie Streams!",
-        "es": "Para celebrar diciembre añadimos un suave ambiente invernal con aurora boreal, nieve y escarcha progresiva. ¡Te deseamos felices fiestas y muchos directos sin cortes!",
-        "pt": "Para celebrar dezembro, adicionamos um clima de inverno suave com aurora boreal, neve e geada nas bordas. Desejamos boas festas e muitas lives sem interrupções!"
-      },
-      "bullets": {
-        "it": [
-          "Attiva solo nelle schermate di navigazione, mai sopra le live",
-          "Puoi spegnerla in qualsiasi momento dal pulsante in basso o da Impostazioni"
-        ],
-        "en": [
-          "Only active while browsing, never over live video",
-          "Toggle it off anytime from the bottom button or Settings"
-        ],
-        "fr": [
-          "Active uniquement lors de la navigation, jamais par-dessus les lives",
-          "Désactivable à tout moment depuis le bouton en bas ou les Paramètres"
-        ],
-        "de": [
-          "Nur beim Stöbern aktiv, niemals über laufenden Streams",
-          "Jederzeit über den Button unten oder in den Einstellungen abschaltbar"
-        ],
-        "es": [
-          "Activa solo al navegar, nunca sobre el vídeo en directo",
-          "Puedes desactivarla en cualquier momento desde el botón inferior o Ajustes"
-        ],
-        "pt": [
-          "Ativa apenas ao navegar, nunca sobre o vídeo das lives",
-          "Você pode desativar quando quiser pelo botão inferior ou em Configurações"
-        ]
+        "it": "Un augurio sincero di buon Natale a chi lo festeggia da tutto il team di Twitch Retold! Grazie per averci accompagnato con segnalazioni, idee e supporto. Se apri una live tra una festa e l'altra, ci pensiamo noi a tenerla senza pubblicità.\n\nE se ti va di fare un piccolo regalo di Natale al team, puoi offrirci un caffè su Ko-fi: ci aiuta a mantenere vivo il progetto.",
+        "en": "Warm Merry Christmas wishes to everyone celebrating from the whole Twitch Retold team! Thank you for sticking with us with your bug reports, ideas and support. If you open a stream over the holidays, we'll keep it ad-free.\n\nAnd if you'd like to give the Retold team a small Christmas gift, you can buy us a coffee on Ko-fi — it helps keep the project going.",
+        "fr": "Un très joyeux Noël à celles et ceux qui le fêtent de la part de toute l'équipe Twitch Retold ! Merci pour vos retours, vos idées et votre soutien. Si vous lancez un live pendant les fêtes, on s'occupe d'écarter les pubs.\n\nEt si vous souhaitez faire un petit cadeau de Noël à l'équipe, vous pouvez nous offrir un café sur Ko-fi : ça aide à faire vivre le projet.",
+        "de": "Frohe Weihnachten an alle, die es feiern, vom gesamten Twitch Retold-Team! Danke für eure Meldungen, Ideen und euren Rückhalt. Wenn ihr zwischendurch einen Stream öffnet, halten wir ihn werbefrei.\n\nUnd wenn ihr dem Retold-Team ein kleines Weihnachtsgeschenk machen möchtet, könnt ihr uns auf Ko-fi einen Kaffee spendieren – das hilft, das Projekt am Laufen zu halten.",
+        "es": "¡Feliz Navidad a quienes la celebran de parte de todo el equipo de Twitch Retold! Gracias por acompañarnos con vuestros avisos, ideas y apoyo. Si abrís un directo estos días, aquí seguimos quitando los anuncios.\n\nY si os apetece hacerle un pequeño regalo de Navidad al equipo, podéis invitarnos a un café en Ko-fi: nos ayuda a mantener vivo el proyecto.",
+        "pt": "Um feliz Natal a quem comemora, de toda a equipe do Twitch Retold! Obrigado pelos relatos, ideias e apoio. Se abrir uma live nesses dias, a gente segue mantendo os anúncios longe.\n\nE se quiser dar um pequeno presente de Natal para a equipe, você pode pagar um café no Ko-fi: ajuda a manter o projeto vivo."
       },
       "cta": {
         "label": {
-          "it": "Apri Impostazioni",
-          "en": "Open Settings",
-          "fr": "Ouvrir les paramètres",
-          "de": "Einstellungen öffnen",
-          "es": "Abrir ajustes",
-          "pt": "Abrir configurações"
+          "it": "Fai un regalo su Ko-fi",
+          "en": "Send a gift on Ko-fi",
+          "fr": "Faire un cadeau sur Ko-fi",
+          "de": "Geschenk auf Ko-fi senden",
+          "es": "Hacer un regalo en Ko-fi",
+          "pt": "Enviar um presente no Ko-fi"
         },
-        "action": "open-settings"
+        "url": "https://ko-fi.com/twitchretold"
       }
     },
     {
