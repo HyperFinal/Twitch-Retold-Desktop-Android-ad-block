@@ -8,10 +8,10 @@
 **Twitch without the ads, on your PC, your phone and your TV.**
 
 [![Desktop](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=v*&color=9146FF&label=desktop&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
-[![Android](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=mobile-v*&color=3DDC84&label=android&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.2.2)
-[![Android TV](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android-ad-block?filter=tv-v*&include_prereleases&color=FF6A00&label=android%20tv&logo=googletv&logoColor=white&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta14)
+[![Android](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android?filter=mobile-v*&color=3DDC84&label=android&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.2.3)
+[![Android TV](https://img.shields.io/github/v/release/HyperFinal/Twitch-Retold-Desktop-Android-ad-block?filter=tv-v*&include_prereleases&color=FF6A00&label=android%20tv&logo=googletv&logoColor=white&style=for-the-badge&cacheSeconds=60)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta15)
 [![Windows](https://img.shields.io/badge/Windows-x64%20installer-0078D7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
-[![Android](https://img.shields.io/badge/Android-APK%20Direct-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/download/mobile-v3.2.2/Twitch_retold_3.2.2.apk)
+[![Android](https://img.shields.io/badge/Android-APK%20Direct-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/download/mobile-v3.2.3/Twitch_retold_3.2.3.apk)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-000000.svg?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
 [![Linux](https://img.shields.io/badge/Linux-AppImage%20%7C%20DEB-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases)
 [![Telegram](https://img.shields.io/badge/Telegram-Official%20Channel-2CA5E0.svg?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/twitch_retold)
@@ -233,12 +233,12 @@ We recorded real Twitch lives (**9,072 playlists**, **131,200 video segments** a
 
 <a id="install-android"></a>
 ### Android
-1. Download **`Twitch_retold_<version>.apk`** from the [latest Android release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.2.2).
+1. Download **`Twitch_retold_<version>.apk`** from the [latest Android release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android/releases/tag/mobile-v3.2.3).
 2. Open the APK on your phone and confirm. If asked, allow *Install unknown apps* for your browser or file manager.
 
 <a id="install-tv"></a>
 ### Android TV
-1. Download the TV APK from the [latest TV release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta14).
+1. Download the TV APK from the [latest TV release](https://github.com/HyperFinal/Twitch-Retold-Desktop-Android-ad-block/releases/tag/tv-v1.0.0-beta15).
 2. Install it on your TV with an app such as Downloader, or from a USB stick.
 
 <a id="install-macos"></a>
@@ -280,11 +280,11 @@ We scan every installer on VirusTotal before announcing it. Twitch Retold is not
 | Platform | Version | File | Report |
 |---|---|---|---|
 | 🪟 Windows | v3.2.3 | `Twitch-Retold-Setup-3.2.3.exe` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/deeeb84f41b61eef177e93c0dad010d6001bb3bbc773585423c37ae66ce9ab10) |
-| 📱 Android | v3.2.2 | `Twitch_retold_3.2.2.apk` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/6ef95e8b96d2aa9e79c72c5d2fc89b75f4e17152a7aa1dfb1872aa1fff9182a9) |
+| 📱 Android | v3.2.2 | `Twitch_retold_3.2.2.apk` | [🔎 VirusTotal](https://www.virustotal.com/gui/file/f8534ecb41939d5b74c3e7fa8cf8aa751b0b5de8cc19f40956ce51fcb5cbe948) |
 
 **SHA-256**
 - Windows: `deeeb84f41b61eef177e93c0dad010d6001bb3bbc773585423c37ae66ce9ab10`
-- Android: `6ef95e8b96d2aa9e79c72c5d2fc89b75f4e17152a7aa1dfb1872aa1fff9182a9`
+- Android: `f8534ecb41939d5b74c3e7fa8cf8aa751b0b5de8cc19f40956ce51fcb5cbe948`
 
 ---
 
