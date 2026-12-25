@@ -2,6 +2,41 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "merry-christmas-tv-2026",
+      "level": "news",
+      "priority": 96,
+      "repeatEveryLaunches": 0,
+      "platforms": [
+        "tv"
+      ],
+      "from": "2026-12-24",
+      "until": "2026-12-27",
+      "badge": {
+        "it": "25 Dicembre · Natale",
+        "en": "Dec 25 · Christmas",
+        "fr": "25 Décembre · Noël",
+        "de": "25. Dez. · Weihnachten",
+        "es": "25 Dic. · Navidad",
+        "pt": "25 Dez. · Natal"
+      },
+      "title": {
+        "it": "Buon Natale dal team di Twitch Retold!",
+        "en": "Merry Christmas from the Twitch Retold team!",
+        "fr": "Joyeux Noël de la part de l'équipe Twitch Retold !",
+        "de": "Frohe Weihnachten vom Twitch Retold-Team!",
+        "es": "¡Feliz Navidad de parte del equipo de Twitch Retold!",
+        "pt": "Feliz Natal da equipe do Twitch Retold!"
+      },
+      "body": {
+        "it": "Un augurio sincero di buon Natale da tutti noi del team di Twitch Retold. Grazie per averci accompagnato fin qui con le vostre segnalazioni, le idee e il supporto di questi mesi. Godetevi questi giorni di festa sul divano con chi vi sta vicino e, se aprite una live, ci pensiamo noi a tenerla libera dalle pubblicità.",
+        "en": "Warm Merry Christmas wishes from all of us on the Twitch Retold team. Thank you for sticking with us through all your bug reports, ideas and support over the past months. Enjoy the holidays with the people you care about, and if you put on a stream from the couch, we'll be here keeping the ads out of the way.",
+        "fr": "Un très joyeux Noël de la part de toute l'équipe de Twitch Retold. Merci de nous accompagner depuis des mois avec vos retours, vos idées et votre soutien. Profitez bien de ces fêtes avec vos proches et, si vous lancez un live depuis le canapé, on s'occupe d'écarter les pubs.",
+        "de": "Frohe Weihnachten von uns allen aus dem Twitch Retold-Team. Danke, dass ihr uns in den letzten Monaten mit euren Meldungen, Ideen und eurer Unterstützung begleitet habt. Genießt die Feiertage mit euren Liebsten, und wenn ihr vom Sofa aus einen Stream öffnet, halten wir euch die Werbung vom Leib.",
+        "es": "Os deseamos una muy feliz Navidad de parte de todo el equipo de Twitch Retold. Gracias por acompañarnos estos meses con vuestros avisos, ideas y apoyo. Disfrutad de estos días con los vuestros y, si ponéis un directo desde el sofá, aquí seguimos quitando los anuncios.",
+        "pt": "Um feliz Natal bem sincero de todos nós da equipe do Twitch Retold. Obrigado por estarem com a gente nesses meses com relatos, ideias e apoio. Aproveitem esses dias com quem vocês gostam e, se abrirem uma live no sofá, a gente segue por aqui mantendo os anúncios longe."
+      }
+    },
+    {
       "id": "support-kofi-supporters-tv-2026-12",
       "level": "info",
       "priority": 76,
