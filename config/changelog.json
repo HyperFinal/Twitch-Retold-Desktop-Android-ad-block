@@ -1,8 +1,174 @@
 [
   {
+    "version": "3.2.4",
+    "date": "2026-12-25",
+    "badge": "LATEST",
+    "title": {
+      "en": "Twitch Retold v3.2.4 - More Live Channels, Theatre Button & Video Fix",
+      "it": "Twitch Retold v3.2.4 - Più dirette scorrendo, tasto cinema e video invisibile",
+      "fr": "Twitch Retold v3.2.4 - Plus de lives, mode cinéma et correctif vidéo",
+      "de": "Twitch Retold v3.2.4 - Mehr Live-Kanäle, Kinomodus & Video-Fix",
+      "es": "Twitch Retold v3.2.4 - Más directos al bajar, modo cine y arreglo del vídeo",
+      "pt": "Twitch Retold v3.2.4 - Mais lives ao rolar, modo teatro e correção do vídeo"
+    },
+    "items": [
+      {
+        "type": "fix",
+        "title": {
+          "en": "Video no longer goes blank when opening a stream (#46)",
+          "it": "Il video non sparisce più quando apri una live (#46)",
+          "fr": "La vidéo ne disparaît plus en ouvrant un live (#46)",
+          "de": "Bild bleibt beim Öffnen eines Streams nicht mehr schwarz (#46)",
+          "es": "El vídeo ya no se queda en blanco al abrir un directo (#46)",
+          "pt": "O vídeo não some mais ao abrir uma live (#46)"
+        },
+        "desc": {
+          "en": "Going back from Home or Browse to a live channel could sometimes leave only the audio playing, with a blank video area and no player controls. Both the picture and the controls now stay visible.",
+          "it": "Tornando da Home o Sfoglia a un canale in diretta poteva restare solo l'audio, con lo schermo vuoto e senza i controlli del player. Ora il video e la barra tornano sempre al loro posto.",
+          "fr": "En revenant d'Accueil ou Parcourir vers un live, il arrivait de n'avoir que le son, sans image ni commandes du lecteur. L'image et la barre restent désormais bien visibles.",
+          "de": "Wenn du von Startseite oder Stöbern zu einem Kanal gewechselt bist, lief manchmal nur der Ton ohne Bild und ohne Player-Leiste. Bild und Steuerung bleiben jetzt sichtbar.",
+          "es": "Al volver desde Inicio o Explorar a un directo, a veces solo se oía el audio con el vídeo vacío y sin controles. Ahora tanto la imagen como la barra siguen siempre en su sitio.",
+          "pt": "Ao voltar de Início ou Navegar para uma live, às vezes só o áudio tocava, com o vídeo sumido e sem os controles do player. Agora a imagem e a barra continuam visíveis."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Keep scrolling to see more live channels",
+          "it": "Scorrendo carichi altre dirette",
+          "fr": "Faites défiler pour voir plus de chaînes en direct",
+          "de": "Weiter scrollen für mehr Live-Kanäle",
+          "es": "Sigue bajando para ver más canales en directo",
+          "pt": "Continue rolando para ver mais canais ao vivo"
+        },
+        "desc": {
+          "en": "Home, Browse and Category pages no longer stop after the first 20 or 30 channels. Keep scrolling to load more, switch between your language and all languages, or jump to \"Recommended by Twitch\".",
+          "it": "Home, Sfoglia e le pagine delle categorie non si fermano più ai primi 20 o 30 canali: man mano che scendi ne carica altri da solo. Puoi filtrare per lingua o aprire subito \"Consigliati da Twitch\".",
+          "fr": "Accueil, Parcourir et les catégories ne s'arrêtent plus aux 20 ou 30 premières chaînes : descendez pour charger la suite, filtrez par langue ou ouvrez « Recommandations Twitch ».",
+          "de": "Startseite, Stöbern und Kategorien hören nicht mehr nach den ersten 20 oder 30 Kanälen auf. Beim Runterscrollen laden weitere nach, inklusive Sprachfilter und \"Von Twitch empfohlen\".",
+          "es": "Inicio, Explorar y las categorías ya no se cortan a los 20 o 30 canales. Si bajas se cargan más solos, con filtro de idioma y acceso directo a \"Recomendados por Twitch\".",
+          "pt": "Início, Navegar e as categorias não param mais nos primeiros 20 ou 30 canais. É só continuar rolando para carregar mais, filtrar por idioma ou abrir \"Recomendados pela Twitch\"."
+        }
+      },
+      {
+        "type": "new",
+        "title": {
+          "en": "Theatre mode button right on the player",
+          "it": "Tasto Modalità cinema nella barra del player",
+          "fr": "Bouton Mode cinéma directement sur le lecteur",
+          "de": "Kinomodus-Taste direkt in der Player-Leiste",
+          "es": "Botón de Modo cine en la barra del reproductor",
+          "pt": "Botão de Modo teatro direto no player"
+        },
+        "desc": {
+          "en": "You now have a Theatre mode button next to Chat and Fullscreen (or press Alt+T). Leaving fullscreen to open Player settings or switch modes no longer trips up.",
+          "it": "Ora trovi il tasto per la Modalità cinema subito accanto a Chat e Schermo intero (o con Alt+T). Anche uscire dallo schermo intero per aprire le impostazioni del player o cambiare vista non si incastra più.",
+          "fr": "Vous avez maintenant un bouton Mode cinéma à côté du Chat et du Plein écran (ou Alt+T). Quitter le plein écran pour ouvrir les réglages du lecteur ou changer de vue ne coince plus.",
+          "de": "Der Kinomodus hat jetzt seinen eigenen Button neben Chat und Vollbild (oder Alt+T). Auch der Wechsel aus dem Vollbild in die Player-Einstellungen oder in den Kinomodus hakt nicht mehr.",
+          "es": "Ahora tienes el botón de Modo cine junto al Chat y Pantalla completa (o con Alt+T). Salir de pantalla completa para abrir los ajustes del reproductor o cambiar de vista ya no falla.",
+          "pt": "Agora existe um botão de Modo teatro ao lado do Chat e da Tela cheia (ou Alt+T). Sair da tela cheia para abrir as configurações do player ou trocar de modo não trava mais."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "RetoldShield gets back to the stream better after ads",
+          "it": "RetoldShield riprende meglio dopo gli spot",
+          "fr": "RetoldShield reprend mieux le direct après les pubs",
+          "de": "RetoldShield kommt nach Werbung besser zurück in den Stream",
+          "es": "RetoldShield vuelve mejor al directo tras los anuncios",
+          "pt": "RetoldShield volta melhor para a live depois dos anúncios"
+        },
+        "desc": {
+          "en": "After an ad break, the stream picks up without replaying parts you already saw or getting stuck, with cleaner transitions on high-quality (2K/HEVC) streams. Changing quality around a break stays aligned and keeps your resolution, backup sessions renew ahead of time on long streams, and offline channels no longer waste extra retries.",
+          "it": "Dopo una pausa pubblicitaria la live riparte senza ripetere pezzi già visti né bloccarsi, con passaggi più puliti anche sugli stream ad alta qualità (2K/HEVC). Cambiare risoluzione vicino a uno spot resta sincronizzato sulla qualità scelta, le sessioni di riserva si rinnovano in anticipo durante le lunghe dirette e non vengono sprecati tentativi inutili sui canali offline.",
+          "fr": "Après une coupure pub, le direct repart sans rejouer des moments déjà vus ni se bloquer, avec des transitions plus propres même sur les flux haute qualité (2K/HEVC). Changer de qualité autour d'une pub reste fluide sur la résolution choisie, le flux de secours se renouvelle à l'avance pendant les longs lives et les chaînes hors ligne ne lancent plus d'essais inutiles.",
+          "de": "Nach einer Werbepause läuft der Stream weiter, ohne schon gesehene Stellen zu wiederholen oder hängen zu bleiben – mit saubereren Übergängen auch bei hoher Qualität (2K/HEVC). Ein Qualitätswechsel rund um eine Pause bleibt synchron bei deiner Auflösung, der Ersatz-Stream erneuert sich bei langen Streams rechtzeitig im Voraus und Offline-Kanäle verschwenden keine unnötigen Versuche mehr.",
+          "es": "Después de una pausa de anuncios, el directo sigue sin repetir trozos que ya viste ni quedarse bloqueado, con transiciones más limpias incluso en emisiones de alta calidad (2K/HEVC). Cambiar de calidad cerca de un anuncio se mantiene alineado con la resolución elegida, la sesión de respaldo se renueva con antelación en directos largos y los canales desconectados ya no desperdician reintentos.",
+          "pt": "Depois de uma pausa de anúncios, a live continua sem repetir trechos que você já viu nem travar, com transições mais limpas até em transmissões de alta qualidade (2K/HEVC). Trocar a qualidade perto de um anúncio permanece alinhado na resolução escolhida, a sessão de reserva se renova antes do tempo em lives longas e canais offline não desperdiçam mais tentativas extras."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Player, miniplayer and menus work better in small windows",
+          "it": "Player, miniplayer e menu anche su finestre strette",
+          "fr": "Lecteur, mini-lecteur et menus plus à l'aise en petite fenêtre",
+          "de": "Player, Miniplayer und Menüs klappen auch in schmalen Fenstern",
+          "es": "Reproductor, minirreproductor y menús en ventanas pequeñas",
+          "pt": "Player, miniplayer e menus funcionam melhor em janelas estreitas"
+        },
+        "desc": {
+          "en": "When you narrow the window or open chat, the player bar, Multistream popups and Twitch's top menus no longer get cut off. The miniplayer catches the video again after an ad or quality change, and shrinks in Settings so it doesn't cover the options.",
+          "it": "Se restringi la finestra o apri la chat, i controlli del player, il Multistream e i menu in alto di Twitch non si tagliano più. Il miniplayer riprende il video da solo dopo uno spot o un cambio qualità e si fa piccolo nelle Impostazioni per non coprire le opzioni.",
+          "fr": "Quand vous rétrécissez la fenêtre ou ouvrez le chat, la barre du lecteur, le Multistream et les menus Twitch ne sont plus coupés. Le mini-lecteur retrouve la vidéo après une pub ou un changement de qualité et rétrécit dans les Paramètres pour ne rien cacher.",
+          "de": "Wenn du das Fenster schmaler machst oder den Chat öffnest, wird an Player-Leiste, Multistream und Twitch-Menüs nichts mehr abgeschnitten. Der Miniplayer fängt das Bild nach Werbung oder Qualitätswechsel wieder ein und macht sich in den Einstellungen kleiner.",
+          "es": "Si estrechas la ventana o abres el chat, la barra del reproductor, Multistream y los menús superiores de Twitch ya no se cortan. El minirreproductor vuelve a mostrar el vídeo tras un anuncio o cambio de calidad y se encoge en Ajustes para no tapar las opciones.",
+          "pt": "Se você estreitar a janela ou abrir o chat, a barra do player, os menus do Multistream e os menus da Twitch não ficam mais cortados. O miniplayer recupera o vídeo após anúncios ou trocas de qualidade e encolhe nas Configurações para não tampar as opções."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Popups wait their turn, and Esc closes one thing at a time",
+          "it": "Gli avvisi non ti interrompono più",
+          "fr": "Les alertes attendent leur tour, et Échap ferme une chose à la fois",
+          "de": "Hinweise warten auf ihren Moment, Escape schließt Schritt für Schritt",
+          "es": "Los avisos no te cortan, y Esc cierra una cosa cada vez",
+          "pt": "Avisos esperam a hora certa, e Esc fecha uma coisa por vez"
+        },
+        "desc": {
+          "en": "Announcements, surveys and automatic popups wait until you're idle on Home and never cut in while you're typing or watching. Pressing Escape closes only the top menu or dialog instead of shutting everything at once.",
+          "it": "Annunci, sondaggi e avvisi automatici aspettano che tu sia nella Home e non si aprono mentre scrivi o guardi qualcosa. Premendo Esc chiudi solo l'ultimo menu o finestra aperta, non tutto insieme.",
+          "fr": "Annonces, sondages et avis automatiques attendent que vous soyez tranquille sur l'Accueil sans couper quand vous tapez ou regardez. Échap ne ferme plus tout d'un coup, seulement le dernier menu ou panneau ouvert.",
+          "de": "Ankündigungen, Umfragen und Hinweise warten auf der Startseite und ploppen nicht auf, während du tippst oder schaust. Escape schließt nur noch das oberste Menü oder Fenster statt alles auf einmal.",
+          "es": "Anuncios, encuestas y avisos automáticos esperan a que estés en Inicio y no saltan mientras escribes o ves un directo. Pulsar Esc cierra solo el último menú o cuadro abierto, no todo de golpe.",
+          "pt": "Anúncios, pesquisas e avisos automáticos esperam você estar livre no Início e não aparecem enquanto você digita ou assiste. Apertar Esc fecha só o último menu ou janela aberta, não tudo de uma vez."
+        }
+      },
+      {
+        "type": "improvement",
+        "title": {
+          "en": "Faster search and purple scrollbars are back",
+          "it": "Ricerca più pronta e barre di scorrimento viola",
+          "fr": "Recherche plus rapide et retour des barres violettes",
+          "de": "Schnellere Suche und lila Scrollleisten zurück",
+          "es": "Búsqueda más rápida y vuelta de las barras moradas",
+          "pt": "Busca mais rápida e barras de rolagem roxas de volta"
+        },
+        "desc": {
+          "en": "Both quick search and Multistream search show they're loading right away and won't open an old result if you hit Enter fast. Purple scrollbars are back in directories, and idle tabs use less CPU.",
+          "it": "Sia la ricerca rapida che quella del Multistream mostrano subito che stanno caricando e non aprono più un risultato vecchio se premi Invio in fretta. Nelle directory tornano le barre di scorrimento viola e l'app lavora meno quando è ferma.",
+          "fr": "La recherche rapide et celle du Multistream affichent tout de suite le chargement et n'ouvrent plus un ancien résultat si vous validez vite. Les barres violettes reviennent dans les répertoires et l'app travaille moins quand elle est inactive.",
+          "de": "Schnellsuche und Multistream-Suche zeigen sofort, dass sie laden, und öffnen keinen alten Treffer mehr, wenn du schnell Enter drückst. In den Übersichten sind die lila Scrollleisten zurück, und im Leerlauf braucht die App weniger CPU.",
+          "es": "Tanto la búsqueda rápida como la de Multistream muestran al instante que están cargando y no abren un resultado viejo si pulsas Enter rápido. En los directorios vuelven las barras moradas y la app consume menos CPU cuando está quieta.",
+          "pt": "Tanto a busca rápida quanto a do Multistream mostram logo que estão carregando e não abrem um resultado antigo se você apertar Enter rápido. As barras roxas voltaram nos diretórios e o app usa menos CPU parado."
+        }
+      },
+      {
+        "type": "fix",
+        "title": {
+          "en": "Second monitor window size and smaller fixes",
+          "it": "Dimensioni su secondo schermo e piccole correzioni",
+          "fr": "Taille sur second écran et petites corrections",
+          "de": "Fenstergröße am Zweitmonitor und kleine Fixes",
+          "es": "Tamaño en el segundo monitor y pequeños arreglos",
+          "pt": "Tamanho no segundo monitor e pequenas correções"
+        },
+        "desc": {
+          "en": "If you keep Twitch Retold on a larger second monitor, reopening it no longer shrinks the window down to your main screen's size. Updates now point to the current project repo, and diagnostic logs leave out channel names and URLs.",
+          "it": "Se tieni Twitch Retold su un secondo monitor più grande, alla riapertura non si rimpicciolisce più alla misura dello schermo principale. Aggiornamenti allineati al nuovo indirizzo del progetto e log diagnostici ripuliti da nomi di canali e link.",
+          "fr": "Si vous laissez Twitch Retold sur un second écran plus grand, la fenêtre ne rétrécit plus à la taille de l'écran principal au redémarrage. Les mises à jour pointent vers le dépôt actuel et les journaux retirent les noms de chaînes et les liens.",
+          "de": "Wenn du Twitch Retold auf einem größeren Zweitmonitor nutzt, schrumpft das Fenster beim nächsten Start nicht mehr auf die Hauptbildschirmgröße. Updates zeigen auf das aktuelle Projekt-Repo, und Diagnose-Logs lassen Kanalnamen und Links weg.",
+          "es": "Si usas Twitch Retold en un segundo monitor más grande, al volver a abrirlo la ventana ya no se encoge al tamaño de la pantalla principal. Las actualizaciones apuntan al repositorio actual y los registros quitan nombres de canales y enlaces.",
+          "pt": "Se você usa o Twitch Retold num segundo monitor maior, a janela não encolhe mais para o tamanho da tela principal ao reabrir. As atualizações apontam para o repositório atual e os logs deixam de fora nomes de canais e links."
+        }
+      }
+    ]
+  },
+  {
     "version": "3.2.3",
     "date": "2026-12-20",
-    "badge": "LATEST",
     "title": {
       "en": "Twitch Retold v3.2.3 - Volume Wheel, Auto-Recovery & Search Fix",
       "it": "Twitch Retold v3.2.3 - Rotella del volume, recupero live e ricerca",
